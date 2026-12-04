@@ -3535,6 +3535,70 @@
       "h": 900,
       "page": "mac",
       "title": "Proposal — VPN-1360 · Mac App Store picture 4 (Settings › General (Kill Switch)) · headline \"مفتاح إيقاف الانترنت\" / \"يحجب الإنترنت إذا انقطع اتصال VPN\" · AR · file securezone-mac-store-4-ar.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P1FastVPN-EN.dc.html": {
+      "x": 0,
+      "y": 30892,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 1 (window and menu bar panel, connected) on a drawn laptop · headline \"Fast VPN\" / \"Connect in one click from the menu bar\" · EN · file securezone-mac-store-1-en.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P1FastVPN-AR.dc.html": {
+      "x": 1520,
+      "y": 30892,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 1 (window and menu bar panel, connected) on a drawn laptop · headline \"VPN سريع\" / \"اتصل بنقرة واحدة من شريط القائمة\" · AR · file securezone-mac-store-1-ar.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P2Location-EN.dc.html": {
+      "x": 0,
+      "y": 32492,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 2 (Choose Location) on a drawn laptop · headline \"Choose your location\" · EN · file securezone-mac-store-2-en.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P2Location-AR.dc.html": {
+      "x": 1520,
+      "y": 32492,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 2 (Choose Location) on a drawn laptop · headline \"اختر موقعك\" · AR · file securezone-mac-store-2-ar.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P3Protocols-EN.dc.html": {
+      "x": 0,
+      "y": 34092,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 3 (Settings › Protocols) on a drawn laptop · headline \"Modern VPN protocols\" / \"Or let Smart Protocol choose\" · EN · file securezone-mac-store-3-en.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P3Protocols-AR.dc.html": {
+      "x": 1520,
+      "y": 34092,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 3 (Settings › Protocols) on a drawn laptop · headline \"بروتوكولات VPN حديثة\" / \"أو دع البروتوكول الذكي يختار\" · AR · file securezone-mac-store-3-ar.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P4KillSwitch-EN.dc.html": {
+      "x": 0,
+      "y": 35692,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 4 (Settings › General (Kill Switch)) on a drawn laptop · headline \"Kill Switch\" / \"Blocks the internet if the VPN drops\" · EN · file securezone-mac-store-4-en.png, 2880 × 1800, shown at 1440 × 900"
+    },
+    "Mac-StorePictures1360R2-P4KillSwitch-AR.dc.html": {
+      "x": 1520,
+      "y": 35692,
+      "w": 1440,
+      "h": 900,
+      "page": "mac",
+      "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 4 (Settings › General (Kill Switch)) on a drawn laptop · headline \"مفتاح إيقاف الانترنت\" / \"يحجب الإنترنت إذا انقطع اتصال VPN\" · AR · file securezone-mac-store-4-ar.png, 2880 × 1800, shown at 1440 × 900"
     }
   },
   "order": [
@@ -3976,7 +4040,15 @@
     "Mac-StorePictures1360-P3Protocols-EN.dc.html",
     "Mac-StorePictures1360-P3Protocols-AR.dc.html",
     "Mac-StorePictures1360-P4KillSwitch-EN.dc.html",
-    "Mac-StorePictures1360-P4KillSwitch-AR.dc.html"
+    "Mac-StorePictures1360-P4KillSwitch-AR.dc.html",
+    "Mac-StorePictures1360R2-P1FastVPN-EN.dc.html",
+    "Mac-StorePictures1360R2-P1FastVPN-AR.dc.html",
+    "Mac-StorePictures1360R2-P2Location-EN.dc.html",
+    "Mac-StorePictures1360R2-P2Location-AR.dc.html",
+    "Mac-StorePictures1360R2-P3Protocols-EN.dc.html",
+    "Mac-StorePictures1360R2-P3Protocols-AR.dc.html",
+    "Mac-StorePictures1360R2-P4KillSwitch-EN.dc.html",
+    "Mac-StorePictures1360R2-P4KillSwitch-AR.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -5205,6 +5277,56 @@
       "fill": "gray",
       "size": "l",
       "text": "Mac App Store pictures, Securezone for Mac 5.0.9 (proposal). English set: store language en-US (the other 9 English-set languages show it). Arabic set: ar-SA.\nBase: the 4 + 4 renders of the release commit with demo data (same screens, same order). The app windows are cut from them at their own edges and scaled to 88 %; nothing in the app UI is redrawn or changed.\nHeadlines (the brief's words; the Arabic Kill Switch name and its line are the Mac app's own strings, MacText killSwitchNote and SETTINGS.KILL_SWITCH):\n1. window and menu bar panel, connected. EN: \"Fast VPN\" / \"Connect in one click from the menu bar\". AR: \"VPN سريع\" / \"اتصل بنقرة واحدة من شريط القائمة\". AR back-translation: \"Fast VPN\" / \"Connect with one click from the menu bar\".\n2. Choose Location. EN: \"Choose your location\". AR: \"اختر موقعك\". AR back-translation: \"Choose your location\".\n3. Settings › Protocols. EN: \"Modern VPN protocols\" / \"Or let Smart Protocol choose\". AR: \"بروتوكولات VPN حديثة\" / \"أو دع البروتوكول الذكي يختار\". AR back-translation: \"Modern VPN protocols\" / \"Or let the smart protocol choose\".\n4. Settings › General (Kill Switch). EN: \"Kill Switch\" / \"Blocks the internet if the VPN drops\". AR: \"مفتاح إيقاف الانترنت\" / \"يحجب الإنترنت إذا انقطع اتصال VPN\". AR back-translation: \"Internet stop switch\" (the app's own Arabic name for Kill Switch) / \"Blocks the internet if the VPN connection drops\".\nStyle, from the iPhone 5.0.8 store pictures: blue vertical gradient #0D2683 → #2F4EB6 → #1E3277 with soft arcs; headline centred above the screen, heavy, fill #F3F4F8 → #C9D1E6; subline #EBEFFA. Headline 168 px (AR 172 px), subline 70 px, on the 2880 × 1800 file.\nFonts: the iPhone pictures use the system font (SF Pro). The runner has no Apple fonts, so the files use Inter Display ExtraBold and Inter SemiBold (Latin) and Noto Sans Arabic ExtraBold and SemiBold (Arabic), both SIL Open Font License, drawn into the pixels.\nContrast (WCAG 2), on the darkest and lightest header blue (#102A88 to #1E3A9C): headline #C9D1E6 at least 6.3:1, subline #EBEFFA at least 8.0:1.\nNot used (board rules): server or country numbers, other names, \"free\", \"ads\", badges, stars, download counts, \"no logs\", speed claims.\nFiles: 2880 × 1800 PNG, RGB, no alpha, in design-canvas/project/store/."
+    },
+    "mac-blk-Proposal1360R2": {
+      "x": 0,
+      "y": 29892,
+      "text": "Proposal — VPN-1360 round 2",
+      "kind": "title1",
+      "maxW": 2400,
+      "page": "mac",
+      "color": "blue"
+    },
+    "mac-Proposal1360R2-P1FastVPN": {
+      "x": 0,
+      "y": 30592,
+      "text": "Proposal — VPN-1360 round 2 · Mac App Store picture 1: window and menu bar panel, connected",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "mac"
+    },
+    "mac-Proposal1360R2-P2Location": {
+      "x": 0,
+      "y": 32192,
+      "text": "Proposal — VPN-1360 round 2 · Mac App Store picture 2: Choose Location",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "mac"
+    },
+    "mac-Proposal1360R2-P3Protocols": {
+      "x": 0,
+      "y": 33792,
+      "text": "Proposal — VPN-1360 round 2 · Mac App Store picture 3: Settings › Protocols",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "mac"
+    },
+    "mac-Proposal1360R2-P4KillSwitch": {
+      "x": 0,
+      "y": 35392,
+      "text": "Proposal — VPN-1360 round 2 · Mac App Store picture 4: Settings › General (Kill Switch)",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "mac"
+    },
+    "mac-Proposal1360R2-spec": {
+      "x": 3080,
+      "y": 30892,
+      "w": 760,
+      "page": "mac",
+      "fill": "gray",
+      "size": "l",
+      "text": "Round 2 (card f237b204, changes requested 2026-12-04: \"the app inside a Mac\"). Same 4 + 4 screens, order, headlines, fonts, colours and background as round 1 (block \"Proposal — VPN-1360\" above; its files are now in store/round1/).\nNew: each picture shows the app on the screen of a drawn, generic laptop, seen from the front: aluminium lid edge #C9CCD2 → #9EA2AA, black bezel #0B0C0F (side 30 px, top 30 px, chin 36 px), a small camera dot, and the top of an aluminium base #F0F1F4 → #AEB1B8 with an opening notch. The base runs off the bottom edge. No logo, no Apple image, no photo. Drawn in CSS.\nScreen 1952 × 1220 (16:10). On it a desktop: wallpaper from Securezone colours (Palette.darkBlue #1b1c4c → splashBottom #2c40a2 → #4d68cf, with a soft splashTop #7691e8 light), a thin menu bar (rgba(10,14,40,.42)) with only the app's own menu bar item (SF Symbol lock.shield.fill, MacMenuBarView.swift:379; cut from the render, not redrawn). Arabic: the menu bar item is on the left, as macOS does in right-to-left languages.\nApp windows, the menu bar panel (picture 1, with the item highlighted as when the panel is open) and the item are cut from the same renders of rc/mac-1 with demo data, at 74.5 % (round 1: 88 %). Window shadow 0 36 px 90 px rgba(0,0,0,.55).\nFiles: 2880 × 1800 PNG, RGB, no alpha, in design-canvas/project/store/ (same names as round 1)."
     }
   }
 }
