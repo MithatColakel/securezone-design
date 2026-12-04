@@ -1871,6 +1871,1638 @@
       "h": 1180,
       "page": "ipad",
       "title": "Live — Black Friday 2026 (VPN-1064, VPN-1265) · sz_app_open · szf_black_friday Version 2 · Free trial, Yearly selected (never subscribed) · app screenshot at app start, Securezone 5.0.8 (3), iPad simulator, 2026-11-30 (VPN-1312) · iPad · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EN.dc.html": {
+      "x": 0,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-AR.dc.html": {
+      "x": 455,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-DE.dc.html": {
+      "x": 910,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-ES.dc.html": {
+      "x": 1365,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-FR.dc.html": {
+      "x": 1820,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-HE.dc.html": {
+      "x": 2275,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-JA.dc.html": {
+      "x": 2730,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-PT.dc.html": {
+      "x": 3185,
+      "y": 32700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EN.dc.html": {
+      "x": 0,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-AR.dc.html": {
+      "x": 455,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-DE.dc.html": {
+      "x": 910,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-ES.dc.html": {
+      "x": 1365,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-FR.dc.html": {
+      "x": 1820,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-HE.dc.html": {
+      "x": 2275,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-JA.dc.html": {
+      "x": 2730,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-PT.dc.html": {
+      "x": 3185,
+      "y": 33767,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-EN.dc.html": {
+      "x": 0,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-AR.dc.html": {
+      "x": 455,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-DE.dc.html": {
+      "x": 910,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-ES.dc.html": {
+      "x": 1365,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-FR.dc.html": {
+      "x": 1820,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-HE.dc.html": {
+      "x": 2275,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-JA.dc.html": {
+      "x": 2730,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-Trial-PT.dc.html": {
+      "x": 3185,
+      "y": 34834,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-AR.dc.html": {
+      "x": 455,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-DE.dc.html": {
+      "x": 910,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-ES.dc.html": {
+      "x": 1365,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-FR.dc.html": {
+      "x": 1820,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-HE.dc.html": {
+      "x": 2275,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-JA.dc.html": {
+      "x": 2730,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-PT.dc.html": {
+      "x": 3185,
+      "y": 35901,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html": {
+      "x": 455,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-DE.dc.html": {
+      "x": 910,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-ES.dc.html": {
+      "x": 1365,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-FR.dc.html": {
+      "x": 1820,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-HE.dc.html": {
+      "x": 2275,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-JA.dc.html": {
+      "x": 2730,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-PT.dc.html": {
+      "x": 3185,
+      "y": 36968,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html": {
+      "x": 455,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-DE.dc.html": {
+      "x": 910,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-ES.dc.html": {
+      "x": 1365,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-FR.dc.html": {
+      "x": 1820,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-HE.dc.html": {
+      "x": 2275,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-JA.dc.html": {
+      "x": 2730,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html": {
+      "x": 3185,
+      "y": 38035,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EN.dc.html": {
+      "x": 0,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-AR.dc.html": {
+      "x": 473,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-DE.dc.html": {
+      "x": 946,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · DE"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-ES.dc.html": {
+      "x": 1419,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · ES"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-FR.dc.html": {
+      "x": 1892,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · FR"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-HE.dc.html": {
+      "x": 2365,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · HE"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-JA.dc.html": {
+      "x": 2838,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · JA"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-PT.dc.html": {
+      "x": 3311,
+      "y": 39102,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · PT"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EN.dc.html": {
+      "x": 0,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-AR.dc.html": {
+      "x": 473,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-DE.dc.html": {
+      "x": 946,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · DE"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-ES.dc.html": {
+      "x": 1419,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · ES"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-FR.dc.html": {
+      "x": 1892,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · FR"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-HE.dc.html": {
+      "x": 2365,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · HE"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-JA.dc.html": {
+      "x": 2838,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · JA"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-PT.dc.html": {
+      "x": 3311,
+      "y": 40354,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 393 × 852 pt · PT"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-EN.dc.html": {
+      "x": 0,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-AR.dc.html": {
+      "x": 473,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-DE.dc.html": {
+      "x": 946,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · DE"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-ES.dc.html": {
+      "x": 1419,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · ES"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-FR.dc.html": {
+      "x": 1892,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · FR"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-HE.dc.html": {
+      "x": 2365,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · HE"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-JA.dc.html": {
+      "x": 2838,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · JA"
+    },
+    "iPhone393-szf_new_year-NewYear-Trial-PT.dc.html": {
+      "x": 3311,
+      "y": 41606,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 393 × 852 pt · PT"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-AR.dc.html": {
+      "x": 473,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-DE.dc.html": {
+      "x": 946,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · DE"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-ES.dc.html": {
+      "x": 1419,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · ES"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-FR.dc.html": {
+      "x": 1892,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · FR"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-HE.dc.html": {
+      "x": 2365,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · HE"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-JA.dc.html": {
+      "x": 2838,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · JA"
+    },
+    "iPhone393-szf_new_year-NewYear-NoOffer-PT.dc.html": {
+      "x": 3311,
+      "y": 42858,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 393 × 852 pt · PT"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 44110,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html": {
+      "x": 473,
+      "y": 44110,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 45362,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone 393 × 852 pt · EN"
+    },
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html": {
+      "x": 473,
+      "y": 45362,
+      "w": 393,
+      "h": 852,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone 393 × 852 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EN.dc.html": {
+      "x": 0,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-AR.dc.html": {
+      "x": 482,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-DE.dc.html": {
+      "x": 964,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · DE"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-ES.dc.html": {
+      "x": 1446,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · ES"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-FR.dc.html": {
+      "x": 1928,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · FR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-HE.dc.html": {
+      "x": 2410,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · HE"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-JA.dc.html": {
+      "x": 2892,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · JA"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-PT.dc.html": {
+      "x": 3374,
+      "y": 46614,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · PT"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EN.dc.html": {
+      "x": 0,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-AR.dc.html": {
+      "x": 482,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-DE.dc.html": {
+      "x": 964,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · DE"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-ES.dc.html": {
+      "x": 1446,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · ES"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-FR.dc.html": {
+      "x": 1928,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · FR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-HE.dc.html": {
+      "x": 2410,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · HE"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-JA.dc.html": {
+      "x": 2892,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · JA"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-PT.dc.html": {
+      "x": 3374,
+      "y": 47888,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone 402 × 874 pt · PT"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-EN.dc.html": {
+      "x": 0,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-AR.dc.html": {
+      "x": 482,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-DE.dc.html": {
+      "x": 964,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · DE"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-ES.dc.html": {
+      "x": 1446,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · ES"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-FR.dc.html": {
+      "x": 1928,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · FR"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-HE.dc.html": {
+      "x": 2410,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · HE"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-JA.dc.html": {
+      "x": 2892,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · JA"
+    },
+    "iPhone402-szf_new_year-NewYear-Trial-PT.dc.html": {
+      "x": 3374,
+      "y": 49162,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone 402 × 874 pt · PT"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-AR.dc.html": {
+      "x": 482,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-DE.dc.html": {
+      "x": 964,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · DE"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-ES.dc.html": {
+      "x": 1446,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · ES"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-FR.dc.html": {
+      "x": 1928,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · FR"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-HE.dc.html": {
+      "x": 2410,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · HE"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-JA.dc.html": {
+      "x": 2892,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · JA"
+    },
+    "iPhone402-szf_new_year-NewYear-NoOffer-PT.dc.html": {
+      "x": 3374,
+      "y": 50436,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone 402 × 874 pt · PT"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 51710,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html": {
+      "x": 482,
+      "y": 51710,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 52984,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html": {
+      "x": 482,
+      "y": 52984,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EN.dc.html": {
+      "x": 0,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-AR.dc.html": {
+      "x": 520,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-DE.dc.html": {
+      "x": 1040,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · DE"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-ES.dc.html": {
+      "x": 1560,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · ES"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-FR.dc.html": {
+      "x": 2080,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · FR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-HE.dc.html": {
+      "x": 2600,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-JA.dc.html": {
+      "x": 3120,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · JA"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-PT.dc.html": {
+      "x": 3640,
+      "y": 54258,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · PT"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EN.dc.html": {
+      "x": 0,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-AR.dc.html": {
+      "x": 520,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-DE.dc.html": {
+      "x": 1040,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · DE"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-ES.dc.html": {
+      "x": 1560,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · ES"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-FR.dc.html": {
+      "x": 2080,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · FR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-HE.dc.html": {
+      "x": 2600,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-JA.dc.html": {
+      "x": 3120,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · JA"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-PT.dc.html": {
+      "x": 3640,
+      "y": 55614,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPhone Pro Max 440 × 956 pt · PT"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-EN.dc.html": {
+      "x": 0,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-AR.dc.html": {
+      "x": 520,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-DE.dc.html": {
+      "x": 1040,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · DE"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-ES.dc.html": {
+      "x": 1560,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · ES"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-FR.dc.html": {
+      "x": 2080,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · FR"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-HE.dc.html": {
+      "x": 2600,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-JA.dc.html": {
+      "x": 3120,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · JA"
+    },
+    "iPhone440-szf_new_year-NewYear-Trial-PT.dc.html": {
+      "x": 3640,
+      "y": 56970,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · PT"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-AR.dc.html": {
+      "x": 520,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-DE.dc.html": {
+      "x": 1040,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · DE"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-ES.dc.html": {
+      "x": 1560,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · ES"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-FR.dc.html": {
+      "x": 2080,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · FR"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-HE.dc.html": {
+      "x": 2600,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-JA.dc.html": {
+      "x": 3120,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · JA"
+    },
+    "iPhone440-szf_new_year-NewYear-NoOffer-PT.dc.html": {
+      "x": 3640,
+      "y": 58326,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPhone Pro Max 440 × 956 pt · PT"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 59682,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html": {
+      "x": 520,
+      "y": 59682,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 61038,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html": {
+      "x": 520,
+      "y": 61038,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EN.dc.html": {
+      "x": 0,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-AR.dc.html": {
+      "x": 900,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-DE.dc.html": {
+      "x": 1800,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-ES.dc.html": {
+      "x": 2700,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-FR.dc.html": {
+      "x": 3600,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-HE.dc.html": {
+      "x": 4500,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-JA.dc.html": {
+      "x": 5400,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-PT.dc.html": {
+      "x": 6300,
+      "y": 39100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · PT"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EN.dc.html": {
+      "x": 0,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-AR.dc.html": {
+      "x": 900,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-DE.dc.html": {
+      "x": 1800,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-ES.dc.html": {
+      "x": 2700,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-FR.dc.html": {
+      "x": 3600,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-HE.dc.html": {
+      "x": 4500,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-JA.dc.html": {
+      "x": 5400,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-PT.dc.html": {
+      "x": 6300,
+      "y": 40680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · no end date · iPad 820 × 1180 pt · PT"
+    },
+    "iPad-szf_new_year-NewYear-Trial-EN.dc.html": {
+      "x": 0,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-Trial-AR.dc.html": {
+      "x": 900,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-Trial-DE.dc.html": {
+      "x": 1800,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-Trial-ES.dc.html": {
+      "x": 2700,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-Trial-FR.dc.html": {
+      "x": 3600,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-Trial-HE.dc.html": {
+      "x": 4500,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-Trial-JA.dc.html": {
+      "x": 5400,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-Trial-PT.dc.html": {
+      "x": 6300,
+      "y": 42260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Free trial, Yearly selected (never subscribed) · no end date (not an Offer state) · iPad 820 × 1180 pt · PT"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-AR.dc.html": {
+      "x": 900,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-DE.dc.html": {
+      "x": 1800,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-ES.dc.html": {
+      "x": 2700,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-FR.dc.html": {
+      "x": 3600,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-HE.dc.html": {
+      "x": 4500,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-JA.dc.html": {
+      "x": 5400,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-NoOffer-PT.dc.html": {
+      "x": 6300,
+      "y": 43840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · No offer, Yearly selected (can get neither) · no end date (not an Offer state) · iPad 820 × 1180 pt · PT"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html": {
+      "x": 900,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-DE.dc.html": {
+      "x": 1800,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-ES.dc.html": {
+      "x": 2700,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-FR.dc.html": {
+      "x": 3600,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-HE.dc.html": {
+      "x": 4500,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-JA.dc.html": {
+      "x": 5400,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-PT.dc.html": {
+      "x": 6300,
+      "y": 45420,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Yearly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · PT"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html": {
+      "x": 0,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html": {
+      "x": 900,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-DE.dc.html": {
+      "x": 1800,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · DE"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-ES.dc.html": {
+      "x": 2700,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · ES"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-FR.dc.html": {
+      "x": 3600,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · FR"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-HE.dc.html": {
+      "x": 4500,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-JA.dc.html": {
+      "x": 5400,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · JA"
+    },
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html": {
+      "x": 6300,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · PT"
     }
   },
   "order": [
@@ -2104,7 +3736,211 @@
     "iPad-Proposal1145-P1TimeWall-ArmB-EN.dc.html",
     "iPad-Proposal1145-P1TimeWall-ArmA-AR.dc.html",
     "iPad-Proposal1145-P1TimeWall-FormerSubscriber-AR.dc.html",
-    "iPad-Proposal1145-P1TimeWall-ArmB-AR.dc.html"
+    "iPad-Proposal1145-P1TimeWall-ArmB-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-PT.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-PT.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-Trial-PT.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-NoOffer-PT.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferYearly-EndDate-PT.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-DE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-ES.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-FR.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-HE.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-JA.dc.html",
+    "iPhoneSE-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-AR.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-DE.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-ES.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-FR.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-HE.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-JA.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-PT.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-AR.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-DE.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-ES.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-FR.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-HE.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-JA.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-PT.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-AR.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-DE.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-ES.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-FR.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-HE.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-JA.dc.html",
+    "iPhone393-szf_new_year-NewYear-Trial-PT.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-AR.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-DE.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-ES.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-FR.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-HE.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-JA.dc.html",
+    "iPhone393-szf_new_year-NewYear-NoOffer-PT.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html",
+    "iPhone393-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-DE.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-ES.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-FR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-HE.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-JA.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-PT.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-DE.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-ES.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-FR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-HE.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-JA.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-PT.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-DE.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-ES.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-FR.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-HE.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-JA.dc.html",
+    "iPhone402-szf_new_year-NewYear-Trial-PT.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-DE.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-ES.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-FR.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-HE.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-JA.dc.html",
+    "iPhone402-szf_new_year-NewYear-NoOffer-PT.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html",
+    "iPhone402-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-DE.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-ES.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-FR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-HE.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-JA.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-PT.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-DE.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-ES.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-FR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-HE.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-JA.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-PT.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-DE.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-ES.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-FR.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-HE.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-JA.dc.html",
+    "iPhone440-szf_new_year-NewYear-Trial-PT.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-DE.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-ES.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-FR.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-HE.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-JA.dc.html",
+    "iPhone440-szf_new_year-NewYear-NoOffer-PT.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html",
+    "iPhone440-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EN.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-AR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-DE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-ES.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-FR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-HE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-JA.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-PT.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EN.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-AR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-DE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-ES.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-FR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-HE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-JA.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-PT.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-EN.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-AR.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-DE.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-ES.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-FR.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-HE.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-JA.dc.html",
+    "iPad-szf_new_year-NewYear-Trial-PT.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-EN.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-AR.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-DE.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-ES.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-FR.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-HE.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-JA.dc.html",
+    "iPad-szf_new_year-NewYear-NoOffer-PT.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-EN.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-AR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-DE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-ES.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-FR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-HE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-JA.dc.html",
+    "iPad-szf_new_year-NewYear-OfferYearly-EndDate-PT.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-EN.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-AR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-DE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-ES.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-FR.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-HE.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-JA.dc.html",
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html"
   ],
   "notes": {
     "iphone-Products": {
@@ -3500,6 +5336,282 @@
       "fill": "gray",
       "size": "l",
       "text": "black_friday_flow · Version 3 (szf_black_friday_v3): no iPad picture. The iPad pictures of the push on VPN-1312 show Version 2, before Version 3 went live (2026-11-30 17:47 UTC), so they are not used here. Audiences, offer, texts, approvals and end: see the iPhone page, same row."
+    },
+    "iphone-blk-VPN1493": {
+      "x": 0,
+      "y": 32000,
+      "text": "Proposal — VPN-1493 · szf_new_year (New Year 2027) · one new Adapty flow for sz_app_open (app start) and the New Year push placement · live Sat 26 Dec 06:00 UTC to Fri 8 Jan 06:00 UTC",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "color": "blue"
+    },
+    "ipad-blk-VPN1493": {
+      "x": 0,
+      "y": 38400,
+      "text": "Proposal — VPN-1493 · szf_new_year (New Year 2027) · one new Adapty flow for sz_app_open (app start) and the New Year push placement · live Sat 26 Dec 06:00 UTC to Fri 8 Jan 06:00 UTC",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "color": "blue"
+    },
+    "iphone-VPN1493-iPhoneSE-OfferYearly": {
+      "x": 0,
+      "y": 32400,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · Offer, Yearly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhoneSE-OfferWeekly": {
+      "x": 0,
+      "y": 33467,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · Offer, Weekly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhoneSE-Trial": {
+      "x": 0,
+      "y": 34534,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · Free trial, Yearly selected (never subscribed) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhoneSE-NoOffer": {
+      "x": 0,
+      "y": 35601,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · No offer, Yearly selected (can get neither) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhoneSE-OfferYearly-EndDate": {
+      "x": 0,
+      "y": 36668,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · Offer, Yearly selected (paid before, not premium now) · with end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhoneSE-OfferWeekly-EndDate": {
+      "x": 0,
+      "y": 37735,
+      "text": "Proposal — VPN-1493 · iPhone SE 375 × 667 pt · Offer, Weekly selected (paid before, not premium now) · with end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-OfferYearly": {
+      "x": 0,
+      "y": 38802,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · Offer, Yearly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-OfferWeekly": {
+      "x": 0,
+      "y": 40054,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · Offer, Weekly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-Trial": {
+      "x": 0,
+      "y": 41306,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · Free trial, Yearly selected (never subscribed) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-NoOffer": {
+      "x": 0,
+      "y": 42558,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · No offer, Yearly selected (can get neither) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-OfferYearly-EndDate": {
+      "x": 0,
+      "y": 43810,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · Offer, Yearly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone393-OfferWeekly-EndDate": {
+      "x": 0,
+      "y": 45062,
+      "text": "Proposal — VPN-1493 · iPhone 393 × 852 pt · Offer, Weekly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-OfferYearly": {
+      "x": 0,
+      "y": 46314,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · Offer, Yearly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-OfferWeekly": {
+      "x": 0,
+      "y": 47588,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · Offer, Weekly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-Trial": {
+      "x": 0,
+      "y": 48862,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · Free trial, Yearly selected (never subscribed) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-NoOffer": {
+      "x": 0,
+      "y": 50136,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · No offer, Yearly selected (can get neither) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-OfferYearly-EndDate": {
+      "x": 0,
+      "y": 51410,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · Offer, Yearly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone402-OfferWeekly-EndDate": {
+      "x": 0,
+      "y": 52684,
+      "text": "Proposal — VPN-1493 · iPhone 402 × 874 pt · Offer, Weekly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-OfferYearly": {
+      "x": 0,
+      "y": 53958,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · Offer, Yearly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-OfferWeekly": {
+      "x": 0,
+      "y": 55314,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · Offer, Weekly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-Trial": {
+      "x": 0,
+      "y": 56670,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · Free trial, Yearly selected (never subscribed) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-NoOffer": {
+      "x": 0,
+      "y": 58026,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · No offer, Yearly selected (can get neither) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-OfferYearly-EndDate": {
+      "x": 0,
+      "y": 59382,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · Offer, Yearly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "iphone-VPN1493-iPhone440-OfferWeekly-EndDate": {
+      "x": 0,
+      "y": 60738,
+      "text": "Proposal — VPN-1493 · iPhone Pro Max 440 × 956 pt · Offer, Weekly selected (paid before, not premium now) · with end date · EN · AR",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone"
+    },
+    "ipad-VPN1493-iPad-OfferYearly": {
+      "x": 0,
+      "y": 38800,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · Offer, Yearly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "ipad-VPN1493-iPad-OfferWeekly": {
+      "x": 0,
+      "y": 40380,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · Offer, Weekly selected (paid before, not premium now) · no end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "ipad-VPN1493-iPad-Trial": {
+      "x": 0,
+      "y": 41960,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · Free trial, Yearly selected (never subscribed) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "ipad-VPN1493-iPad-NoOffer": {
+      "x": 0,
+      "y": 43540,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · No offer, Yearly selected (can get neither) · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "ipad-VPN1493-iPad-OfferYearly-EndDate": {
+      "x": 0,
+      "y": 45120,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · Offer, Yearly selected (paid before, not premium now) · with end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "ipad-VPN1493-iPad-OfferWeekly-EndDate": {
+      "x": 0,
+      "y": 46700,
+      "text": "Proposal — VPN-1493 · iPad 820 × 1180 pt · Offer, Weekly selected (paid before, not premium now) · with end date · EN · AR · DE · ES · FR · HE · JA · PT",
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad"
+    },
+    "iphone-VPN1493-n": {
+      "x": 3680,
+      "y": 32700,
+      "w": 960,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-1493 · szf_new_year · New Year screen (one Adapty flow; later changes are new versions of it).\n• Who sees it: users who are not premium, at app start (sz_app_open, at most once per app start, after the onboarding, never inside it) and from the New Year push of Fri 1 Jan 16:00 UTC (new push placement). Premium users: \"Has premium today\" first, nothing shows.\n• States: Offer, Yearly selected / Offer, Weekly selected (paid before, not premium now; Yearly first year at the offer price of sz_year_bf75_1y) · Free trial (never subscribed; 3 days free) · No offer (normal prices). Products per state as on Black Friday.\n• Only the Offer states talk about a lower price: struck normal Yearly price, the offer price, and the pill. Weekly selected: the button and the line under it give the Weekly price only. Trial and No offer: no New Year price, no \"lower price\" words, no end date.\n• Prices: only price fields, shown as [offer price] = offer price of sz_year_bf75_1y; [price] = the plan's normal price (the struck old price is the normal Yearly price); [price per week] = Yearly price per week. No typed price, percent or currency. The \"up to 75% off\" words of Black Friday are gone (typed percent).\n• End date (one choice on the card): rows \"with end date\" show the Yearly pill \"Until 7 Jan\" instead of \"New Year offer\". Only in the Offer states. Drawn for every language at iPhone SE and iPad, EN and AR at the other sizes.\n• Layout (fix of the Black Friday 375-pt problem): the plans, the button, the renewal line and Terms · Privacy are in the pinned footer. The picture takes the free height above the footer (48 to 170 pt on iPhone, up to 240 pt on iPad), so there is no empty band in any state. iPhone SE first view is complete in all 8 languages and all states (✕, Restore, headline, both plans with prices, button, Terms, Privacy).\n• Picture: NewYear-hero.png (clock at midnight, fireworks, confetti; no text, no religious symbol), PNG 1086 × 510 for Adapty, transparent.\n• Tokens: the Black Friday flow's theme (bg #000000, row #15151A, rowOn #1D1A0D, rowLine #2C2C33, gold #FFC700, ink #FFFFFF, ink2 #B5B5BF, onGold #000000) and its type styles (h1 26/31 bold, msg 15/21, feat 14 medium, name 17/20 bold, pill 12 bold, paid 14/19 semibold, line 13/18, btn 17 bold, renew 12/17, links 12 medium). Plan row padding 12 × 16 (Black Friday: 14 × 16).\n• Texts in 8 languages: task document \"texts\" on VPN-1493. Renders use a fallback font (no Apple fonts on the runner)."
+    },
+    "ipad-VPN1493-n": {
+      "x": 7240,
+      "y": 39100,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-1493 · szf_new_year · New Year screen (one Adapty flow; later changes are new versions of it).\n• Who sees it: users who are not premium, at app start (sz_app_open, at most once per app start, after the onboarding, never inside it) and from the New Year push of Fri 1 Jan 16:00 UTC (new push placement). Premium users: \"Has premium today\" first, nothing shows.\n• States: Offer, Yearly selected / Offer, Weekly selected (paid before, not premium now; Yearly first year at the offer price of sz_year_bf75_1y) · Free trial (never subscribed; 3 days free) · No offer (normal prices). Products per state as on Black Friday.\n• Only the Offer states talk about a lower price: struck normal Yearly price, the offer price, and the pill. Weekly selected: the button and the line under it give the Weekly price only. Trial and No offer: no New Year price, no \"lower price\" words, no end date.\n• Prices: only price fields, shown as [offer price] = offer price of sz_year_bf75_1y; [price] = the plan's normal price (the struck old price is the normal Yearly price); [price per week] = Yearly price per week. No typed price, percent or currency. The \"up to 75% off\" words of Black Friday are gone (typed percent).\n• End date (one choice on the card): rows \"with end date\" show the Yearly pill \"Until 7 Jan\" instead of \"New Year offer\". Only in the Offer states. Drawn for every language at iPhone SE and iPad, EN and AR at the other sizes.\n• Layout (fix of the Black Friday 375-pt problem): the plans, the button, the renewal line and Terms · Privacy are in the pinned footer. The picture takes the free height above the footer (48 to 170 pt on iPhone, up to 240 pt on iPad), so there is no empty band in any state. iPhone SE first view is complete in all 8 languages and all states (✕, Restore, headline, both plans with prices, button, Terms, Privacy).\n• Picture: NewYear-hero.png (clock at midnight, fireworks, confetti; no text, no religious symbol), PNG 1086 × 510 for Adapty, transparent.\n• Tokens: the Black Friday flow's theme (bg #000000, row #15151A, rowOn #1D1A0D, rowLine #2C2C33, gold #FFC700, ink #FFFFFF, ink2 #B5B5BF, onGold #000000) and its type styles (h1 26/31 bold, msg 15/21, feat 14 medium, name 17/20 bold, pill 12 bold, paid 14/19 semibold, line 13/18, btn 17 bold, renew 12/17, links 12 medium). Plan row padding 12 × 16 (Black Friday: 14 × 16).\n• Texts in 8 languages: task document \"texts\" on VPN-1493. Renders use a fallback font (no Apple fonts on the runner)."
     }
   }
 }
