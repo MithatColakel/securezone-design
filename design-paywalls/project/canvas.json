@@ -3503,6 +3503,230 @@
       "h": 1180,
       "page": "ipad",
       "title": "Proposal — VPN-1493 · szf_new_year · New Year · Offer, Weekly selected (paid before, not premium now) · with end date · iPad 820 × 1180 pt · PT"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-EN.dc.html": {
+      "x": 0,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-AR.dc.html": {
+      "x": 455,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-DE.dc.html": {
+      "x": 910,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-ES.dc.html": {
+      "x": 1365,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-FR.dc.html": {
+      "x": 1820,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-HE.dc.html": {
+      "x": 2275,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-JA.dc.html": {
+      "x": 2730,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-PT.dc.html": {
+      "x": 3185,
+      "y": 63700,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-AR.dc.html": {
+      "x": 455,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-DE.dc.html": {
+      "x": 910,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · DE"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-ES.dc.html": {
+      "x": 1365,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · ES"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-FR.dc.html": {
+      "x": 1820,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · FR"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-HE.dc.html": {
+      "x": 2275,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · HE"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-JA.dc.html": {
+      "x": 2730,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · JA"
+    },
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-PT.dc.html": {
+      "x": 3185,
+      "y": 65067,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone SE 375 × 667 pt · PT"
+    },
+    "iPhone440-sz_winback_v1-WinBack-Offer-EN.dc.html": {
+      "x": 0,
+      "y": 66434,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-sz_winback_v1-WinBack-Offer-AR.dc.html": {
+      "x": 520,
+      "y": 66434,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-sz_winback_v1-WinBack-Offer-HE.dc.html": {
+      "x": 1040,
+      "y": 66434,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 68090,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone Pro Max 440 × 956 pt · EN"
+    },
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-AR.dc.html": {
+      "x": 520,
+      "y": 68090,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone Pro Max 440 × 956 pt · AR"
+    },
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-HE.dc.html": {
+      "x": 1040,
+      "y": 68090,
+      "w": 440,
+      "h": 956,
+      "page": "iphone",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPhone Pro Max 440 × 956 pt · HE"
+    },
+    "iPad-sz_winback_v1-WinBack-Offer-EN.dc.html": {
+      "x": 0,
+      "y": 49900,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-sz_winback_v1-WinBack-Offer-AR.dc.html": {
+      "x": 900,
+      "y": 49900,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-sz_winback_v1-WinBack-Offer-HE.dc.html": {
+      "x": 1800,
+      "y": 49900,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPad 820 × 1180 pt · HE"
+    },
+    "iPad-sz_winback_v1-WinBack-NoOffer-EN.dc.html": {
+      "x": 0,
+      "y": 51780,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPad 820 × 1180 pt · EN"
+    },
+    "iPad-sz_winback_v1-WinBack-NoOffer-AR.dc.html": {
+      "x": 900,
+      "y": 51780,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPad 820 × 1180 pt · AR"
+    },
+    "iPad-sz_winback_v1-WinBack-NoOffer-HE.dc.html": {
+      "x": 1800,
+      "y": 51780,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · No offer (the App Store does not give the offer) · iPad 820 × 1180 pt · HE"
     }
   },
   "order": [
@@ -3940,7 +4164,35 @@
     "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-FR.dc.html",
     "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-HE.dc.html",
     "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-JA.dc.html",
-    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html"
+    "iPad-szf_new_year-NewYear-OfferWeekly-EndDate-PT.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-EN.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-AR.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-DE.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-ES.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-FR.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-HE.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-JA.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-Offer-PT.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-EN.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-AR.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-DE.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-ES.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-FR.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-HE.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-JA.dc.html",
+    "iPhoneSE-sz_winback_v1-WinBack-NoOffer-PT.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-Offer-EN.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-Offer-AR.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-Offer-HE.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-EN.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-AR.dc.html",
+    "iPhone440-sz_winback_v1-WinBack-NoOffer-HE.dc.html",
+    "iPad-sz_winback_v1-WinBack-Offer-EN.dc.html",
+    "iPad-sz_winback_v1-WinBack-Offer-AR.dc.html",
+    "iPad-sz_winback_v1-WinBack-Offer-HE.dc.html",
+    "iPad-sz_winback_v1-WinBack-NoOffer-EN.dc.html",
+    "iPad-sz_winback_v1-WinBack-NoOffer-AR.dc.html",
+    "iPad-sz_winback_v1-WinBack-NoOffer-HE.dc.html"
   ],
   "notes": {
     "iphone-Products": {
@@ -5612,6 +5864,90 @@
       "fill": "gray",
       "size": "m",
       "text": "Proposal — VPN-1493 · szf_new_year · New Year screen (one Adapty flow; later changes are new versions of it).\n• Who sees it: users who are not premium, at app start (sz_app_open, at most once per app start, after the onboarding, never inside it) and from the New Year push of Fri 1 Jan 16:00 UTC (new push placement). Premium users: \"Has premium today\" first, nothing shows.\n• States: Offer, Yearly selected / Offer, Weekly selected (paid before, not premium now; Yearly first year at the offer price of sz_year_bf75_1y) · Free trial (never subscribed; 3 days free) · No offer (normal prices). Products per state as on Black Friday.\n• Only the Offer states talk about a lower price: struck normal Yearly price, the offer price, and the pill. Weekly selected: the button and the line under it give the Weekly price only. Trial and No offer: no New Year price, no \"lower price\" words, no end date.\n• Prices: only price fields, shown as [offer price] = offer price of sz_year_bf75_1y; [price] = the plan's normal price (the struck old price is the normal Yearly price); [price per week] = Yearly price per week. No typed price, percent or currency. The \"up to 75% off\" words of Black Friday are gone (typed percent).\n• End date (one choice on the card): rows \"with end date\" show the Yearly pill \"Until 7 Jan\" instead of \"New Year offer\". Only in the Offer states. Drawn for every language at iPhone SE and iPad, EN and AR at the other sizes.\n• Layout (fix of the Black Friday 375-pt problem): the plans, the button, the renewal line and Terms · Privacy are in the pinned footer. The picture takes the free height above the footer (48 to 170 pt on iPhone, up to 240 pt on iPad), so there is no empty band in any state. iPhone SE first view is complete in all 8 languages and all states (✕, Restore, headline, both plans with prices, button, Terms, Privacy).\n• Picture: NewYear-hero.png (clock at midnight, fireworks, confetti; no text, no religious symbol), PNG 1086 × 510 for Adapty, transparent.\n• Tokens: the Black Friday flow's theme (bg #000000, row #15151A, rowOn #1D1A0D, rowLine #2C2C33, gold #FFC700, ink #FFFFFF, ink2 #B5B5BF, onGold #000000) and its type styles (h1 26/31 bold, msg 15/21, feat 14 medium, name 17/20 bold, pill 12 bold, paid 14/19 semibold, line 13/18, btn 17 bold, renew 12/17, links 12 medium). Plan row padding 12 × 16 (Black Friday: 14 × 16).\n• Texts in 8 languages: task document \"texts\" on VPN-1493. Renders use a fallback font (no Apple fonts on the runner)."
+    },
+    "iphone-blk-VPN2261": {
+      "x": 0,
+      "y": 63000,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "color": "blue",
+      "text": "Proposal — VPN-2261 · sz_winback_v1 (win-back, Weekly + sz_week_back20_2w) · one new Adapty flow for sz_app_open, audience sz_old_sub · offer and no-offer states"
+    },
+    "iphone-VPN2261-n": {
+      "x": 3680,
+      "y": 63700,
+      "w": 960,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-2261 · sz_winback_v1 · win-back screen (one new Adapty flow, no season, no end date).\n• Who sees it: users with no access now who had a subscription or a trial before (audience sz_old_sub), at app open (placement sz_app_open), on its own audience after \"Has premium today\" and above \"All Users\". Premium and trial users never see it. Never in the onboarding, never instead of it.\n• Product: Weekly. Offer: promotional offer sz_week_back20_2w (2 weeks at the offer price, then the normal weekly price). Product, offer and audience as approved; not changed.\n• Offer state (the App Store gives the offer): pill, the offer price for 2 weeks as the main (largest) price, then the normal weekly price; the line under the button repeats both prices and says it renews every week and can be cancelled anytime.\n• No-offer state (the App Store does not give the offer): only the normal weekly price line. No pill, no struck price, no offer, saving or \"back\" price words. \"Welcome back\" stays as a greeting only. The period is the word \"week\", never the product's App Store name.\n• Both states: ✕ close (leading side, 44 pt target), Restore (trailing side), Continue button, renewal line with price and period, Terms of Use · Privacy Policy.\n• Prices: only Adapty price tags, drawn as {offer price} (offer price of sz_week_back20_2w) and {weekly price} (normal price of Weekly). No typed amount, percent or currency. Price tags sit left to right inside ar and he lines (isolate, no RLM/LRM/U+FEFF characters).\n• No season, no date, no countdown, no \"limited time\". Nothing from Black Friday (no BF screen, offer, badge, text, picture or colour): the look is the Securezone weekly paywall (GetPremiumWeeky): picture onboarding4.png, check icon thickyellow.png, close.png.\n• Tokens (design-system tokens.json): background #080b13 with linear gradient darkBlue #1b1c4c → background at 50 %; card bar #171d2e with yellow #ffc700 2 pt border, radius 18; text #ffffff; cGray #b3b7c3; cBlue #7f9fef (Restore); buttonYellow #ffc700 with #000000 text. Type: h1 26/31 semibold, message 15/21, features 15, plan name 17 semibold, main price 18/22 semibold, then-line 13/18, pill 12 bold, button 17 semibold, renewal 12/17, links 12 medium.\n• Contrast (WCAG AA): #ffffff on #080b13 19.7, on #1b1c4c 15.9, on #171d2e 16.8 · cGray on #080b13 9.8, on #1b1c4c 8.0, on #171d2e 8.4 · cBlue on #1b1c4c 6.2 · #000000 on #ffc700 13.4 · yellow border on #080b13 12.6, on #171d2e 10.7. All pass.\n• Layout: the plan card, button, renewal line and links are a pinned footer; the picture takes the free height (it shrinks first at iPhone SE). On iPad one centred block, max 600 pt wide.\n• Sizes: every language at iPhone SE 375 × 667; en, ar, he at iPhone Pro Max 440 × 956 and iPad 820 × 1180.\n• Texts in 8 languages: task document \"texts\" on VPN-2261. Renders use a fallback font (no Apple fonts on the runner)."
+    },
+    "ipad-blk-VPN2261": {
+      "x": 0,
+      "y": 49200,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "color": "blue",
+      "text": "Proposal — VPN-2261 · sz_winback_v1 (win-back, Weekly + sz_week_back20_2w) · one new Adapty flow for sz_app_open, audience sz_old_sub · offer and no-offer states"
+    },
+    "ipad-VPN2261-n": {
+      "x": 2860,
+      "y": 49900,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-2261 · sz_winback_v1 · win-back screen (one new Adapty flow, no season, no end date).\n• Who sees it: users with no access now who had a subscription or a trial before (audience sz_old_sub), at app open (placement sz_app_open), on its own audience after \"Has premium today\" and above \"All Users\". Premium and trial users never see it. Never in the onboarding, never instead of it.\n• Product: Weekly. Offer: promotional offer sz_week_back20_2w (2 weeks at the offer price, then the normal weekly price). Product, offer and audience as approved; not changed.\n• Offer state (the App Store gives the offer): pill, the offer price for 2 weeks as the main (largest) price, then the normal weekly price; the line under the button repeats both prices and says it renews every week and can be cancelled anytime.\n• No-offer state (the App Store does not give the offer): only the normal weekly price line. No pill, no struck price, no offer, saving or \"back\" price words. \"Welcome back\" stays as a greeting only. The period is the word \"week\", never the product's App Store name.\n• Both states: ✕ close (leading side, 44 pt target), Restore (trailing side), Continue button, renewal line with price and period, Terms of Use · Privacy Policy.\n• Prices: only Adapty price tags, drawn as {offer price} (offer price of sz_week_back20_2w) and {weekly price} (normal price of Weekly). No typed amount, percent or currency. Price tags sit left to right inside ar and he lines (isolate, no RLM/LRM/U+FEFF characters).\n• No season, no date, no countdown, no \"limited time\". Nothing from Black Friday (no BF screen, offer, badge, text, picture or colour): the look is the Securezone weekly paywall (GetPremiumWeeky): picture onboarding4.png, check icon thickyellow.png, close.png.\n• Tokens (design-system tokens.json): background #080b13 with linear gradient darkBlue #1b1c4c → background at 50 %; card bar #171d2e with yellow #ffc700 2 pt border, radius 18; text #ffffff; cGray #b3b7c3; cBlue #7f9fef (Restore); buttonYellow #ffc700 with #000000 text. Type: h1 26/31 semibold, message 15/21, features 15, plan name 17 semibold, main price 18/22 semibold, then-line 13/18, pill 12 bold, button 17 semibold, renewal 12/17, links 12 medium.\n• Contrast (WCAG AA): #ffffff on #080b13 19.7, on #1b1c4c 15.9, on #171d2e 16.8 · cGray on #080b13 9.8, on #1b1c4c 8.0, on #171d2e 8.4 · cBlue on #1b1c4c 6.2 · #000000 on #ffc700 13.4 · yellow border on #080b13 12.6, on #171d2e 10.7. All pass.\n• Layout: the plan card, button, renewal line and links are a pinned footer; the picture takes the free height (it shrinks first at iPhone SE). On iPad one centred block, max 600 pt wide.\n• Sizes: every language at iPhone SE 375 × 667; en, ar, he at iPhone Pro Max 440 × 956 and iPad 820 × 1180.\n• Texts in 8 languages: task document \"texts\" on VPN-2261. Renders use a fallback font (no Apple fonts on the runner)."
+    },
+    "iphone-VPN2261-iPhoneSE-Offer": {
+      "x": 0,
+      "y": 63400,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-2261 · iPhone SE 375 × 667 pt · Offer (the App Store gives the offer sz_week_back20_2w)"
+    },
+    "iphone-VPN2261-iPhoneSE-NoOffer": {
+      "x": 0,
+      "y": 64767,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-2261 · iPhone SE 375 × 667 pt · No offer (the App Store does not give the offer)"
+    },
+    "iphone-VPN2261-iPhone440-Offer": {
+      "x": 0,
+      "y": 66134,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-2261 · iPhone Pro Max 440 × 956 pt · Offer (the App Store gives the offer sz_week_back20_2w)"
+    },
+    "iphone-VPN2261-iPhone440-NoOffer": {
+      "x": 0,
+      "y": 67790,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-2261 · iPhone Pro Max 440 × 956 pt · No offer (the App Store does not give the offer)"
+    },
+    "ipad-VPN2261-iPad-Offer": {
+      "x": 0,
+      "y": 49600,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-2261 · iPad 820 × 1180 pt · Offer (the App Store gives the offer sz_week_back20_2w)"
+    },
+    "ipad-VPN2261-iPad-NoOffer": {
+      "x": 0,
+      "y": 51480,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-2261 · iPad 820 × 1180 pt · No offer (the App Store does not give the offer)"
     }
   }
 }
