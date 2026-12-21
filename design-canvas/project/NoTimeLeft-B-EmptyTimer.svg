@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- VPN-2285 alternative B: empty stopwatch ring (the home timer ring: track #515151, cap #FEC800) with a shield. Shield: connectGradientTop #5DB9EB to connectGradientBottom #6F8FEE. -->
+  <defs>
+    <linearGradient id="b-g" x1="0" y1="38" x2="0" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0.2" stop-color="#5DB9EB"/>
+      <stop offset="1" stop-color="#6F8FEE"/>
+    </linearGradient>
+  </defs>
+  <rect x="42" y="3" width="12" height="7" rx="2.5" fill="#515151"/>
+  <rect x="46" y="9" width="4" height="7" fill="#515151"/>
+  <rect x="74" y="17" width="9" height="6" rx="2.5" transform="rotate(45 78.5 20)" fill="#515151"/>
+  <circle cx="48" cy="55" r="34" fill="none" stroke="#515151" stroke-width="6"/>
+  <circle cx="48" cy="21" r="3" fill="#FEC800"/>
+  <path d="M48 38 L63 43.5 V54 C63 63 56.5 70 48 73.5 C39.5 70 33 63 33 54 V43.5 Z" fill="url(#b-g)"/>
+</svg>
