@@ -3750,7 +3750,7 @@
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPhone small · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-NoTrialSE-EN.dc.html": {
       "x": 455,
@@ -3758,7 +3758,7 @@
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPhone small · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-TrialSE-AR.dc.html": {
       "x": 910,
@@ -3766,7 +3766,7 @@
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPhone small · AR"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone small · AR"
     },
     "iPhone-NoTimeLeftC-NoTrialSE-AR.dc.html": {
       "x": 1365,
@@ -3774,7 +3774,7 @@
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPhone small · AR"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone small · AR"
     },
     "iPhone-NoTimeLeftC-LongTextSE-EN.dc.html": {
       "x": 1820,
@@ -3782,7 +3782,7 @@
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · long text (+30 %), trial available · iPhone small · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · long text (+30 %), trial available · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-TrialMax-EN.dc.html": {
       "x": 0,
@@ -3790,7 +3790,7 @@
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPhone large · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone large · EN"
     },
     "iPhone-NoTimeLeftC-NoTrialMax-EN.dc.html": {
       "x": 520,
@@ -3798,7 +3798,7 @@
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPhone large · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone large · EN"
     },
     "iPhone-NoTimeLeftC-TrialMax-AR.dc.html": {
       "x": 1040,
@@ -3806,7 +3806,7 @@
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPhone large · AR"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone large · AR"
     },
     "iPhone-NoTimeLeftC-NoTrialMax-AR.dc.html": {
       "x": 1560,
@@ -3814,31 +3814,7 @@
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPhone large · AR"
-    },
-    "iPhone-NoTimeLeftC2-TrialMax-EN.dc.html": {
-      "x": 0,
-      "y": 47359,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · C2 (regular labels) · No time left · trial available · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftC3-TrialMax-EN.dc.html": {
-      "x": 520,
-      "y": 47359,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · C3 (soft blue disc) · No time left · trial available · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftC-Diamonds-EN.dc.html": {
-      "x": 1040,
-      "y": 47359,
-      "w": 880,
-      "h": 456,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · Diamond versions C1, C4, C5, C6 · the two rows · iPhone · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone large · AR"
     },
     "iPad-NoTimeLeftA-Trial-EN.dc.html": {
       "x": 0,
@@ -3910,7 +3886,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPad · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPad · EN"
     },
     "iPad-NoTimeLeftC-NoTrial-EN.dc.html": {
       "x": 900,
@@ -3918,7 +3894,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPad · EN"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPad · EN"
     },
     "iPad-NoTimeLeftC-Trial-AR.dc.html": {
       "x": 1800,
@@ -3926,7 +3902,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C1 · No time left · trial available · iPad · AR"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPad · AR"
     },
     "iPad-NoTimeLeftC-NoTrial-AR.dc.html": {
       "x": 2700,
@@ -3934,7 +3910,15 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C1 · No time left · no trial · iPad · AR"
+      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPad · AR"
+    },
+    "iPhone-NoTimeLeftC-Tones-EN.dc.html": {
+      "x": 0,
+      "y": 47359,
+      "w": 1435,
+      "h": 495,
+      "page": "iphone",
+      "title": "Proposal — VPN-2285 · C · Tones: colours before, T1, T2 · the sheet · iPhone · EN"
     }
   },
   "order": [
@@ -4412,9 +4396,7 @@
     "iPhone-NoTimeLeftC-NoTrialMax-EN.dc.html",
     "iPhone-NoTimeLeftC-TrialMax-AR.dc.html",
     "iPhone-NoTimeLeftC-NoTrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftC2-TrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftC3-TrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftC-Diamonds-EN.dc.html",
+    "iPhone-NoTimeLeftC-Tones-EN.dc.html",
     "iPad-NoTimeLeftA-Trial-EN.dc.html",
     "iPad-NoTimeLeftA-NoTrial-EN.dc.html",
     "iPad-NoTimeLeftA-Trial-AR.dc.html",
@@ -5791,7 +5773,7 @@
       "page": "iphone",
       "fill": "gray",
       "size": "l",
-      "text": "Idea: bolder. A blue band at the top (splashBottom #2c40a2 to bar #171d2e, linear) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nColours (tokens): band #2c40a2→#171d2e, title #ffffff (8.89:1 on #2c40a2), line cGray #b3b7c3 (8.37:1 on #171d2e), row 1 connectGradient #5db9eb→#6f8fee with background #080b13 text (6.41:1 at the bottom), row 2 buttonGray #2f3442 with #ffffff text (12.42:1). X on #2c40a2 passes 3:1.\nVersions (round 3, 2026-12-22), to choose from. C1: white diamond on the ad row's grey disc, both labels semibold (600); all 13 C frames. C2: as C1, both labels regular (400). C3: diamond #080b13 on disc #add1f5, labels semibold (600). C2 and C3: one frame each, trial, EN, large iPhone, below the C1 frames.\nDiamond versions (round 4, 2026-12-22): only the drawing in row 1 changes; all else as C1. Shown together in one frame, iPhone-NoTimeLeftC-Diamonds-EN, right of C3. C4 fine cut: outline 1.6 pt, facet lines 1 pt. C5 solid: outline as diamondicon.png (Home Premium banner), 15 pt high so that it does not look heavier than the play icon, cut lines 1 pt in the disc colour. C6 rounded outline 1.83 pt, as the play icon, with one sparkle, 7 pt, at the top right; not mirrored in Arabic. Icon on disc, all three: #ffffff on #4e515e 7.89:1; the C5 cut lines on the white diamond also 7.89:1.\nRow icons: disc 36 pt; the diamond is an outline with the play icon's visible height (18.33 pt) and line (1.83 pt) in the same 22 pt box; not mirrored in Arabic (symmetric). Icon on disc: C1 and C2 #ffffff on #4e515e 7.89:1, the same as the play icon; C3 #080b13 on #add1f5 12.38:1. Ad row in every version: #ffffff on #4e515e 7.89:1.\nLabel contrast (the same for 400 and 600; 16 pt needs 4.5:1): #080b13 on the blue row 9.00:1 at the top, 7.89:1 at mid height, 6.41:1 at the bottom; #ffffff on the ad row 12.42:1.\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold (C2: 16 regular). Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondWhite.svg (row 1, C1 and C2) or NoTimeLeft-C-Diamond.svg (row 1, C3), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the outline diamond; only C2: f-16-fw-400; only C3: disc tone #add1f5.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
+      "text": "Idea: bolder. A blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nTone versions (round 5, 2026-12-22): the diamond is chosen (C4, fine cut); only colours change. T1 is in all 13 C frames. T1, T2 and the colours before are side by side in iPhone-NoTimeLeftC-Tones-EN, below the C frames.\nT1, the sheet follows the button: band #235697→#171d2e; trial row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nT2, the button follows the sheet: band #2c40a2→#171d2e, as before; trial row #7fa0f5→#6a83ea; both discs #3f4f92; ad row #28325a; clock face #1c2766; shield as the trial row.\nBefore: band #2c40a2→#171d2e; trial row #5db9eb→#6f8fee; discs #4e515e; ad row #2f3442; clock face #1b1c4c.\nContrast T1, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nContrast T2, at the weakest point: title 8.89:1; line 8.37:1; trial label 5.66:1; ad label 12.40:1; icon on disc 7.65:1; X 4.44:1.\nRow icons: disc 36 pt, icon box 22 pt, one disc colour for both rows. Diamond: outline 1.6 pt, facet lines 1 pt, the play icon's visible height; not mirrored in Arabic (symmetric).\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold. Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondFine.svg (row 1), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; for T1 the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
     },
     "iphone-ProposalVPN2285-C-texts": {
       "x": 2995,
@@ -5887,7 +5869,7 @@
       "page": "ipad",
       "fill": "gray",
       "size": "l",
-      "text": "Idea: bolder. A blue band at the top (splashBottom #2c40a2 to bar #171d2e, linear) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nColours (tokens): band #2c40a2→#171d2e, title #ffffff (8.89:1 on #2c40a2), line cGray #b3b7c3 (8.37:1 on #171d2e), row 1 connectGradient #5db9eb→#6f8fee with background #080b13 text (6.41:1 at the bottom), row 2 buttonGray #2f3442 with #ffffff text (12.42:1). X on #2c40a2 passes 3:1.\nVersions (round 3, 2026-12-22), to choose from. C1: white diamond on the ad row's grey disc, both labels semibold (600); all 13 C frames. C2: as C1, both labels regular (400). C3: diamond #080b13 on disc #add1f5, labels semibold (600). C2 and C3: one frame each, trial, EN, large iPhone, on the iPhone page.\nDiamond versions (round 4, 2026-12-22): only the drawing in row 1 changes; all else as C1. Shown together in one frame, iPhone-NoTimeLeftC-Diamonds-EN, on the iPhone page. C4 fine cut: outline 1.6 pt, facet lines 1 pt. C5 solid: outline as diamondicon.png (Home Premium banner), 15 pt high so that it does not look heavier than the play icon, cut lines 1 pt in the disc colour. C6 rounded outline 1.83 pt, as the play icon, with one sparkle, 7 pt, at the top right; not mirrored in Arabic. Icon on disc, all three: #ffffff on #4e515e 7.89:1; the C5 cut lines on the white diamond also 7.89:1.\nRow icons: disc 36 pt; the diamond is an outline with the play icon's visible height (18.33 pt) and line (1.83 pt) in the same 22 pt box; not mirrored in Arabic (symmetric). Icon on disc: C1 and C2 #ffffff on #4e515e 7.89:1, the same as the play icon; C3 #080b13 on #add1f5 12.38:1. Ad row in every version: #ffffff on #4e515e 7.89:1.\nLabel contrast (the same for 400 and 600; 16 pt needs 4.5:1): #080b13 on the blue row 9.00:1 at the top, 7.89:1 at mid height, 6.41:1 at the bottom; #ffffff on the ad row 12.42:1.\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold (C2: 16 regular). Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondWhite.svg (row 1, C1 and C2) or NoTimeLeft-C-Diamond.svg (row 1, C3), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the outline diamond; only C2: f-16-fw-400; only C3: disc tone #add1f5.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
+      "text": "Idea: bolder. A blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nTone versions (round 5, 2026-12-22): the diamond is chosen (C4, fine cut); only colours change. T1 is in all 13 C frames. T1, T2 and the colours before are side by side in iPhone-NoTimeLeftC-Tones-EN, on the iPhone page.\nT1, the sheet follows the button: band #235697→#171d2e; trial row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nT2, the button follows the sheet: band #2c40a2→#171d2e, as before; trial row #7fa0f5→#6a83ea; both discs #3f4f92; ad row #28325a; clock face #1c2766; shield as the trial row.\nBefore: band #2c40a2→#171d2e; trial row #5db9eb→#6f8fee; discs #4e515e; ad row #2f3442; clock face #1b1c4c.\nContrast T1, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nContrast T2, at the weakest point: title 8.89:1; line 8.37:1; trial label 5.66:1; ad label 12.40:1; icon on disc 7.65:1; X 4.44:1.\nRow icons: disc 36 pt, icon box 22 pt, one disc colour for both rows. Diamond: outline 1.6 pt, facet lines 1 pt, the play icon's visible height; not mirrored in Arabic (symmetric).\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold. Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondFine.svg (row 1), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; for T1 the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
     },
     "ipad-ProposalVPN2285-C-texts": {
       "x": 4320,

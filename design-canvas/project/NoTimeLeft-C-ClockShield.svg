@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
-  <!-- VPN-2285 alternative C: stopped clock (hands at 12) with a shield badge. Colours: darkBlue #1B1C4C, text #FFFFFF, yellow #FFC700, background #080B13, connectGradientTop #5DB9EB, connectGradientBottom #6F8FEE. -->
+  <!-- VPN-2285 alternative C: stopped clock (hands at 12) with a shield badge. Colours: face #12305C (tone version T1), text #FFFFFF, yellow #FFC700, background #080B13, connectGradientTop #5DB9EB, connectGradientBottom #6F8FEE. -->
   <defs>
     <linearGradient id="c-g" x1="0" y1="54" x2="0" y2="92" gradientUnits="userSpaceOnUse">
       <stop offset="0.2" stop-color="#5DB9EB"/>
       <stop offset="1" stop-color="#6F8FEE"/>
     </linearGradient>
   </defs>
-  <circle cx="44" cy="44" r="36" fill="#1B1C4C" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="44" cy="44" r="36" fill="#12305C" stroke="#FFFFFF" stroke-width="3"/>
   <g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round">
     <path d="M44 13 V19 M44 69 V75 M13 44 H19 M69 44 H75"/>
   </g>
