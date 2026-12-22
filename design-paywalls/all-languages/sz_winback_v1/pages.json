@@ -1,0 +1,958 @@
+{
+ "v": 1,
+ "title": "sz_winback_v1 · all languages",
+ "pages": [
+  {
+   "id": "sz_winback_v1",
+   "name": "sz_winback_v1 · all languages"
+  }
+ ],
+ "boards": {
+  "sz_winback_v1-Offer-en": {
+   "x": 0,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "en · English (US) · Offer",
+   "file": "frame.html?l=en&s=offer"
+  },
+  "sz_winback_v1-Offer-en-GB": {
+   "x": 455,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "en-GB · English (UK) · Offer",
+   "file": "frame.html?l=en-GB&s=offer"
+  },
+  "sz_winback_v1-Offer-en-CA": {
+   "x": 910,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "en-CA · English (Canada) · Offer",
+   "file": "frame.html?l=en-CA&s=offer"
+  },
+  "sz_winback_v1-Offer-en-AU": {
+   "x": 1365,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "en-AU · English (Australia) · Offer",
+   "file": "frame.html?l=en-AU&s=offer"
+  },
+  "sz_winback_v1-Offer-de": {
+   "x": 1820,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "de · German · Offer",
+   "file": "frame.html?l=de&s=offer"
+  },
+  "sz_winback_v1-Offer-fr": {
+   "x": 2275,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "fr · French (France) · Offer",
+   "file": "frame.html?l=fr&s=offer"
+  },
+  "sz_winback_v1-Offer-fr-CA": {
+   "x": 2730,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "fr-CA · French (Canada) · Offer",
+   "file": "frame.html?l=fr-CA&s=offer"
+  },
+  "sz_winback_v1-Offer-es": {
+   "x": 3185,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "es · Spanish (Spain) · Offer",
+   "file": "frame.html?l=es&s=offer"
+  },
+  "sz_winback_v1-Offer-es-MX": {
+   "x": 3640,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "es-MX · Spanish (Mexico) · Offer",
+   "file": "frame.html?l=es-MX&s=offer"
+  },
+  "sz_winback_v1-Offer-pt": {
+   "x": 4095,
+   "y": 300,
+   "w": 375,
+   "h": 667,
+   "title": "pt · Portuguese (Brazil) · Offer",
+   "file": "frame.html?l=pt&s=offer"
+  },
+  "sz_winback_v1-NoOffer-en": {
+   "x": 0,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "en · English (US) · No offer",
+   "file": "frame.html?l=en&s=none"
+  },
+  "sz_winback_v1-NoOffer-en-GB": {
+   "x": 455,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "en-GB · English (UK) · No offer",
+   "file": "frame.html?l=en-GB&s=none"
+  },
+  "sz_winback_v1-NoOffer-en-CA": {
+   "x": 910,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "en-CA · English (Canada) · No offer",
+   "file": "frame.html?l=en-CA&s=none"
+  },
+  "sz_winback_v1-NoOffer-en-AU": {
+   "x": 1365,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "en-AU · English (Australia) · No offer",
+   "file": "frame.html?l=en-AU&s=none"
+  },
+  "sz_winback_v1-NoOffer-de": {
+   "x": 1820,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "de · German · No offer",
+   "file": "frame.html?l=de&s=none"
+  },
+  "sz_winback_v1-NoOffer-fr": {
+   "x": 2275,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "fr · French (France) · No offer",
+   "file": "frame.html?l=fr&s=none"
+  },
+  "sz_winback_v1-NoOffer-fr-CA": {
+   "x": 2730,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "fr-CA · French (Canada) · No offer",
+   "file": "frame.html?l=fr-CA&s=none"
+  },
+  "sz_winback_v1-NoOffer-es": {
+   "x": 3185,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "es · Spanish (Spain) · No offer",
+   "file": "frame.html?l=es&s=none"
+  },
+  "sz_winback_v1-NoOffer-es-MX": {
+   "x": 3640,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "es-MX · Spanish (Mexico) · No offer",
+   "file": "frame.html?l=es-MX&s=none"
+  },
+  "sz_winback_v1-NoOffer-pt": {
+   "x": 4095,
+   "y": 1087,
+   "w": 375,
+   "h": 667,
+   "title": "pt · Portuguese (Brazil) · No offer",
+   "file": "frame.html?l=pt&s=none"
+  },
+  "sz_winback_v1-Offer-pt-PT": {
+   "x": 0,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "pt-PT · Portuguese (Portugal) · Offer",
+   "file": "frame.html?l=pt-PT&s=offer"
+  },
+  "sz_winback_v1-Offer-it": {
+   "x": 455,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "it · Italian · Offer",
+   "file": "frame.html?l=it&s=offer"
+  },
+  "sz_winback_v1-Offer-ca": {
+   "x": 910,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "ca · Catalan · Offer",
+   "file": "frame.html?l=ca&s=offer"
+  },
+  "sz_winback_v1-Offer-ro": {
+   "x": 1365,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "ro · Romanian · Offer",
+   "file": "frame.html?l=ro&s=offer"
+  },
+  "sz_winback_v1-Offer-nl": {
+   "x": 1820,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "nl · Dutch · Offer",
+   "file": "frame.html?l=nl&s=offer"
+  },
+  "sz_winback_v1-Offer-da": {
+   "x": 2275,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "da · Danish · Offer",
+   "file": "frame.html?l=da&s=offer"
+  },
+  "sz_winback_v1-Offer-nb": {
+   "x": 2730,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "nb · Norwegian Bokmål · Offer",
+   "file": "frame.html?l=nb&s=offer"
+  },
+  "sz_winback_v1-Offer-sv": {
+   "x": 3185,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "sv · Swedish · Offer",
+   "file": "frame.html?l=sv&s=offer"
+  },
+  "sz_winback_v1-Offer-fi": {
+   "x": 3640,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "fi · Finnish · Offer",
+   "file": "frame.html?l=fi&s=offer"
+  },
+  "sz_winback_v1-Offer-hu": {
+   "x": 4095,
+   "y": 1874,
+   "w": 375,
+   "h": 667,
+   "title": "hu · Hungarian · Offer",
+   "file": "frame.html?l=hu&s=offer"
+  },
+  "sz_winback_v1-NoOffer-pt-PT": {
+   "x": 0,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "pt-PT · Portuguese (Portugal) · No offer",
+   "file": "frame.html?l=pt-PT&s=none"
+  },
+  "sz_winback_v1-NoOffer-it": {
+   "x": 455,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "it · Italian · No offer",
+   "file": "frame.html?l=it&s=none"
+  },
+  "sz_winback_v1-NoOffer-ca": {
+   "x": 910,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "ca · Catalan · No offer",
+   "file": "frame.html?l=ca&s=none"
+  },
+  "sz_winback_v1-NoOffer-ro": {
+   "x": 1365,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "ro · Romanian · No offer",
+   "file": "frame.html?l=ro&s=none"
+  },
+  "sz_winback_v1-NoOffer-nl": {
+   "x": 1820,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "nl · Dutch · No offer",
+   "file": "frame.html?l=nl&s=none"
+  },
+  "sz_winback_v1-NoOffer-da": {
+   "x": 2275,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "da · Danish · No offer",
+   "file": "frame.html?l=da&s=none"
+  },
+  "sz_winback_v1-NoOffer-nb": {
+   "x": 2730,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "nb · Norwegian Bokmål · No offer",
+   "file": "frame.html?l=nb&s=none"
+  },
+  "sz_winback_v1-NoOffer-sv": {
+   "x": 3185,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "sv · Swedish · No offer",
+   "file": "frame.html?l=sv&s=none"
+  },
+  "sz_winback_v1-NoOffer-fi": {
+   "x": 3640,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "fi · Finnish · No offer",
+   "file": "frame.html?l=fi&s=none"
+  },
+  "sz_winback_v1-NoOffer-hu": {
+   "x": 4095,
+   "y": 2661,
+   "w": 375,
+   "h": 667,
+   "title": "hu · Hungarian · No offer",
+   "file": "frame.html?l=hu&s=none"
+  },
+  "sz_winback_v1-Offer-cs": {
+   "x": 0,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "cs · Czech · Offer",
+   "file": "frame.html?l=cs&s=offer"
+  },
+  "sz_winback_v1-Offer-sk": {
+   "x": 455,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "sk · Slovak · Offer",
+   "file": "frame.html?l=sk&s=offer"
+  },
+  "sz_winback_v1-Offer-pl": {
+   "x": 910,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "pl · Polish · Offer",
+   "file": "frame.html?l=pl&s=offer"
+  },
+  "sz_winback_v1-Offer-hr": {
+   "x": 1365,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "hr · Croatian · Offer",
+   "file": "frame.html?l=hr&s=offer"
+  },
+  "sz_winback_v1-Offer-sl": {
+   "x": 1820,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "sl · Slovenian · Offer",
+   "file": "frame.html?l=sl&s=offer"
+  },
+  "sz_winback_v1-Offer-tr": {
+   "x": 2275,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "tr · Turkish · Offer",
+   "file": "frame.html?l=tr&s=offer"
+  },
+  "sz_winback_v1-Offer-id": {
+   "x": 2730,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "id · Indonesian · Offer",
+   "file": "frame.html?l=id&s=offer"
+  },
+  "sz_winback_v1-Offer-ms": {
+   "x": 3185,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "ms · Malay · Offer",
+   "file": "frame.html?l=ms&s=offer"
+  },
+  "sz_winback_v1-Offer-vi": {
+   "x": 3640,
+   "y": 3448,
+   "w": 375,
+   "h": 667,
+   "title": "vi · Vietnamese · Offer",
+   "file": "frame.html?l=vi&s=offer"
+  },
+  "sz_winback_v1-NoOffer-cs": {
+   "x": 0,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "cs · Czech · No offer",
+   "file": "frame.html?l=cs&s=none"
+  },
+  "sz_winback_v1-NoOffer-sk": {
+   "x": 455,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "sk · Slovak · No offer",
+   "file": "frame.html?l=sk&s=none"
+  },
+  "sz_winback_v1-NoOffer-pl": {
+   "x": 910,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "pl · Polish · No offer",
+   "file": "frame.html?l=pl&s=none"
+  },
+  "sz_winback_v1-NoOffer-hr": {
+   "x": 1365,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "hr · Croatian · No offer",
+   "file": "frame.html?l=hr&s=none"
+  },
+  "sz_winback_v1-NoOffer-sl": {
+   "x": 1820,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "sl · Slovenian · No offer",
+   "file": "frame.html?l=sl&s=none"
+  },
+  "sz_winback_v1-NoOffer-tr": {
+   "x": 2275,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "tr · Turkish · No offer",
+   "file": "frame.html?l=tr&s=none"
+  },
+  "sz_winback_v1-NoOffer-id": {
+   "x": 2730,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "id · Indonesian · No offer",
+   "file": "frame.html?l=id&s=none"
+  },
+  "sz_winback_v1-NoOffer-ms": {
+   "x": 3185,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "ms · Malay · No offer",
+   "file": "frame.html?l=ms&s=none"
+  },
+  "sz_winback_v1-NoOffer-vi": {
+   "x": 3640,
+   "y": 4235,
+   "w": 375,
+   "h": 667,
+   "title": "vi · Vietnamese · No offer",
+   "file": "frame.html?l=vi&s=none"
+  },
+  "sz_winback_v1-Offer-el": {
+   "x": 0,
+   "y": 5602,
+   "w": 375,
+   "h": 667,
+   "title": "el · Greek · Offer",
+   "file": "frame.html?l=el&s=offer"
+  },
+  "sz_winback_v1-Offer-ru": {
+   "x": 455,
+   "y": 5602,
+   "w": 375,
+   "h": 667,
+   "title": "ru · Russian · Offer",
+   "file": "frame.html?l=ru&s=offer"
+  },
+  "sz_winback_v1-Offer-uk": {
+   "x": 910,
+   "y": 5602,
+   "w": 375,
+   "h": 667,
+   "title": "uk · Ukrainian · Offer",
+   "file": "frame.html?l=uk&s=offer"
+  },
+  "sz_winback_v1-NoOffer-el": {
+   "x": 0,
+   "y": 6389,
+   "w": 375,
+   "h": 667,
+   "title": "el · Greek · No offer",
+   "file": "frame.html?l=el&s=none"
+  },
+  "sz_winback_v1-NoOffer-ru": {
+   "x": 455,
+   "y": 6389,
+   "w": 375,
+   "h": 667,
+   "title": "ru · Russian · No offer",
+   "file": "frame.html?l=ru&s=none"
+  },
+  "sz_winback_v1-NoOffer-uk": {
+   "x": 910,
+   "y": 6389,
+   "w": 375,
+   "h": 667,
+   "title": "uk · Ukrainian · No offer",
+   "file": "frame.html?l=uk&s=none"
+  },
+  "sz_winback_v1-Offer-ar": {
+   "x": 0,
+   "y": 7756,
+   "w": 375,
+   "h": 667,
+   "title": "ar · Arabic · Offer",
+   "file": "frame.html?l=ar&s=offer"
+  },
+  "sz_winback_v1-Offer-he": {
+   "x": 455,
+   "y": 7756,
+   "w": 375,
+   "h": 667,
+   "title": "he · Hebrew · Offer",
+   "file": "frame.html?l=he&s=offer"
+  },
+  "sz_winback_v1-Offer-ur": {
+   "x": 910,
+   "y": 7756,
+   "w": 375,
+   "h": 667,
+   "title": "ur · Urdu · Offer",
+   "file": "frame.html?l=ur&s=offer"
+  },
+  "sz_winback_v1-NoOffer-ar": {
+   "x": 0,
+   "y": 8543,
+   "w": 375,
+   "h": 667,
+   "title": "ar · Arabic · No offer",
+   "file": "frame.html?l=ar&s=none"
+  },
+  "sz_winback_v1-NoOffer-he": {
+   "x": 455,
+   "y": 8543,
+   "w": 375,
+   "h": 667,
+   "title": "he · Hebrew · No offer",
+   "file": "frame.html?l=he&s=none"
+  },
+  "sz_winback_v1-NoOffer-ur": {
+   "x": 910,
+   "y": 8543,
+   "w": 375,
+   "h": 667,
+   "title": "ur · Urdu · No offer",
+   "file": "frame.html?l=ur&s=none"
+  },
+  "sz_winback_v1-Offer-hi": {
+   "x": 0,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "hi · Hindi · Offer",
+   "file": "frame.html?l=hi&s=offer"
+  },
+  "sz_winback_v1-Offer-mr": {
+   "x": 455,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "mr · Marathi · Offer",
+   "file": "frame.html?l=mr&s=offer"
+  },
+  "sz_winback_v1-Offer-bn": {
+   "x": 910,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "bn · Bengali · Offer",
+   "file": "frame.html?l=bn&s=offer"
+  },
+  "sz_winback_v1-Offer-pa": {
+   "x": 1365,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "pa · Punjabi · Offer",
+   "file": "frame.html?l=pa&s=offer"
+  },
+  "sz_winback_v1-Offer-gu": {
+   "x": 1820,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "gu · Gujarati · Offer",
+   "file": "frame.html?l=gu&s=offer"
+  },
+  "sz_winback_v1-Offer-or": {
+   "x": 2275,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "or · Odia · Offer",
+   "file": "frame.html?l=or&s=offer"
+  },
+  "sz_winback_v1-Offer-ta": {
+   "x": 2730,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "ta · Tamil · Offer",
+   "file": "frame.html?l=ta&s=offer"
+  },
+  "sz_winback_v1-Offer-te": {
+   "x": 3185,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "te · Telugu · Offer",
+   "file": "frame.html?l=te&s=offer"
+  },
+  "sz_winback_v1-Offer-kn": {
+   "x": 3640,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "kn · Kannada · Offer",
+   "file": "frame.html?l=kn&s=offer"
+  },
+  "sz_winback_v1-Offer-ml": {
+   "x": 4095,
+   "y": 9910,
+   "w": 375,
+   "h": 667,
+   "title": "ml · Malayalam · Offer",
+   "file": "frame.html?l=ml&s=offer"
+  },
+  "sz_winback_v1-NoOffer-hi": {
+   "x": 0,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "hi · Hindi · No offer",
+   "file": "frame.html?l=hi&s=none"
+  },
+  "sz_winback_v1-NoOffer-mr": {
+   "x": 455,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "mr · Marathi · No offer",
+   "file": "frame.html?l=mr&s=none"
+  },
+  "sz_winback_v1-NoOffer-bn": {
+   "x": 910,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "bn · Bengali · No offer",
+   "file": "frame.html?l=bn&s=none"
+  },
+  "sz_winback_v1-NoOffer-pa": {
+   "x": 1365,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "pa · Punjabi · No offer",
+   "file": "frame.html?l=pa&s=none"
+  },
+  "sz_winback_v1-NoOffer-gu": {
+   "x": 1820,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "gu · Gujarati · No offer",
+   "file": "frame.html?l=gu&s=none"
+  },
+  "sz_winback_v1-NoOffer-or": {
+   "x": 2275,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "or · Odia · No offer",
+   "file": "frame.html?l=or&s=none"
+  },
+  "sz_winback_v1-NoOffer-ta": {
+   "x": 2730,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "ta · Tamil · No offer",
+   "file": "frame.html?l=ta&s=none"
+  },
+  "sz_winback_v1-NoOffer-te": {
+   "x": 3185,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "te · Telugu · No offer",
+   "file": "frame.html?l=te&s=none"
+  },
+  "sz_winback_v1-NoOffer-kn": {
+   "x": 3640,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "kn · Kannada · No offer",
+   "file": "frame.html?l=kn&s=none"
+  },
+  "sz_winback_v1-NoOffer-ml": {
+   "x": 4095,
+   "y": 10697,
+   "w": 375,
+   "h": 667,
+   "title": "ml · Malayalam · No offer",
+   "file": "frame.html?l=ml&s=none"
+  },
+  "sz_winback_v1-Offer-th": {
+   "x": 0,
+   "y": 12064,
+   "w": 375,
+   "h": 667,
+   "title": "th · Thai · Offer",
+   "file": "frame.html?l=th&s=offer"
+  },
+  "sz_winback_v1-NoOffer-th": {
+   "x": 0,
+   "y": 12851,
+   "w": 375,
+   "h": 667,
+   "title": "th · Thai · No offer",
+   "file": "frame.html?l=th&s=none"
+  },
+  "sz_winback_v1-Offer-zh-Hans": {
+   "x": 0,
+   "y": 14218,
+   "w": 375,
+   "h": 667,
+   "title": "zh-Hans · Chinese (Simplified) · Offer",
+   "file": "frame.html?l=zh-Hans&s=offer"
+  },
+  "sz_winback_v1-Offer-zh-Hant": {
+   "x": 455,
+   "y": 14218,
+   "w": 375,
+   "h": 667,
+   "title": "zh-Hant · Chinese (Traditional) · Offer",
+   "file": "frame.html?l=zh-Hant&s=offer"
+  },
+  "sz_winback_v1-Offer-ja": {
+   "x": 910,
+   "y": 14218,
+   "w": 375,
+   "h": 667,
+   "title": "ja · Japanese · Offer",
+   "file": "frame.html?l=ja&s=offer"
+  },
+  "sz_winback_v1-Offer-ko": {
+   "x": 1365,
+   "y": 14218,
+   "w": 375,
+   "h": 667,
+   "title": "ko · Korean · Offer",
+   "file": "frame.html?l=ko&s=offer"
+  },
+  "sz_winback_v1-NoOffer-zh-Hans": {
+   "x": 0,
+   "y": 15005,
+   "w": 375,
+   "h": 667,
+   "title": "zh-Hans · Chinese (Simplified) · No offer",
+   "file": "frame.html?l=zh-Hans&s=none"
+  },
+  "sz_winback_v1-NoOffer-zh-Hant": {
+   "x": 455,
+   "y": 15005,
+   "w": 375,
+   "h": 667,
+   "title": "zh-Hant · Chinese (Traditional) · No offer",
+   "file": "frame.html?l=zh-Hant&s=none"
+  },
+  "sz_winback_v1-NoOffer-ja": {
+   "x": 910,
+   "y": 15005,
+   "w": 375,
+   "h": 667,
+   "title": "ja · Japanese · No offer",
+   "file": "frame.html?l=ja&s=none"
+  },
+  "sz_winback_v1-NoOffer-ko": {
+   "x": 1365,
+   "y": 15005,
+   "w": 375,
+   "h": 667,
+   "title": "ko · Korean · No offer",
+   "file": "frame.html?l=ko&s=none"
+  }
+ },
+ "order": [
+  "sz_winback_v1-Offer-en",
+  "sz_winback_v1-Offer-en-GB",
+  "sz_winback_v1-Offer-en-CA",
+  "sz_winback_v1-Offer-en-AU",
+  "sz_winback_v1-Offer-de",
+  "sz_winback_v1-Offer-fr",
+  "sz_winback_v1-Offer-fr-CA",
+  "sz_winback_v1-Offer-es",
+  "sz_winback_v1-Offer-es-MX",
+  "sz_winback_v1-Offer-pt",
+  "sz_winback_v1-NoOffer-en",
+  "sz_winback_v1-NoOffer-en-GB",
+  "sz_winback_v1-NoOffer-en-CA",
+  "sz_winback_v1-NoOffer-en-AU",
+  "sz_winback_v1-NoOffer-de",
+  "sz_winback_v1-NoOffer-fr",
+  "sz_winback_v1-NoOffer-fr-CA",
+  "sz_winback_v1-NoOffer-es",
+  "sz_winback_v1-NoOffer-es-MX",
+  "sz_winback_v1-NoOffer-pt",
+  "sz_winback_v1-Offer-pt-PT",
+  "sz_winback_v1-Offer-it",
+  "sz_winback_v1-Offer-ca",
+  "sz_winback_v1-Offer-ro",
+  "sz_winback_v1-Offer-nl",
+  "sz_winback_v1-Offer-da",
+  "sz_winback_v1-Offer-nb",
+  "sz_winback_v1-Offer-sv",
+  "sz_winback_v1-Offer-fi",
+  "sz_winback_v1-Offer-hu",
+  "sz_winback_v1-NoOffer-pt-PT",
+  "sz_winback_v1-NoOffer-it",
+  "sz_winback_v1-NoOffer-ca",
+  "sz_winback_v1-NoOffer-ro",
+  "sz_winback_v1-NoOffer-nl",
+  "sz_winback_v1-NoOffer-da",
+  "sz_winback_v1-NoOffer-nb",
+  "sz_winback_v1-NoOffer-sv",
+  "sz_winback_v1-NoOffer-fi",
+  "sz_winback_v1-NoOffer-hu",
+  "sz_winback_v1-Offer-cs",
+  "sz_winback_v1-Offer-sk",
+  "sz_winback_v1-Offer-pl",
+  "sz_winback_v1-Offer-hr",
+  "sz_winback_v1-Offer-sl",
+  "sz_winback_v1-Offer-tr",
+  "sz_winback_v1-Offer-id",
+  "sz_winback_v1-Offer-ms",
+  "sz_winback_v1-Offer-vi",
+  "sz_winback_v1-NoOffer-cs",
+  "sz_winback_v1-NoOffer-sk",
+  "sz_winback_v1-NoOffer-pl",
+  "sz_winback_v1-NoOffer-hr",
+  "sz_winback_v1-NoOffer-sl",
+  "sz_winback_v1-NoOffer-tr",
+  "sz_winback_v1-NoOffer-id",
+  "sz_winback_v1-NoOffer-ms",
+  "sz_winback_v1-NoOffer-vi",
+  "sz_winback_v1-Offer-el",
+  "sz_winback_v1-Offer-ru",
+  "sz_winback_v1-Offer-uk",
+  "sz_winback_v1-NoOffer-el",
+  "sz_winback_v1-NoOffer-ru",
+  "sz_winback_v1-NoOffer-uk",
+  "sz_winback_v1-Offer-ar",
+  "sz_winback_v1-Offer-he",
+  "sz_winback_v1-Offer-ur",
+  "sz_winback_v1-NoOffer-ar",
+  "sz_winback_v1-NoOffer-he",
+  "sz_winback_v1-NoOffer-ur",
+  "sz_winback_v1-Offer-hi",
+  "sz_winback_v1-Offer-mr",
+  "sz_winback_v1-Offer-bn",
+  "sz_winback_v1-Offer-pa",
+  "sz_winback_v1-Offer-gu",
+  "sz_winback_v1-Offer-or",
+  "sz_winback_v1-Offer-ta",
+  "sz_winback_v1-Offer-te",
+  "sz_winback_v1-Offer-kn",
+  "sz_winback_v1-Offer-ml",
+  "sz_winback_v1-NoOffer-hi",
+  "sz_winback_v1-NoOffer-mr",
+  "sz_winback_v1-NoOffer-bn",
+  "sz_winback_v1-NoOffer-pa",
+  "sz_winback_v1-NoOffer-gu",
+  "sz_winback_v1-NoOffer-or",
+  "sz_winback_v1-NoOffer-ta",
+  "sz_winback_v1-NoOffer-te",
+  "sz_winback_v1-NoOffer-kn",
+  "sz_winback_v1-NoOffer-ml",
+  "sz_winback_v1-Offer-th",
+  "sz_winback_v1-NoOffer-th",
+  "sz_winback_v1-Offer-zh-Hans",
+  "sz_winback_v1-Offer-zh-Hant",
+  "sz_winback_v1-Offer-ja",
+  "sz_winback_v1-Offer-ko",
+  "sz_winback_v1-NoOffer-zh-Hans",
+  "sz_winback_v1-NoOffer-zh-Hant",
+  "sz_winback_v1-NoOffer-ja",
+  "sz_winback_v1-NoOffer-ko"
+ ],
+ "notes": {
+  "s0": {
+   "x": 0,
+   "y": 0,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Latin script · Inter (iOS: SF Pro)"
+  },
+  "s1": {
+   "x": 0,
+   "y": 5302,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Greek and Cyrillic · Inter (iOS: SF Pro)"
+  },
+  "s2": {
+   "x": 0,
+   "y": 7456,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Right to left · Arabic (Noto Sans Arabic), Hebrew (Noto Sans Hebrew), Urdu (Noto Nastaliq Urdu)"
+  },
+  "s3": {
+   "x": 0,
+   "y": 9610,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Indic scripts · Noto Sans Devanagari (hi, mr), Bengali (bn), Gurmukhi (pa), Gujarati (gu), Oriya (or), Tamil (ta), Telugu (te), Kannada (kn), Malayalam (ml)"
+  },
+  "s4": {
+   "x": 0,
+   "y": 11764,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Thai · Noto Sans Thai"
+  },
+  "s5": {
+   "x": 0,
+   "y": 13918,
+   "kind": "title1",
+   "maxW": 6000,
+   "text": "Chinese, Japanese, Korean · Noto Sans SC, TC, JP, KR"
+  }
+ }
+}

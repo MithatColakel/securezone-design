@@ -3,18 +3,19 @@
 A static review copy of the Securezone VPN design, with a Figma-like viewer.
 
 - **Page:** https://mithatcolakel.github.io/securezone-design/
-- **Source:** branch `design-system` of the SecurezoneVPN repository: the screen canvas (`design-canvas/project/`), the paywall canvas (`design-paywalls/project/`, images in `design-paywalls/assets/`) and the Design System page (`design-system/project/`). The commit is shown at the top of the page.
+- **Source:** branch `design-system` of the SecurezoneVPN repository: the screen canvas (`design-canvas/project/`), the paywall canvas (`design-paywalls/project/`, images in `design-paywalls/assets/`), one screen in every language (`design-paywalls/all-languages/`) and the Design System page (`design-system/project/`). The commit is shown at the top of the page.
 - **Content:** this app only. Prices in the frames are samples; the App Store sets the real price in each country.
 
 ## Review
 
 - **Screens** and **Paywalls**, each with an **iPhone**, **iPad** and **Mac** page: every frame at its place on the canvas. Scroll or drag to move, Ctrl/⌘ + scroll or pinch to zoom, double-click a frame to open it at full size.
+- **Languages:** one flow in all app languages, both states, grouped by script. The locale code is on each picture.
 - **Design system:** tokens, components and states, each with its notes, plus the guide.
 - **Fonts:** the canvas images are rendered on Linux without SF Pro, so their type is a fallback font. Open a frame to see it in your browser's fonts.
 - **Comments:** press `C` and click a spot on a frame. Comments stay in your browser. *Comments › Copy all* gives a text with the frame names and spots to paste into the task.
 - **Links:** `#f=<frame>` selects a frame, `#open=<frame>` opens it, `#p=<page>` opens a page, `#ds=<card>` opens a Design System card.
-  - A frame id is `<canvas>/<file name without .dc.html>`: `screens/…` for the screen canvas, `paywalls/…` for the paywall canvas. Example: `#open=paywalls/Main`.
-  - Page ids: `screens-iphone`, `screens-ipad`, `screens-mac`, `paywalls-iphone`, `paywalls-ipad`, `paywalls-mac`.
+  - A frame id is `<canvas>/<file name without .dc.html>`: `screens/…` for the screen canvas, `paywalls/…` for the paywall canvas, `languages/…` for the all-languages pages. Example: `#open=paywalls/Main`.
+  - Page ids: `screens-iphone`, `screens-ipad`, `screens-mac`, `paywalls-iphone`, `paywalls-ipad`, `paywalls-mac`, `languages-sz_winback_v1`.
 
 ## Update to a new commit
 

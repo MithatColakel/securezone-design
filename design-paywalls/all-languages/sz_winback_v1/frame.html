@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sz_winback_v1 · all languages</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+body{margin:0;background:#080b13}
+*{box-sizing:border-box}
+img{display:block}
+.dev{position:relative;overflow:hidden;background:#080b13;color:#ffffff;font-family:-apple-system,'SF Pro Text',var(--script,'SZ inter'),'SZ inter',sans-serif}
+.grad{position:absolute;inset:0;background:linear-gradient(180deg,#1b1c4c 0%,#080b13 50%)}
+.sb{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;font-weight:600;direction:ltr;z-index:5}
+.sb .ic{display:flex;gap:6px;align-items:center}
+.home{position:absolute;left:50%;bottom:8px;width:140px;height:5px;margin-left:-70px;border-radius:3px;background:#ffffff;z-index:5}
+.page{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center}
+.hdr{flex:none;width:100%;height:44px;padding:0 16px 0 8px;display:flex;align-items:center;justify-content:space-between}
+[dir=rtl] .hdr{padding:0 8px 0 16px}
+.x{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.x img{width:19px;height:19px}
+.rs{min-height:44px;padding:0 4px;display:flex;align-items:center;font-size:13px;font-weight:600;color:#7f9fef}
+.body{flex:1 1 auto;min-height:0;width:100%;max-width:600px;padding:0 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero{flex:1 1 0;min-height:56px;width:100%;background:url(../../../design-system/project/assets/Illustrations/onboarding4.png) center/contain no-repeat}
+.h1{flex:none;margin:12px 0 0;width:100%;text-align:center;font-size:26px;line-height:31px;font-weight:600;color:#ffffff}
+.msg{flex:none;margin:6px 0 0;width:100%;text-align:center;font-size:15px;line-height:21px;color:#b3b7c3}
+.feats{flex:none;margin-top:14px;display:flex;flex-direction:column;gap:9px;max-width:100%}
+.feat{display:flex;align-items:center;gap:14px;font-size:15px;line-height:19px}
+.feat img{width:20px;height:15px;flex:none}
+.foot{flex:none;width:100%;max-width:600px;padding:10px 20px 8px}
+.row{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px;border:2px solid #ffc700;border-radius:18px;background:#171d2e}
+.col{flex:1;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.nm{font-size:17px;line-height:20px;font-weight:600;color:#ffffff}
+.pill{background:#ffc700;color:#000000;font-size:12px;line-height:12px;font-weight:700;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.main{margin-top:4px;font-size:18px;line-height:22px;font-weight:600;color:#ffffff}
+.then{margin-top:2px;font-size:13px;line-height:18px;color:#b3b7c3}
+.f{unicode-bidi:isolate;white-space:nowrap}
+.btn{margin-top:12px;height:56px;border-radius:18px;background:#ffc700;color:#000000;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:600;padding:0 12px;text-align:center}
+.ren{margin-top:8px;text-align:center;font-size:12px;line-height:17px;color:#b3b7c3}
+.links{margin-top:2px;display:flex;justify-content:center;align-items:center;gap:8px;min-height:28px;font-size:12px;font-weight:500;color:#b3b7c3}
+.links u{text-decoration:underline}
+:lang(ar){--script:'SZ noto-sans-arabic'}
+:lang(he){--script:'SZ noto-sans-hebrew'}
+:lang(ur){--script:'SZ noto-nastaliq-urdu'}
+:lang(hi){--script:'SZ noto-sans-devanagari'}
+:lang(mr){--script:'SZ noto-sans-devanagari'}
+:lang(bn){--script:'SZ noto-sans-bengali'}
+:lang(gu){--script:'SZ noto-sans-gujarati'}
+:lang(kn){--script:'SZ noto-sans-kannada'}
+:lang(ml){--script:'SZ noto-sans-malayalam'}
+:lang(ta){--script:'SZ noto-sans-tamil'}
+:lang(te){--script:'SZ noto-sans-telugu'}
+:lang(pa){--script:'SZ noto-sans-gurmukhi'}
+:lang(or){--script:'SZ noto-sans-oriya'}
+:lang(th){--script:'SZ noto-sans-thai'}
+:lang(ko){--script:'SZ noto-sans-kr'}
+:lang(zh-Hans){--script:'SZ noto-sans-sc'}
+:lang(zh-Hant){--script:'SZ noto-sans-tc'}
+:lang(ja){--script:'SZ noto-sans-jp'}
+/* iOS keeps Korean words whole at a line end. */
+:lang(ko) .dev{word-break:keep-all}
+/* Urdu is set in Nastaliq, which is much taller: same type sizes, more line height (as the system font gives it). */
+:lang(ur) .h1{line-height:52px;margin-top:4px}
+:lang(ur) .msg{line-height:34px;margin-top:2px}
+:lang(ur) .feats{margin-top:8px;gap:0}
+:lang(ur) .feat{line-height:33px}
+:lang(ur) .nm{line-height:30px}
+:lang(ur) .pill{line-height:26px;padding:8px 10px 0}
+:lang(ur) .main{line-height:32px;margin-top:0}
+:lang(ur) .then{line-height:26px;margin-top:0}
+:lang(ur) .ren{line-height:28px;margin-top:4px}
+:lang(ur) .row{padding-top:8px;padding-bottom:8px}
+</style>
+</head>
+<body>
+<!-- One template for every locale: frame.html?l=<locale>&s=offer|none&d=se|440. Texts: texts.js (made from texts.json). -->
+<script src="texts.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), L = q.get('l') || 'en', offer = q.get('s') !== 'none', big = q.get('d') === '440';
+  var loc = SZ_WINBACK.locales[L], t = loc.texts, A = '../../../design-system/project/assets/Icons/';
+  var d = big ? { w: 440, h: 956, sb: 'height:62px;padding:17px 30px 0;font-size:16px', top: 62, bottom: 34, hero: 260 }
+              : { w: 375, h: 667, sb: 'height:20px;padding:0 8px;font-size:12px', top: 20, bottom: 0, hero: 150 };
+  document.documentElement.lang = L;
+  if (loc.dir === 'rtl') document.documentElement.dir = 'rtl';
+  document.title = 'sz_winback_v1 · ' + L + ' · ' + (offer ? 'Offer' : 'No offer');
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function tag(s) { return esc(s).replace(/\{(offer|weekly) price\}/g, '<bdi class="f" dir="ltr">$&</bdi>'); }
+  var feats = ['f1', 'f2', 'f3', 'f4'].map(function (k) { return '<div class="feat"><img alt="" src="' + A + 'thickyellow.png"><span>' + esc(t[k]) + '</span></div>'; }).join('');
+  var card = '<div class="row"><div class="col"><div class="top"><span class="nm">' + esc(t.weekly) + '</span>' + (offer ? '<span class="pill">' + esc(t.pill) + '</span>' : '') + '</div>'
+    + '<div class="main">' + tag(offer ? t.main_offer : t.main_none) + '</div>' + (offer ? '<div class="then">' + tag(t.then) + '</div>' : '') + '</div></div>';
+  document.body.innerHTML = '<div class="dev" style="width:' + d.w + 'px;height:' + d.h + 'px"><div class="grad"></div>'
+    + '<div class="sb" style="' + d.sb + '"><span>9:41</span><span class="ic"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#fff"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg></span></div>'
+    + '<div class="page" style="top:' + d.top + 'px;bottom:' + d.bottom + 'px">'
+    + '<div class="hdr"><div class="x" role="button" aria-label="' + esc(t.close) + '"><img alt="" src="' + A + 'close.png"></div><div class="rs">' + esc(t.restore) + '</div></div>'
+    + '<div class="body"><div class="hero" style="max-height:' + d.hero + 'px"></div><h1 class="h1">' + esc(t.h1) + '</h1><p class="msg">' + esc(offer ? t.msg_offer : t.msg_none) + '</p><div class="feats">' + feats + '</div></div>'
+    + '<div class="foot">' + card + '<div class="btn">' + esc(t.btn) + '</div><div class="ren">' + tag(offer ? t.renew_offer : t.renew_none) + '</div><div class="links"><u>' + esc(t.terms) + '</u><span>·</span><u>' + esc(t.privacy) + '</u></div></div>'
+    + '</div>' + (big ? '<div class="home"></div>' : '') + '</div>';
+})();
+</script>
+</body>
+</html>
