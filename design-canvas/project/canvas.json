@@ -5888,6 +5888,15 @@
       "fill": "gray",
       "size": "l",
       "text": "Proposal — VPN-2285 (in the Proposal block at the bottom of this page): three alternatives A, B, C for this sheet at 820×1180, with a new illustration and new texts. The sheet keeps today's presentation (bottom card above the tab bar); only its width changes. These frames stay as built until the board approves one and it is on the default branch."
+    },
+    "ipad-HomeWide-VPN2546": {
+      "x": 16730,
+      "y": 15640,
+      "w": 520,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "l",
+      "text": "Proposal — VPN-2546: this row gets a new design. No server column; a server button on the home; the list opens in a panel from the side. Its frames are on the review site page \"iPad home · Proposal — VPN-2546\" (folder design-canvas/all-languages/ipad_home_2546), because this canvas is near its file limit. These frames stay as built until the board approves and the change is on the default branch."
     }
   }
 }

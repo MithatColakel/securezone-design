@@ -2,14 +2,15 @@
 # Refresh this review copy from a commit on the design-system branch of SecurezoneVPN.
 #   tools/update.sh <SecurezoneVPN checkout> <commit>
 # Copies only the published folders: design-canvas/project (screen canvas), design-paywalls/project and
-# design-paywalls/assets (paywall canvas), design-paywalls/all-languages (one screen in every language),
+# design-paywalls/assets (paywall canvas), design-canvas/all-languages and design-paywalls/all-languages (screens drawn
+# from one template, in every language),
 # design-system/project (Design System page).
 # Stops if a copied file names the other app or a person, holds a secret or personal data, or loads from an Apple host.
 set -euo pipefail
 SRC="$1"; COMMIT="$2"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PATHS=()
-for p in design-canvas/project design-paywalls/project design-paywalls/assets design-paywalls/all-languages design-system/project; do
+for p in design-canvas/project design-canvas/all-languages design-paywalls/project design-paywalls/assets design-paywalls/all-languages design-system/project; do
   if [ -n "$(git -C "$SRC" ls-tree -d --name-only "$COMMIT" -- "$p")" ]; then PATHS+=("$p"); fi
 done
 for p in design-canvas/project design-paywalls/project design-system/project; do

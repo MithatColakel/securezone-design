@@ -19,9 +19,9 @@ if (ONLY) {
   const git = (...a) => require('child_process').execFileSync('git', ['-C', ROOT, ...a], { maxBuffer: 1 << 28 }).toString().split('\0').filter(Boolean);
   const dirs = ['design-canvas', 'design-paywalls', 'design-system'];
   const diff = new Set([...git('diff', 'HEAD', '--name-only', '--no-renames', '-z', '--', ...dirs), ...git('ls-files', '-o', '--exclude-standard', '-z', '--', ...dirs)]);
-  const langs = 'design-paywalls/all-languages/';
-  const shared = [...diff].filter(f => !f.startsWith(langs) && !/\.dc\.html$|canvas\.json$|\.md$|components\/[^/]+\/preview\.html$/.test(f));
-  const langDirs = new Set([...diff].filter(f => f.startsWith(langs)).map(f => path.dirname(f).split('/').slice(0, 3).join('/')));
+  const langs = ['design-canvas/all-languages/', 'design-paywalls/all-languages/'], isLang = f => langs.some(d => f.startsWith(d));
+  const shared = [...diff].filter(f => !isLang(f) && !/\.dc\.html$|canvas\.json$|\.md$|components\/[^/]+\/preview\.html$/.test(f));
+  const langDirs = new Set([...diff].filter(isLang).map(f => path.dirname(f).split('/').slice(0, 3).join('/')));
   if (shared.length) console.log('shared files changed, rendering everything:', shared.slice(0, 5).join(', '));
   stale = (file, out) => shared.length > 0 || diff.has(file) || [...langDirs].some(d => file.startsWith(d + '/')) || !fs.existsSync(out);
   const keep = new Set([...boards.flatMap(b => LEVELS.map(l => l[0] + '/' + b.id + '.jpg')), ...data.ds.groups.flatMap(g => g.cards).map(c => 'ds/' + c.id + '.jpg')]);

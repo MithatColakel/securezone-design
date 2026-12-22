@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPad home · Proposal — VPN-2546</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+@font-face{font-family:'Righteous';src:url('../../../design-system/project/fonts/Righteous-Regular.ttf')}
+@font-face{font-family:'FA';src:url('../../../design-system/project/fonts/fa-solid-900.ttf');font-weight:900}
+*{box-sizing:border-box}
+html,body{margin:0;background:#080b13}
+img,svg{display:block;flex:none}
+.win{position:relative;overflow:hidden;background:#080b13;color:#fff;font-family:-apple-system,'SF Pro Text',var(--script,'SZ inter'),'SZ inter',sans-serif;font-weight:400}
+.a{position:absolute}
+.fa{font:900 14px/1 'FA';flex:none}
+.sb{position:absolute;left:0;right:0;top:0;height:32px;padding:0 24px;display:flex;justify-content:space-between;align-items:center;font:600 15px 'SZ inter',sans-serif;direction:ltr;z-index:14}
+.sb>span{display:flex;gap:7px;align-items:center}
+.brand{font-family:Righteous,sans-serif;text-align:center;white-space:nowrap}
+.one{white-space:nowrap}
+.bar{background:#171d2e;border-radius:18px;display:flex;align-items:center;overflow:hidden}
+.bar .ic{flex:none;display:flex;justify-content:center;align-items:center}
+.bar .tx{flex:1;min-width:0;text-align:start}
+.y{color:#ffc700;font-weight:800}
+.pill{background:#1b1f26;border-radius:10px;display:flex;align-items:center;justify-content:center;direction:ltr}
+.cap{display:flex;align-items:center;gap:10px;padding:0 18px;background:#1b1c4c;border:1px solid rgba(255,199,0,.55);white-space:nowrap;max-width:100%}
+.tab{position:absolute;height:53px}
+.tab b{position:absolute;top:0;width:93px;height:53px;border-radius:26.5px;background:#2c2c34}
+.tab img{position:absolute;top:15px;width:24px;height:23px;object-fit:contain;filter:brightness(0) invert(1)}
+.dim{position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:10}
+.panel{position:absolute;top:0;bottom:0;width:440px;background:#131724;z-index:11;box-shadow:0 0 30px rgba(0,0,0,.5);display:flex;flex-direction:column}
+.hd{flex:none;display:flex;align-items:flex-start;margin-top:12px;padding-inline-start:18px;min-height:54px}
+.hd h1{flex:1;min-width:0;margin:0;padding:11px 0 0;font-size:26px;line-height:32px;font-weight:700;text-align:start}
+.x{flex:none;width:54px;height:54px;display:flex;align-items:center;justify-content:center}
+.srch{flex:none;margin:8px 18px 0;height:44px;border-radius:14px;background:#171d2e;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:16px;color:#b3b7c3;white-space:nowrap}
+.srch .q{color:#fff}
+.car{width:2px;height:21px;background:#5db9eb;margin-inline-start:-6px}
+.list{flex:1;min-height:0;overflow:hidden;margin-top:14px;padding:0 18px;display:flex;flex-direction:column;gap:8px}
+.row{flex:none;height:56px;border-radius:18px;background:#171d2e;display:flex;align-items:center;gap:12px;padding:0 14px;font-size:15px;font-weight:600}
+.row .n{flex:1;min-width:0;white-space:nowrap;text-align:start}
+.row.sel{box-shadow:inset 0 0 0 1.5px rgba(122,226,218,.85)}
+.row.lock{opacity:.78}
+.row .f{width:30px;height:30px}
+.row .w{width:20px;height:20px;object-fit:contain}
+.bolt{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#5db9eb,#6f8fee);display:flex;align-items:center;justify-content:center;flex:none}
+.tk{width:22px;height:22px;border-radius:50%;background:#080b13;color:#080b13;display:flex;align-items:center;justify-content:center;flex:none}
+.tk.on{background:#7ae2da}
+.grp{flex:none;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#b3b7c3;padding:12px 6px 0}
+.card{flex:none;display:flex;align-items:center;gap:12px;padding:14px;border-radius:18px;background:#1b1c4c;border:1px solid rgba(255,199,0,.55);margin-bottom:6px}
+.card .t{flex:1;min-width:0;text-align:start}
+.card .t1{font-size:16px;line-height:20px;font-weight:600}
+.card .t2{font-size:13px;line-height:18px;color:#b3b7c3;margin-top:2px}
+.none{padding:32px 0;text-align:center;font-size:15px;color:#b3b7c3}
+.kb{position:absolute;left:0;right:0;bottom:0;height:398px;background:#24262d;z-index:12;padding:10px 8px 26px;display:flex;flex-direction:column;gap:10px;direction:ltr;border-top:1px solid rgba(255,255,255,.08)}
+.kb div{flex:1;display:flex;gap:10px}
+.kb i{flex:1;font-style:normal;font-size:23px;border-radius:8px;background:#54575f;display:flex;align-items:center;justify-content:center}
+.kb i.m{background:#3a3d45;font-size:17px}
+.wc{position:absolute;top:43px;display:flex;gap:6px;align-items:center;justify-content:center;width:42px;height:22px;border-radius:11px;background:#8a8a90;z-index:13}
+.wc i{width:8px;height:8px;border-radius:50%}
+.flip{transform:scaleX(-1)}
+:lang(ar){--script:'SZ noto-sans-arabic'}
+:lang(he){--script:'SZ noto-sans-hebrew'}
+:lang(ur){--script:'SZ noto-nastaliq-urdu'}
+:lang(hi),:lang(mr){--script:'SZ noto-sans-devanagari'}
+:lang(bn){--script:'SZ noto-sans-bengali'}
+:lang(gu){--script:'SZ noto-sans-gujarati'}
+:lang(kn){--script:'SZ noto-sans-kannada'}
+:lang(ml){--script:'SZ noto-sans-malayalam'}
+:lang(ta){--script:'SZ noto-sans-tamil'}
+:lang(te){--script:'SZ noto-sans-telugu'}
+:lang(pa){--script:'SZ noto-sans-gurmukhi'}
+:lang(or){--script:'SZ noto-sans-oriya'}
+:lang(th){--script:'SZ noto-sans-thai'}
+:lang(ko){--script:'SZ noto-sans-kr'}
+:lang(zh-Hans){--script:'SZ noto-sans-sc'}
+:lang(zh-Hant){--script:'SZ noto-sans-tc'}
+:lang(ja){--script:'SZ noto-sans-jp'}
+:lang(ko) .win{word-break:keep-all}
+/* Urdu is set in Nastaliq, which is taller: same type sizes, more line height, as the system font gives it. */
+:lang(ur) .hd h1{line-height:52px;padding-top:0}
+:lang(ur) .card .t1{line-height:34px}
+:lang(ur) .card .t2{line-height:28px;margin-top:0}
+</style>
+</head>
+<body>
+<!-- One template for every frame: frame.html?f=<1..14, 2B>&l=<locale>[&t=2126]. Texts: texts.js (made from texts.json).
+     t=2126 shows the VPN-2126 wording of the 8 languages that rc/5.0.10 already has. -->
+<script src="texts.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), F = q.get('f') || '1', L = q.get('l') || 'en';
+  var loc = IPAD_HOME.locales[L], t = (q.get('t') === '2126' && loc.texts2126) || loc.texts, rtl = loc.dir === 'rtl';
+  var A = '../../../design-system/project/assets/', S = {
+    '1': [1376, 1032, 'P', 'idle'], '2': [1376, 1032, 'P', 'on'], '2B': [1376, 1032, 'P', 'on', '', 'big'], '3': [1376, 1032, 'N', 'idle'], '4': [1376, 1032, 'N', 'on'],
+    '5': [1376, 1032, 'P', 'on', 'list'], '6': [1376, 1032, 'N', 'idle', 'list'], '7': [1376, 1032, 'P', 'on', 'search'], '8': [1376, 1032, 'P', 'on', 'none'],
+    '9': [1032, 1376, 'P', 'on'], '10': [1032, 1376, 'N', 'idle'], '11': [1032, 1376, 'P', 'on', 'list'], '12': [1032, 1376, 'N', 'idle', 'list'],
+    '13': [1133, 744, 'N', 'idle'], '14': [785, 1307, 'N', 'idle', 'list']
+  }[F];
+  var W = S[0], H = S[1], premium = S[2] === 'P', on = S[3] === 'on', panel = S[4], windowed = F === '14';
+  document.documentElement.lang = L; if (rtl) document.documentElement.dir = 'rtl';
+  document.title = 'iPad home · Proposal — VPN-2546 · frame ' + F + ' · ' + L;
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function fa(c, s) { return '<span class="fa" style="' + (s || '') + '">&#x' + c + ';</span>'; }
+  function img(p, w, h, s) { return '<img alt="" src="' + A + p + '" style="width:' + w + 'px;height:' + (h || w) + 'px;object-fit:contain;' + (s || '') + '">'; }
+  function chev(s) { return '<span class="' + (rtl ? 'flip' : '') + '" style="flex:none">' + fa('f054', 'color:#b3b7c3;font-size:' + s + 'px;display:block') + '</span>'; }
+  function diamond(s) { return '<span style="flex:none;width:' + s + 'px;height:' + s + 'px;background:#ffc700;border-radius:1px;transform:rotate(45deg) scale(.74)"></span>'; }
+
+  // Sizes by window height: low (< 900 pt), regular, tall (>= 1200 pt). 2B = the extra option.
+  var low = H < 900, tall = H >= 1200, big = S[5] === 'big';
+  var z = low ? { col: 560, ti: 26, tl: 32, g0: 10, cap: 42, ct: 15, cs: 14, pr: 28, prf: 14, info: 36, inf: 14, gift: 30, ring: 25, clk: 13, D: 176, pad: 16, bar: 60, bf: 16, a1: 12, a2: 13, wf: 14, flag: 30, arr: 20, s: 12, g1: 12, g2: 6, g3: 10, g4: 10, g5: 10 }
+        : { col: 560, ti: 32, tl: 40, g0: 14, cap: 48, ct: 17, cs: 15, pr: 32, prf: 16, info: 44, inf: 16, gift: 40, ring: 30, clk: 16, D: 224, pad: 24, bar: 76, bf: 19, a1: 14, a2: 16, wf: 17, flag: 36, arr: 24, s: 16, g1: 28, g2: 14, g3: 28, g4: 28, g5: 12 };
+  if (!low && premium) { z.g1 = 36; z.g3 = 40; z.g4 = 40; }
+  if (tall) { z.D = 300; z.g1 = 56; z.g3 = 60; z.g4 = 60; }
+  if (big) { z.col = 640; z.ti = 38; z.tl = 48; z.pr = 38; z.prf = 19; z.info = 52; z.inf = 19; z.D = 296; z.bar = 88; z.bf = 22; z.flag = 42; z.arr = 28; z.g1 = 28; z.g3 = 28; z.g4 = 28; }
+  var X = (W - z.col) / 2, top = windowed ? 75 : 32, tabTop = H - 80;
+
+  var y = 0, parts = [];
+  function put(h, html, extra) { parts.push([y, h, html, extra || '']); y += h; }
+  put(z.tl, '<div class="brand" style="font-size:' + z.ti + 'px;line-height:' + z.tl + 'px">' + esc(t.brand) + '</div>'
+    + '<div class="a" style="top:' + (z.tl - 44) / 2 + 'px;' + (rtl ? 'left' : 'right') + ':0;width:44px;height:44px;display:flex;align-items:center;justify-content:' + (rtl ? 'flex-start' : 'flex-end') + ';opacity:.7">' + img('Icons/warning.png', 24, 24, 'filter:brightness(0) invert(1)') + '</div>');
+  y += z.g0;
+  if (premium) put(z.pr, '<div style="width:' + z.pr * 4.8 + 'px;height:100%;margin:0 auto;border-radius:18px;background:#1b1f26;display:grid;grid-template-columns:1fr 2fr;align-items:center;direction:ltr"><span style="justify-self:center">' + img('Icons/diamondicon.png', z.pr * .6) + '</span><span style="font-size:' + z.prf + 'px;font-weight:500;color:#ffc700">Premium</span></div>');
+  else put(z.cap, '<div style="display:flex;justify-content:center;height:100%"><div class="cap" style="border-radius:' + z.cap / 2 + 'px" id="cap">' + img('Icons/diamondicon.png', 22, 22, 'filter:drop-shadow(0 0 6px rgba(255,199,0,.6))') + '<span class="chk" style="font-size:' + z.ct + 'px;font-weight:600;color:#ffc700">' + esc(t.capTitle.trim()) + '</span><span id="capSub" class="chk" style="font-size:' + z.cs + 'px;color:#b3b7c3">' + esc(t.capSub.trim()) + '</span>' + chev(12) + '</div></div>');
+  y += z.g1;
+  put(z.info, on ? '<div style="display:flex;gap:' + z.col * .05 + 'px;height:100%;direction:ltr"><div class="pill" style="flex:1;font-size:' + z.inf + 'px">IP: 192.0.2.10</div><div class="pill" style="flex:1;font-size:' + z.inf + 'px">PING: 48 ms</div></div>' : '');
+  if (!premium) {
+    y += z.g2;
+    put(z.gift, '<div style="display:flex;height:100%;align-items:center;justify-content:center;gap:14px"><svg width="' + z.ring + '" height="' + z.ring + '" viewBox="0 0 25 25"><path d="M12.5 1.5A11 11 0 0 1 23.5 12.5" fill="none" stroke="#515151" stroke-width="3"/><path d="M23.5 12.5A11 11 0 1 1 12.5 1.5" fill="none" stroke="#fec800" stroke-width="3"/></svg><span class="y" dir="ltr" style="font-size:' + z.clk + 'px;letter-spacing:.5px">00 : 45 : 00</span><span class="chk one" id="gift" style="font-size:' + z.clk + 'px;font-weight:300">' + esc(t.gift.trim()) + '</span></div>');
+  }
+  y += z.g3;
+  var g = '<defs><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="30" y2="170"><stop offset=".2" stop-color="#5db9eb"/><stop offset="1" stop-color="#6f8fee"/></linearGradient><linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="67.5" y2="132.5"><stop offset=".2" stop-color="#5db9eb"/><stop offset="1" stop-color="#6f8fee"/></linearGradient></defs>';
+  var bh = z.D + 2 * z.pad, k = z.D / 140, sw = 200 * k;
+  put(bh, '<div class="a" style="left:' + (z.col - sw) / 2 + 'px;top:' + (bh - sw) / 2 + 'px;width:' + sw + 'px;height:' + sw + 'px"><svg width="' + sw + '" height="' + sw + '" viewBox="95 0 200 200">' + g
+    + (on ? '<circle cx="195" cy="100" r="81" fill="none" stroke="#7ae2da" stroke-width="3.5" opacity=".35"/><circle cx="195" cy="100" r="68" fill="none" stroke="#7ae2da" stroke-width="4"/>'
+          : '<circle cx="195" cy="100" r="68" fill="none" stroke="url(#g1)" stroke-width="4"/><path d="M208.609 72.705A30.5 30.5 0 1 1 180.917 72.946" fill="none" stroke="url(#g2)" stroke-width="4"/><rect x="192.5" y="62.5" width="5" height="30" rx="2.5" fill="url(#g1)"/>') + '</svg>'
+    + (on ? '<div class="a" dir="ltr" style="left:0;right:0;bottom:50%;text-align:center;font-size:' + 19 * k + 'px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums">00:12:47</div><div class="a chk" style="left:0;right:0;top:' + (50 + 2.5) + '%;text-align:center;font-size:' + 17 * k + 'px;line-height:1.2;font-weight:800;color:#5edfda">' + esc(t.stop) + '</div>' : '') + '</div>');
+  y += z.g4;
+  var ic = Math.round(z.col * .17), ac = Math.round(z.col * .12);
+  if (!premium) {
+    put(z.bar, '<div class="bar" style="height:100%"><div class="ic" style="width:' + ic + 'px">' + img('Icons/videoicon.png', z.arr) + '</div><div class="tx chk one" id="watch" style="font-size:' + z.wf + 'px;white-space:pre;margin-inline-end:16px">' + esc(t.w1) + '<span class="y">' + esc(t.wc) + '</span>' + esc(t.w2) + '</div></div>');
+    y += z.g5;
+  }
+  put(z.bar, '<div class="bar" id="server" style="height:100%"><div class="ic" style="width:' + ic + 'px">' + (premium ? img('Flags/DE.png', z.flag) : '') + '</div><div class="tx">'
+    + (premium ? '<div class="chk one" style="font-size:' + z.bf + 'px;font-weight:600">' + esc(t.c.DE) + '</div>'
+               : '<div class="chk one" style="font-size:' + z.a1 + 'px;line-height:1.35;font-weight:500">' + esc(t.autoHome.trim()) + '</div><div class="chk one" style="font-size:' + z.a2 + 'px;line-height:' + (L === 'ur' ? 1.9 : 1.35) + ';font-weight:700">' + esc(t.quick.trim()) + '</div>')
+    + '</div><div class="ic" style="width:' + ac + 'px">' + img('Icons/arrow.png', z.arr) + '</div></div>');
+  var off = top + Math.max(0, (tabTop - 16 - top - y) / 2);
+  var home = parts.map(function (p) { return p[2] ? '<div class="a" style="left:' + X + 'px;top:' + (off + p[0]) + 'px;width:' + z.col + 'px;height:' + p[1] + 'px">' + p[2] + '</div>' : ''; }).join('');
+  var tx = W / 2 - 132.5, pos = rtl ? [206.5, 120.5, 34.5] : [34.5, 120.5, 206.5];
+  home += '<div class="tab" style="left:' + tx + 'px;width:265px;top:' + tabTop + 'px"><b style="left:' + (rtl ? 172 : 0) + 'px"></b>' + ['home', 'settings', 'profile'].map(function (n, i) { return '<img alt="" src="' + A + 'Icons/' + n + 'icon.png" style="left:' + pos[i] + 'px">'; }).join('') + '</div>';
+
+  var list = '';
+  if (panel) {
+    var query = panel === 'search' ? (L === 'ar' ? 'ان' : 'an') : panel === 'none' ? (L === 'ar' ? 'آيسلندا' : 'Iceland') : '';
+    var all = ['US', 'DE', 'GB', 'NL', 'JP', 'FR', 'SE', 'CA', 'SG', 'AU', 'TR', 'BR'].concat(tall ? ['ES', 'IT', 'CH'] : []);
+    if (q.get('c')) all = ['US'].concat(q.get('c').split(','));
+    all = all.filter(function (c) { return !query || t.c[c].toLowerCase().indexOf(query.toLowerCase()) >= 0; });
+    var row = function (c) {
+      var sel = premium && c === 'DE', lock = !premium && c !== 'US';
+      return '<div class="row' + (sel ? ' sel' : '') + (lock ? ' lock' : '') + '">' + img('Flags/' + c + '.png', 30) + '<span class="n chk">' + esc(t.c[c]) + '</span>' + (lock ? fa('f023', 'font-size:13px;color:#ffc700') : '') + img('Icons/wifi.png', 20) + '<span class="tk' + (sel ? ' on' : '') + '">' + (sel ? fa('f00c', 'font-size:11px') : '') + '</span></div>';
+    };
+    var fr = all.filter(function (c) { return c === 'US'; }), pr = all.filter(function (c) { return c !== 'US'; });
+    list = (premium ? '' : '<div class="card">' + diamond(22) + '<div class="t"><div class="t1 chk">' + esc(t.sub.trim()) + '</div><div class="t2 chk">' + esc(t.subSub.trim()) + '</div></div>' + chev(13) + '</div>')
+      + (query ? '' : '<div class="row' + (premium ? '' : ' sel') + '"><span class="bolt">' + fa('f0e7') + '</span><span class="n chk">' + esc(t.auto.trim()) + '</span><span class="tk' + (premium ? '' : ' on') + '">' + (premium ? '' : fa('f00c', 'font-size:11px')) + '</span></div>')
+      + (fr.length ? '<div class="grp"><span class="chk">' + esc(t.free) + '</span></div>' + fr.map(row).join('') : '')
+      + (pr.length ? '<div class="grp">' + diamond(11) + '<span class="chk">' + esc(t.premium) + '</span></div>' + pr.map(row).join('') : '')
+      + (all.length ? '' : '<div class="none chk">' + esc(t.noResults) + '</div>');
+    list = '<div class="dim"></div><div class="panel" style="' + (rtl ? 'left:0;border-right' : 'right:0;border-left') + ':1px solid rgba(255,255,255,.07);padding-top:32px"><div class="hd"><h1 class="chk" id="ttl">' + esc(t.title) + '</h1><div class="x" role="button" aria-label="' + esc(t.close) + '"><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="15" fill="#fff" opacity=".12"/><path d="M10.2 10.2l9.6 9.6M19.8 10.2l-9.6 9.6" stroke="#fff" stroke-opacity=".8" stroke-width="2.6" stroke-linecap="round"/></svg></div></div>'
+      + '<div class="srch">' + fa('f002', 'font-size:14px') + (query ? '<span class="q">' + esc(query) + '</span>' + (panel === 'search' ? '<span class="car"></span>' : '') + '<span style="flex:1"></span>' + fa('f057', 'font-size:16px') : '<span class="chk">' + esc(t.search) + '</span>') + '</div><div class="list">' + list + '</div></div>';
+    if (panel === 'search') {
+      var R = L === 'ar' ? ['ضصثقفغعهخحج', 'شسيبلاتنمكة', 'ظطذدزروىءئ'] : ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+      var keys = function (s) { return s.split('').map(function (c) { return '<i>' + c + '</i>'; }).join(''); };
+      var m = function (s, f) { return '<i class="m" style="flex:' + (f || 1.4) + '">' + s + '</i>'; };
+      list += '<div class="kb"><div>' + keys('1234567890') + m('&#8592;') + '</div><div>' + keys(R[0]) + '</div><div>' + (L === 'ar' ? '' : '<b style="width:36px"></b>') + keys(R[1]) + m(fa('f002', 'font-size:18px'), 1.8) + '</div><div>' + m('&#8593;') + keys(R[2]) + m('&#8593;') + '</div><div>' + m('123', 1.6) + '<i style="flex:7"></i>' + m('123', 1.6) + '</div></div>';
+    }
+  }
+  var bat = '<svg width="18" height="13" viewBox="0 0 24 17"><path d="M12 17l3.4-4.2a5.4 5.4 0 0 0-6.8 0zM4.9 8.3l2 2.4a8.2 8.2 0 0 1 10.2 0l2-2.4a11.3 11.3 0 0 0-14.2 0zM1.2 3.8l2 2.4a14 14 0 0 1 17.6 0l2-2.4a17.200 17.200 0 0 0-21.600 0z" fill="#fff"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#fff"/><rect x="23.500" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg>';
+  var sb = windowed ? '<div class="wc" style="' + (rtl ? 'right' : 'left') + ':21px;direction:' + (rtl ? 'rtl' : 'ltr') + '"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>'
+    : '<div class="sb">' + (rtl ? '<span>' + bat + '</span><span>9:41</span>' : '<span>9:41</span><span>' + bat + '</span>') + '</div>';
+  document.body.innerHTML = '<div class="win" style="width:' + W + 'px;height:' + H + 'px">' + home + list + sb + '</div>';
+
+  // The app's own fitting rules: the capsule drops its subtitle when the whole does not fit (ViewThatFits);
+  // the gift caption and the free-gift line shrink to their width (AutoFitText); the panel title shrinks to 0.8, then wraps.
+  // New: a country name that does not fit its row shrinks to at most 0.8 (12 pt), never "…".
+  function shrink(e, min, room) { if (!e) return; var s = parseFloat(getComputedStyle(e).fontSize), s0 = s; while ((room ? room(e) : e.scrollWidth > e.clientWidth) && s > min) { s -= .5; e.style.fontSize = s + 'px'; } if (s < s0) e.dataset.shrunk = s0 + '>' + s; }
+  document.fonts.ready.then(function () {
+    var c = document.getElementById('cap'), cs = document.getElementById('capSub');
+    if (c && c.scrollWidth > c.clientWidth + 1) { cs.remove(); c.dataset.nosub = 1; }
+    shrink(document.getElementById('gift'), 11, function (e) { return e.parentNode.scrollWidth > e.parentNode.clientWidth; });
+    shrink(document.getElementById('watch'), 11);
+    document.querySelectorAll('.row .n').forEach(function (e) { shrink(e, 12); });
+    var h = document.getElementById('ttl');
+    if (h) { h.style.whiteSpace = 'nowrap'; shrink(h, 21); if (h.scrollWidth > h.clientWidth) h.style.whiteSpace = ''; }
+    document.documentElement.dataset.ready = 1;
+  });
+})();
+</script>
+</body>
+</html>

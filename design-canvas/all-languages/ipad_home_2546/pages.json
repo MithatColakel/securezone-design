@@ -1,0 +1,1219 @@
+{
+ "v": 1,
+ "title": "iPad home · Proposal — VPN-2546",
+ "pages": [
+  {
+   "id": "ipad_home_2546",
+   "name": "iPad home · Proposal — VPN-2546"
+  }
+ ],
+ "boards": {
+  "iPadHome2546-01-EN": {
+   "x": 0,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 01 · landscape · closed · premium · not connected · EN",
+   "file": "frame.html?f=1&l=en"
+  },
+  "iPadHome2546-02-EN": {
+   "x": 1456,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 02 · landscape · closed · premium · connected · EN",
+   "file": "frame.html?f=2&l=en"
+  },
+  "iPadHome2546-02B-EN": {
+   "x": 2912,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 02B · OPTION for frame 2: larger group · landscape · closed · premium · connected · EN",
+   "file": "frame.html?f=2B&l=en"
+  },
+  "iPadHome2546-03-EN": {
+   "x": 4368,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · landscape · closed · no premium · not connected · EN",
+   "file": "frame.html?f=3&l=en"
+  },
+  "iPadHome2546-04-EN": {
+   "x": 5824,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 04 · landscape · closed · no premium · connected · EN",
+   "file": "frame.html?f=4&l=en"
+  },
+  "iPadHome2546-01-AR": {
+   "x": 7280,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 01 · landscape · closed · premium · not connected · AR",
+   "file": "frame.html?f=1&l=ar"
+  },
+  "iPadHome2546-02-AR": {
+   "x": 8736,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 02 · landscape · closed · premium · connected · AR",
+   "file": "frame.html?f=2&l=ar"
+  },
+  "iPadHome2546-03-AR": {
+   "x": 10192,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · landscape · closed · no premium · not connected · AR",
+   "file": "frame.html?f=3&l=ar"
+  },
+  "iPadHome2546-04-AR": {
+   "x": 11648,
+   "y": 300,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 04 · landscape · closed · no premium · connected · AR",
+   "file": "frame.html?f=4&l=ar"
+  },
+  "iPadHome2546-05-EN": {
+   "x": 0,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 05 · landscape · open · premium · connected, Germany chosen · EN",
+   "file": "frame.html?f=5&l=en"
+  },
+  "iPadHome2546-06-EN": {
+   "x": 1456,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · landscape · open · no premium · not connected, Auto · EN",
+   "file": "frame.html?f=6&l=en"
+  },
+  "iPadHome2546-07-EN": {
+   "x": 2912,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 07 · landscape · open · premium · search with results, keyboard up · EN",
+   "file": "frame.html?f=7&l=en"
+  },
+  "iPadHome2546-08-EN": {
+   "x": 4368,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 08 · landscape · open · premium · search with no result · EN",
+   "file": "frame.html?f=8&l=en"
+  },
+  "iPadHome2546-05-AR": {
+   "x": 5824,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 05 · landscape · open · premium · connected, Germany chosen · AR",
+   "file": "frame.html?f=5&l=ar"
+  },
+  "iPadHome2546-06-AR": {
+   "x": 7280,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · landscape · open · no premium · not connected, Auto · AR",
+   "file": "frame.html?f=6&l=ar"
+  },
+  "iPadHome2546-07-AR": {
+   "x": 8736,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 07 · landscape · open · premium · search with results, keyboard up · AR",
+   "file": "frame.html?f=7&l=ar"
+  },
+  "iPadHome2546-08-AR": {
+   "x": 10192,
+   "y": 2032,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 08 · landscape · open · premium · search with no result · AR",
+   "file": "frame.html?f=8&l=ar"
+  },
+  "iPadHome2546-09-EN": {
+   "x": 0,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 09 · portrait · closed · premium · connected · EN",
+   "file": "frame.html?f=9&l=en"
+  },
+  "iPadHome2546-10-EN": {
+   "x": 1112,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 10 · portrait · closed · no premium · not connected · EN",
+   "file": "frame.html?f=10&l=en"
+  },
+  "iPadHome2546-11-EN": {
+   "x": 2224,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 11 · portrait · open · premium · connected · EN",
+   "file": "frame.html?f=11&l=en"
+  },
+  "iPadHome2546-12-EN": {
+   "x": 3336,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 12 · portrait · open · no premium · not connected · EN",
+   "file": "frame.html?f=12&l=en"
+  },
+  "iPadHome2546-09-AR": {
+   "x": 4448,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 09 · portrait · closed · premium · connected · AR",
+   "file": "frame.html?f=9&l=ar"
+  },
+  "iPadHome2546-10-AR": {
+   "x": 5560,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 10 · portrait · closed · no premium · not connected · AR",
+   "file": "frame.html?f=10&l=ar"
+  },
+  "iPadHome2546-11-AR": {
+   "x": 6672,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 11 · portrait · open · premium · connected · AR",
+   "file": "frame.html?f=11&l=ar"
+  },
+  "iPadHome2546-12-AR": {
+   "x": 7784,
+   "y": 3764,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2546 · 12 · portrait · open · no premium · not connected · AR",
+   "file": "frame.html?f=12&l=ar"
+  },
+  "iPadHome2546-13-EN": {
+   "x": 0,
+   "y": 5840,
+   "w": 1133,
+   "h": 744,
+   "title": "Proposal — VPN-2546 · 13 · iPad mini landscape · closed · no premium · not connected · EN",
+   "file": "frame.html?f=13&l=en"
+  },
+  "iPadHome2546-14-EN": {
+   "x": 1213,
+   "y": 5840,
+   "w": 785,
+   "h": 1307,
+   "title": "Proposal — VPN-2546 · 14 · 785 pt window · open · no premium · not connected · EN",
+   "file": "frame.html?f=14&l=en"
+  },
+  "iPadHome2546-13-AR": {
+   "x": 2078,
+   "y": 5840,
+   "w": 1133,
+   "h": 744,
+   "title": "Proposal — VPN-2546 · 13 · iPad mini landscape · closed · no premium · not connected · AR",
+   "file": "frame.html?f=13&l=ar"
+  },
+  "iPadHome2546-14-AR": {
+   "x": 3291,
+   "y": 5840,
+   "w": 785,
+   "h": 1307,
+   "title": "Proposal — VPN-2546 · 14 · 785 pt window · open · no premium · not connected · AR",
+   "file": "frame.html?f=14&l=ar"
+  },
+  "iPadHome2546-All03-en": {
+   "x": 0,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · en · English (US)",
+   "file": "frame.html?f=3&l=en"
+  },
+  "iPadHome2546-All03-ar": {
+   "x": 1456,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ar · Arabic",
+   "file": "frame.html?f=3&l=ar"
+  },
+  "iPadHome2546-All03-de": {
+   "x": 2912,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · de · German",
+   "file": "frame.html?f=3&l=de"
+  },
+  "iPadHome2546-All03-es": {
+   "x": 4368,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · es · Spanish (Spain)",
+   "file": "frame.html?f=3&l=es"
+  },
+  "iPadHome2546-All03-fr": {
+   "x": 5824,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · fr · French (France)",
+   "file": "frame.html?f=3&l=fr"
+  },
+  "iPadHome2546-All03-he": {
+   "x": 7280,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · he · Hebrew",
+   "file": "frame.html?f=3&l=he"
+  },
+  "iPadHome2546-All03-ja": {
+   "x": 8736,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ja · Japanese",
+   "file": "frame.html?f=3&l=ja"
+  },
+  "iPadHome2546-All03-pt": {
+   "x": 10192,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · pt · Portuguese (Brazil)",
+   "file": "frame.html?f=3&l=pt"
+  },
+  "iPadHome2546-All03-bn": {
+   "x": 11648,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · bn · Bengali",
+   "file": "frame.html?f=3&l=bn"
+  },
+  "iPadHome2546-All03-ca": {
+   "x": 13104,
+   "y": 7847,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ca · Catalan",
+   "file": "frame.html?f=3&l=ca"
+  },
+  "iPadHome2546-All03-cs": {
+   "x": 0,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · cs · Czech",
+   "file": "frame.html?f=3&l=cs"
+  },
+  "iPadHome2546-All03-da": {
+   "x": 1456,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · da · Danish",
+   "file": "frame.html?f=3&l=da"
+  },
+  "iPadHome2546-All03-el": {
+   "x": 2912,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · el · Greek",
+   "file": "frame.html?f=3&l=el"
+  },
+  "iPadHome2546-All03-fi": {
+   "x": 4368,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · fi · Finnish",
+   "file": "frame.html?f=3&l=fi"
+  },
+  "iPadHome2546-All03-gu": {
+   "x": 5824,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · gu · Gujarati",
+   "file": "frame.html?f=3&l=gu"
+  },
+  "iPadHome2546-All03-hi": {
+   "x": 7280,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · hi · Hindi",
+   "file": "frame.html?f=3&l=hi"
+  },
+  "iPadHome2546-All03-hr": {
+   "x": 8736,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · hr · Croatian",
+   "file": "frame.html?f=3&l=hr"
+  },
+  "iPadHome2546-All03-hu": {
+   "x": 10192,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · hu · Hungarian",
+   "file": "frame.html?f=3&l=hu"
+  },
+  "iPadHome2546-All03-id": {
+   "x": 11648,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · id · Indonesian",
+   "file": "frame.html?f=3&l=id"
+  },
+  "iPadHome2546-All03-it": {
+   "x": 13104,
+   "y": 9039,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · it · Italian",
+   "file": "frame.html?f=3&l=it"
+  },
+  "iPadHome2546-All03-kn": {
+   "x": 0,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · kn · Kannada",
+   "file": "frame.html?f=3&l=kn"
+  },
+  "iPadHome2546-All03-ko": {
+   "x": 1456,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ko · Korean",
+   "file": "frame.html?f=3&l=ko"
+  },
+  "iPadHome2546-All03-ml": {
+   "x": 2912,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ml · Malayalam",
+   "file": "frame.html?f=3&l=ml"
+  },
+  "iPadHome2546-All03-mr": {
+   "x": 4368,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · mr · Marathi",
+   "file": "frame.html?f=3&l=mr"
+  },
+  "iPadHome2546-All03-ms": {
+   "x": 5824,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ms · Malay",
+   "file": "frame.html?f=3&l=ms"
+  },
+  "iPadHome2546-All03-nb": {
+   "x": 7280,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · nb · Norwegian Bokmål",
+   "file": "frame.html?f=3&l=nb"
+  },
+  "iPadHome2546-All03-nl": {
+   "x": 8736,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · nl · Dutch",
+   "file": "frame.html?f=3&l=nl"
+  },
+  "iPadHome2546-All03-or": {
+   "x": 10192,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · or · Odia",
+   "file": "frame.html?f=3&l=or"
+  },
+  "iPadHome2546-All03-pa": {
+   "x": 11648,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · pa · Punjabi",
+   "file": "frame.html?f=3&l=pa"
+  },
+  "iPadHome2546-All03-pl": {
+   "x": 13104,
+   "y": 10231,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · pl · Polish",
+   "file": "frame.html?f=3&l=pl"
+  },
+  "iPadHome2546-All03-ro": {
+   "x": 0,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ro · Romanian",
+   "file": "frame.html?f=3&l=ro"
+  },
+  "iPadHome2546-All03-ru": {
+   "x": 1456,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ru · Russian",
+   "file": "frame.html?f=3&l=ru"
+  },
+  "iPadHome2546-All03-sk": {
+   "x": 2912,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · sk · Slovak",
+   "file": "frame.html?f=3&l=sk"
+  },
+  "iPadHome2546-All03-sl": {
+   "x": 4368,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · sl · Slovenian",
+   "file": "frame.html?f=3&l=sl"
+  },
+  "iPadHome2546-All03-sv": {
+   "x": 5824,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · sv · Swedish",
+   "file": "frame.html?f=3&l=sv"
+  },
+  "iPadHome2546-All03-ta": {
+   "x": 7280,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ta · Tamil",
+   "file": "frame.html?f=3&l=ta"
+  },
+  "iPadHome2546-All03-te": {
+   "x": 8736,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · te · Telugu",
+   "file": "frame.html?f=3&l=te"
+  },
+  "iPadHome2546-All03-th": {
+   "x": 10192,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · th · Thai",
+   "file": "frame.html?f=3&l=th"
+  },
+  "iPadHome2546-All03-tr": {
+   "x": 11648,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · tr · Turkish",
+   "file": "frame.html?f=3&l=tr"
+  },
+  "iPadHome2546-All03-uk": {
+   "x": 13104,
+   "y": 11423,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · uk · Ukrainian",
+   "file": "frame.html?f=3&l=uk"
+  },
+  "iPadHome2546-All03-ur": {
+   "x": 0,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · ur · Urdu",
+   "file": "frame.html?f=3&l=ur"
+  },
+  "iPadHome2546-All03-vi": {
+   "x": 1456,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · vi · Vietnamese",
+   "file": "frame.html?f=3&l=vi"
+  },
+  "iPadHome2546-All03-zh-Hans": {
+   "x": 2912,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · zh-Hans · Chinese (Simplified)",
+   "file": "frame.html?f=3&l=zh-Hans"
+  },
+  "iPadHome2546-All03-zh-Hant": {
+   "x": 4368,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · zh-Hant · Chinese (Traditional)",
+   "file": "frame.html?f=3&l=zh-Hant"
+  },
+  "iPadHome2546-All03-en-GB": {
+   "x": 5824,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · en-GB · English (UK)",
+   "file": "frame.html?f=3&l=en-GB"
+  },
+  "iPadHome2546-All03-en-CA": {
+   "x": 7280,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · en-CA · English (Canada)",
+   "file": "frame.html?f=3&l=en-CA"
+  },
+  "iPadHome2546-All03-en-AU": {
+   "x": 8736,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · en-AU · English (Australia)",
+   "file": "frame.html?f=3&l=en-AU"
+  },
+  "iPadHome2546-All03-fr-CA": {
+   "x": 10192,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · fr-CA · French (Canada)",
+   "file": "frame.html?f=3&l=fr-CA"
+  },
+  "iPadHome2546-All03-es-MX": {
+   "x": 11648,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · es-MX · Spanish (Mexico)",
+   "file": "frame.html?f=3&l=es-MX"
+  },
+  "iPadHome2546-All03-pt-PT": {
+   "x": 13104,
+   "y": 12615,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 03 · pt-PT · Portuguese (Portugal)",
+   "file": "frame.html?f=3&l=pt-PT"
+  },
+  "iPadHome2546-All06-en": {
+   "x": 0,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · en · English (US)",
+   "file": "frame.html?f=6&l=en"
+  },
+  "iPadHome2546-All06-ar": {
+   "x": 1456,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ar · Arabic",
+   "file": "frame.html?f=6&l=ar"
+  },
+  "iPadHome2546-All06-de": {
+   "x": 2912,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · de · German",
+   "file": "frame.html?f=6&l=de"
+  },
+  "iPadHome2546-All06-es": {
+   "x": 4368,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · es · Spanish (Spain)",
+   "file": "frame.html?f=6&l=es"
+  },
+  "iPadHome2546-All06-fr": {
+   "x": 5824,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · fr · French (France)",
+   "file": "frame.html?f=6&l=fr"
+  },
+  "iPadHome2546-All06-he": {
+   "x": 7280,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · he · Hebrew",
+   "file": "frame.html?f=6&l=he"
+  },
+  "iPadHome2546-All06-ja": {
+   "x": 8736,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ja · Japanese",
+   "file": "frame.html?f=6&l=ja"
+  },
+  "iPadHome2546-All06-pt": {
+   "x": 10192,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · pt · Portuguese (Brazil)",
+   "file": "frame.html?f=6&l=pt"
+  },
+  "iPadHome2546-All06-bn": {
+   "x": 11648,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · bn · Bengali",
+   "file": "frame.html?f=6&l=bn"
+  },
+  "iPadHome2546-All06-ca": {
+   "x": 13104,
+   "y": 14347,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ca · Catalan",
+   "file": "frame.html?f=6&l=ca"
+  },
+  "iPadHome2546-All06-cs": {
+   "x": 0,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · cs · Czech",
+   "file": "frame.html?f=6&l=cs"
+  },
+  "iPadHome2546-All06-da": {
+   "x": 1456,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · da · Danish",
+   "file": "frame.html?f=6&l=da"
+  },
+  "iPadHome2546-All06-el": {
+   "x": 2912,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · el · Greek",
+   "file": "frame.html?f=6&l=el"
+  },
+  "iPadHome2546-All06-fi": {
+   "x": 4368,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · fi · Finnish",
+   "file": "frame.html?f=6&l=fi"
+  },
+  "iPadHome2546-All06-gu": {
+   "x": 5824,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · gu · Gujarati",
+   "file": "frame.html?f=6&l=gu"
+  },
+  "iPadHome2546-All06-hi": {
+   "x": 7280,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · hi · Hindi",
+   "file": "frame.html?f=6&l=hi"
+  },
+  "iPadHome2546-All06-hr": {
+   "x": 8736,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · hr · Croatian",
+   "file": "frame.html?f=6&l=hr"
+  },
+  "iPadHome2546-All06-hu": {
+   "x": 10192,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · hu · Hungarian",
+   "file": "frame.html?f=6&l=hu"
+  },
+  "iPadHome2546-All06-id": {
+   "x": 11648,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · id · Indonesian",
+   "file": "frame.html?f=6&l=id"
+  },
+  "iPadHome2546-All06-it": {
+   "x": 13104,
+   "y": 15539,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · it · Italian",
+   "file": "frame.html?f=6&l=it"
+  },
+  "iPadHome2546-All06-kn": {
+   "x": 0,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · kn · Kannada",
+   "file": "frame.html?f=6&l=kn"
+  },
+  "iPadHome2546-All06-ko": {
+   "x": 1456,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ko · Korean",
+   "file": "frame.html?f=6&l=ko"
+  },
+  "iPadHome2546-All06-ml": {
+   "x": 2912,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ml · Malayalam",
+   "file": "frame.html?f=6&l=ml"
+  },
+  "iPadHome2546-All06-mr": {
+   "x": 4368,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · mr · Marathi",
+   "file": "frame.html?f=6&l=mr"
+  },
+  "iPadHome2546-All06-ms": {
+   "x": 5824,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ms · Malay",
+   "file": "frame.html?f=6&l=ms"
+  },
+  "iPadHome2546-All06-nb": {
+   "x": 7280,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · nb · Norwegian Bokmål",
+   "file": "frame.html?f=6&l=nb"
+  },
+  "iPadHome2546-All06-nl": {
+   "x": 8736,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · nl · Dutch",
+   "file": "frame.html?f=6&l=nl"
+  },
+  "iPadHome2546-All06-or": {
+   "x": 10192,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · or · Odia",
+   "file": "frame.html?f=6&l=or"
+  },
+  "iPadHome2546-All06-pa": {
+   "x": 11648,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · pa · Punjabi",
+   "file": "frame.html?f=6&l=pa"
+  },
+  "iPadHome2546-All06-pl": {
+   "x": 13104,
+   "y": 16731,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · pl · Polish",
+   "file": "frame.html?f=6&l=pl"
+  },
+  "iPadHome2546-All06-ro": {
+   "x": 0,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ro · Romanian",
+   "file": "frame.html?f=6&l=ro"
+  },
+  "iPadHome2546-All06-ru": {
+   "x": 1456,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ru · Russian",
+   "file": "frame.html?f=6&l=ru"
+  },
+  "iPadHome2546-All06-sk": {
+   "x": 2912,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · sk · Slovak",
+   "file": "frame.html?f=6&l=sk"
+  },
+  "iPadHome2546-All06-sl": {
+   "x": 4368,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · sl · Slovenian",
+   "file": "frame.html?f=6&l=sl"
+  },
+  "iPadHome2546-All06-sv": {
+   "x": 5824,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · sv · Swedish",
+   "file": "frame.html?f=6&l=sv"
+  },
+  "iPadHome2546-All06-ta": {
+   "x": 7280,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ta · Tamil",
+   "file": "frame.html?f=6&l=ta"
+  },
+  "iPadHome2546-All06-te": {
+   "x": 8736,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · te · Telugu",
+   "file": "frame.html?f=6&l=te"
+  },
+  "iPadHome2546-All06-th": {
+   "x": 10192,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · th · Thai",
+   "file": "frame.html?f=6&l=th"
+  },
+  "iPadHome2546-All06-tr": {
+   "x": 11648,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · tr · Turkish",
+   "file": "frame.html?f=6&l=tr"
+  },
+  "iPadHome2546-All06-uk": {
+   "x": 13104,
+   "y": 17923,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · uk · Ukrainian",
+   "file": "frame.html?f=6&l=uk"
+  },
+  "iPadHome2546-All06-ur": {
+   "x": 0,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · ur · Urdu",
+   "file": "frame.html?f=6&l=ur"
+  },
+  "iPadHome2546-All06-vi": {
+   "x": 1456,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · vi · Vietnamese",
+   "file": "frame.html?f=6&l=vi"
+  },
+  "iPadHome2546-All06-zh-Hans": {
+   "x": 2912,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · zh-Hans · Chinese (Simplified)",
+   "file": "frame.html?f=6&l=zh-Hans"
+  },
+  "iPadHome2546-All06-zh-Hant": {
+   "x": 4368,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · zh-Hant · Chinese (Traditional)",
+   "file": "frame.html?f=6&l=zh-Hant"
+  },
+  "iPadHome2546-All06-en-GB": {
+   "x": 5824,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · en-GB · English (UK)",
+   "file": "frame.html?f=6&l=en-GB"
+  },
+  "iPadHome2546-All06-en-CA": {
+   "x": 7280,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · en-CA · English (Canada)",
+   "file": "frame.html?f=6&l=en-CA"
+  },
+  "iPadHome2546-All06-en-AU": {
+   "x": 8736,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · en-AU · English (Australia)",
+   "file": "frame.html?f=6&l=en-AU"
+  },
+  "iPadHome2546-All06-fr-CA": {
+   "x": 10192,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · fr-CA · French (Canada)",
+   "file": "frame.html?f=6&l=fr-CA"
+  },
+  "iPadHome2546-All06-es-MX": {
+   "x": 11648,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · es-MX · Spanish (Mexico)",
+   "file": "frame.html?f=6&l=es-MX"
+  },
+  "iPadHome2546-All06-pt-PT": {
+   "x": 13104,
+   "y": 19115,
+   "w": 1376,
+   "h": 1032,
+   "title": "Proposal — VPN-2546 · 06 · pt-PT · Portuguese (Portugal)",
+   "file": "frame.html?f=6&l=pt-PT"
+  }
+ },
+ "order": [
+  "iPadHome2546-01-EN",
+  "iPadHome2546-02-EN",
+  "iPadHome2546-02B-EN",
+  "iPadHome2546-03-EN",
+  "iPadHome2546-04-EN",
+  "iPadHome2546-01-AR",
+  "iPadHome2546-02-AR",
+  "iPadHome2546-03-AR",
+  "iPadHome2546-04-AR",
+  "iPadHome2546-05-EN",
+  "iPadHome2546-06-EN",
+  "iPadHome2546-07-EN",
+  "iPadHome2546-08-EN",
+  "iPadHome2546-05-AR",
+  "iPadHome2546-06-AR",
+  "iPadHome2546-07-AR",
+  "iPadHome2546-08-AR",
+  "iPadHome2546-09-EN",
+  "iPadHome2546-10-EN",
+  "iPadHome2546-11-EN",
+  "iPadHome2546-12-EN",
+  "iPadHome2546-09-AR",
+  "iPadHome2546-10-AR",
+  "iPadHome2546-11-AR",
+  "iPadHome2546-12-AR",
+  "iPadHome2546-13-EN",
+  "iPadHome2546-14-EN",
+  "iPadHome2546-13-AR",
+  "iPadHome2546-14-AR",
+  "iPadHome2546-All03-en",
+  "iPadHome2546-All03-ar",
+  "iPadHome2546-All03-de",
+  "iPadHome2546-All03-es",
+  "iPadHome2546-All03-fr",
+  "iPadHome2546-All03-he",
+  "iPadHome2546-All03-ja",
+  "iPadHome2546-All03-pt",
+  "iPadHome2546-All03-bn",
+  "iPadHome2546-All03-ca",
+  "iPadHome2546-All03-cs",
+  "iPadHome2546-All03-da",
+  "iPadHome2546-All03-el",
+  "iPadHome2546-All03-fi",
+  "iPadHome2546-All03-gu",
+  "iPadHome2546-All03-hi",
+  "iPadHome2546-All03-hr",
+  "iPadHome2546-All03-hu",
+  "iPadHome2546-All03-id",
+  "iPadHome2546-All03-it",
+  "iPadHome2546-All03-kn",
+  "iPadHome2546-All03-ko",
+  "iPadHome2546-All03-ml",
+  "iPadHome2546-All03-mr",
+  "iPadHome2546-All03-ms",
+  "iPadHome2546-All03-nb",
+  "iPadHome2546-All03-nl",
+  "iPadHome2546-All03-or",
+  "iPadHome2546-All03-pa",
+  "iPadHome2546-All03-pl",
+  "iPadHome2546-All03-ro",
+  "iPadHome2546-All03-ru",
+  "iPadHome2546-All03-sk",
+  "iPadHome2546-All03-sl",
+  "iPadHome2546-All03-sv",
+  "iPadHome2546-All03-ta",
+  "iPadHome2546-All03-te",
+  "iPadHome2546-All03-th",
+  "iPadHome2546-All03-tr",
+  "iPadHome2546-All03-uk",
+  "iPadHome2546-All03-ur",
+  "iPadHome2546-All03-vi",
+  "iPadHome2546-All03-zh-Hans",
+  "iPadHome2546-All03-zh-Hant",
+  "iPadHome2546-All03-en-GB",
+  "iPadHome2546-All03-en-CA",
+  "iPadHome2546-All03-en-AU",
+  "iPadHome2546-All03-fr-CA",
+  "iPadHome2546-All03-es-MX",
+  "iPadHome2546-All03-pt-PT",
+  "iPadHome2546-All06-en",
+  "iPadHome2546-All06-ar",
+  "iPadHome2546-All06-de",
+  "iPadHome2546-All06-es",
+  "iPadHome2546-All06-fr",
+  "iPadHome2546-All06-he",
+  "iPadHome2546-All06-ja",
+  "iPadHome2546-All06-pt",
+  "iPadHome2546-All06-bn",
+  "iPadHome2546-All06-ca",
+  "iPadHome2546-All06-cs",
+  "iPadHome2546-All06-da",
+  "iPadHome2546-All06-el",
+  "iPadHome2546-All06-fi",
+  "iPadHome2546-All06-gu",
+  "iPadHome2546-All06-hi",
+  "iPadHome2546-All06-hr",
+  "iPadHome2546-All06-hu",
+  "iPadHome2546-All06-id",
+  "iPadHome2546-All06-it",
+  "iPadHome2546-All06-kn",
+  "iPadHome2546-All06-ko",
+  "iPadHome2546-All06-ml",
+  "iPadHome2546-All06-mr",
+  "iPadHome2546-All06-ms",
+  "iPadHome2546-All06-nb",
+  "iPadHome2546-All06-nl",
+  "iPadHome2546-All06-or",
+  "iPadHome2546-All06-pa",
+  "iPadHome2546-All06-pl",
+  "iPadHome2546-All06-ro",
+  "iPadHome2546-All06-ru",
+  "iPadHome2546-All06-sk",
+  "iPadHome2546-All06-sl",
+  "iPadHome2546-All06-sv",
+  "iPadHome2546-All06-ta",
+  "iPadHome2546-All06-te",
+  "iPadHome2546-All06-th",
+  "iPadHome2546-All06-tr",
+  "iPadHome2546-All06-uk",
+  "iPadHome2546-All06-ur",
+  "iPadHome2546-All06-vi",
+  "iPadHome2546-All06-zh-Hans",
+  "iPadHome2546-All06-zh-Hant",
+  "iPadHome2546-All06-en-GB",
+  "iPadHome2546-All06-en-CA",
+  "iPadHome2546-All06-en-AU",
+  "iPadHome2546-All06-fr-CA",
+  "iPadHome2546-All06-es-MX",
+  "iPadHome2546-All06-pt-PT"
+ ],
+ "notes": {
+  "closed": {
+   "x": 0,
+   "y": 0,
+   "text": "Proposal — VPN-2546 · home, server panel closed · landscape",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "open": {
+   "x": 0,
+   "y": 1732,
+   "text": "Proposal — VPN-2546 · server panel open · landscape",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "port": {
+   "x": 0,
+   "y": 3464,
+   "text": "Proposal — VPN-2546 · portrait",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "win": {
+   "x": 0,
+   "y": 5540,
+   "text": "Proposal — VPN-2546 · iPad mini and a 785 pt window",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "all03": {
+   "x": 0,
+   "y": 7547,
+   "text": "Proposal — VPN-2546 · frame 03, panel closed · all 50 app languages",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "all06": {
+   "x": 0,
+   "y": 14047,
+   "text": "Proposal — VPN-2546 · frame 06, panel open · all 50 app languages",
+   "kind": "title1",
+   "maxW": 9000
+  }
+ }
+}

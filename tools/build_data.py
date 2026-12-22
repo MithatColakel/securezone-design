@@ -56,21 +56,22 @@ for cid, cname, folder in CANVASES:
                       "boards": boards, "sections": sections, "notes": stickies})
         nboards += len(boards); nsections += len(sections); nnotes += len(stickies)
 
-# Screens drawn from one template in many languages (design-paywalls/all-languages/<flow>/pages.json):
-# frame ids "languages/<name>", file = the template with ?l=<locale>&s=<state>.
-lang_root = os.path.join(ROOT, "design-paywalls/all-languages")
-for flow in sorted(os.listdir(lang_root)) if os.path.isdir(lang_root) else []:
-    canvas = json.load(open(os.path.join(lang_root, flow, "pages.json"), encoding="utf-8"))
-    secs = sorted(({"title": n["text"], "x": n["x"], "y": n["y"], "maxW": n.get("maxW")} for n in canvas["notes"].values()), key=lambda s: s["y"])
-    boards = []
-    for name in canvas["order"]:
-        b = canvas["boards"][name]
-        boards.append({"id": f"languages/{name}", "name": name, "file": f"design-paywalls/all-languages/{flow}/{b['file']}", "title": b["title"],
-                       "x": b["x"], "y": b["y"], "w": b["w"], "h": b["h"],
-                       "section": [s["title"] for s in secs if s["y"] <= b["y"]][-1]})
-    pages.append({"id": f"languages-{flow}", "canvas": "languages", "canvasName": "Languages", "name": canvas["pages"][0]["name"],
-                  "boards": boards, "sections": secs, "notes": []})
-    nboards += len(boards); nsections += len(secs)
+# Screens drawn from one template in many languages (<canvas>/all-languages/<flow>/pages.json):
+# frame ids "languages/<name>", file = the template with ?l=<locale> and the state.
+for lang_dir in ("design-canvas/all-languages", "design-paywalls/all-languages"):
+    lang_root = os.path.join(ROOT, lang_dir)
+    for flow in sorted(os.listdir(lang_root)) if os.path.isdir(lang_root) else []:
+        canvas = json.load(open(os.path.join(lang_root, flow, "pages.json"), encoding="utf-8"))
+        secs = sorted(({"title": n["text"], "x": n["x"], "y": n["y"], "maxW": n.get("maxW")} for n in canvas["notes"].values()), key=lambda s: s["y"])
+        boards = []
+        for name in canvas["order"]:
+            b = canvas["boards"][name]
+            boards.append({"id": f"languages/{name}", "name": name, "file": f"{lang_dir}/{flow}/{b['file']}", "title": b["title"],
+                           "x": b["x"], "y": b["y"], "w": b["w"], "h": b["h"],
+                           "section": [s["title"] for s in secs if s["y"] <= b["y"]][-1]})
+        pages.append({"id": f"languages-{flow}", "canvas": "languages", "canvasName": "Languages", "name": canvas["pages"][0]["name"],
+                      "boards": boards, "sections": secs, "notes": []})
+        nboards += len(boards); nsections += len(secs)
 
 comp_dir = os.path.join(ROOT, "design-system/project/components")
 cards = []
