@@ -2882,7 +2882,7 @@
     },
     "iPhone-VPNPermission817-Prompt-EN.dc.html": {
       "x": 0,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2890,7 +2890,7 @@
     },
     "iPhone-VPNPermission817-Help-EN.dc.html": {
       "x": 482,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2898,7 +2898,7 @@
     },
     "iPhone-VPNPermission817-NoPrompt-EN.dc.html": {
       "x": 964,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2906,7 +2906,7 @@
     },
     "iPhone-VPNPermission817-Prompt-AR.dc.html": {
       "x": 1446,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2914,7 +2914,7 @@
     },
     "iPhone-VPNPermission817-Help-AR.dc.html": {
       "x": 1928,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2922,7 +2922,7 @@
     },
     "iPhone-VPNPermission817-NoPrompt-AR.dc.html": {
       "x": 2410,
-      "y": 33336,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2930,7 +2930,7 @@
     },
     "iPad-VPNPermission817-Prompt-EN.dc.html": {
       "x": 0,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2938,7 +2938,7 @@
     },
     "iPad-VPNPermission817-Help-EN.dc.html": {
       "x": 1112,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2946,7 +2946,7 @@
     },
     "iPad-VPNPermission817-NoPrompt-EN.dc.html": {
       "x": 2224,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2954,7 +2954,7 @@
     },
     "iPad-VPNPermission817-Prompt-AR.dc.html": {
       "x": 3336,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2962,7 +2962,7 @@
     },
     "iPad-VPNPermission817-Help-AR.dc.html": {
       "x": 4448,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2970,7 +2970,7 @@
     },
     "iPad-VPNPermission817-NoPrompt-AR.dc.html": {
       "x": 5560,
-      "y": 50840,
+      "y": 53220,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -3090,7 +3090,7 @@
     },
     "iPhone-NetworkBlocked908-RetryCountdown-EN.dc.html": {
       "x": 0,
-      "y": 35736,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3098,7 +3098,7 @@
     },
     "iPhone-NetworkBlocked908-RetryCountdown-AR.dc.html": {
       "x": 482,
-      "y": 35736,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3106,7 +3106,7 @@
     },
     "iPad-NetworkBlocked908-RetryCountdown-EN.dc.html": {
       "x": 0,
-      "y": 53816,
+      "y": 56196,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -3114,7 +3114,7 @@
     },
     "iPad-NetworkBlocked908-RetryCountdown-AR.dc.html": {
       "x": 1112,
-      "y": 53816,
+      "y": 56196,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -3122,7 +3122,7 @@
     },
     "iPad-MainWindow908-Column700-EN.dc.html": {
       "x": 0,
-      "y": 55892,
+      "y": 58272,
       "w": 700,
       "h": 1307,
       "page": "ipad",
@@ -3130,7 +3130,7 @@
     },
     "iPad-MainWindow908-Column781-EN.dc.html": {
       "x": 780,
-      "y": 55892,
+      "y": 58272,
       "w": 781,
       "h": 1307,
       "page": "ipad",
@@ -3138,7 +3138,7 @@
     },
     "iPad-MainWindow908-Column830-EN.dc.html": {
       "x": 1641,
-      "y": 55892,
+      "y": 58272,
       "w": 830,
       "h": 1307,
       "page": "ipad",
@@ -3146,7 +3146,7 @@
     },
     "iPad-MainWindow908-Column700-AR.dc.html": {
       "x": 2551,
-      "y": 55892,
+      "y": 58272,
       "w": 700,
       "h": 1307,
       "page": "ipad",
@@ -3154,7 +3154,7 @@
     },
     "iPad-MainWindow908-Column781-AR.dc.html": {
       "x": 3331,
-      "y": 55892,
+      "y": 58272,
       "w": 781,
       "h": 1307,
       "page": "ipad",
@@ -3162,7 +3162,7 @@
     },
     "iPad-MainWindow908-Column830-AR.dc.html": {
       "x": 4192,
-      "y": 55892,
+      "y": 58272,
       "w": 830,
       "h": 1307,
       "page": "ipad",
@@ -3170,7 +3170,7 @@
     },
     "iPhone-HomeAuto1179-BeforeConnect-EN.dc.html": {
       "x": 0,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3178,7 +3178,7 @@
     },
     "iPhone-HomeAuto1179-Connecting-EN.dc.html": {
       "x": 482,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3186,7 +3186,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedSameCountry-EN.dc.html": {
       "x": 964,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3194,7 +3194,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 1446,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3202,7 +3202,7 @@
     },
     "iPhone-HomeAuto1179-AfterDisconnect-EN.dc.html": {
       "x": 1928,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3210,7 +3210,7 @@
     },
     "iPhone-ServerList1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 2410,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3218,7 +3218,7 @@
     },
     "iPhone-HomeAuto1179-BeforeConnect-AR.dc.html": {
       "x": 2892,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3226,7 +3226,7 @@
     },
     "iPhone-HomeAuto1179-Connecting-AR.dc.html": {
       "x": 3374,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3234,7 +3234,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedSameCountry-AR.dc.html": {
       "x": 3856,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3242,7 +3242,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 4338,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3250,7 +3250,7 @@
     },
     "iPhone-HomeAuto1179-AfterDisconnect-AR.dc.html": {
       "x": 4820,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3258,7 +3258,7 @@
     },
     "iPhone-ServerList1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 5302,
-      "y": 38336,
+      "y": 41359,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3266,7 +3266,7 @@
     },
     "iPad-HomeAuto1179-BeforeConnect-EN.dc.html": {
       "x": 0,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3274,7 +3274,7 @@
     },
     "iPad-HomeAuto1179-Connecting-EN.dc.html": {
       "x": 1456,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3282,7 +3282,7 @@
     },
     "iPad-HomeAuto1179-ConnectedSameCountry-EN.dc.html": {
       "x": 2912,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3290,7 +3290,7 @@
     },
     "iPad-HomeAuto1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 4368,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3298,7 +3298,7 @@
     },
     "iPad-HomeAuto1179-AfterDisconnect-EN.dc.html": {
       "x": 5824,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3306,7 +3306,7 @@
     },
     "iPad-HomeAuto1179-BeforeConnect-AR.dc.html": {
       "x": 7280,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3314,7 +3314,7 @@
     },
     "iPad-HomeAuto1179-Connecting-AR.dc.html": {
       "x": 8736,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3322,7 +3322,7 @@
     },
     "iPad-HomeAuto1179-ConnectedSameCountry-AR.dc.html": {
       "x": 10192,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3330,7 +3330,7 @@
     },
     "iPad-HomeAuto1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 11648,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3338,7 +3338,7 @@
     },
     "iPad-HomeAuto1179-AfterDisconnect-AR.dc.html": {
       "x": 13104,
-      "y": 59616,
+      "y": 61996,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3600,325 +3600,109 @@
       "page": "mac",
       "title": "Proposal — VPN-1360 round 2 · Mac App Store picture 4 (Settings › General (Kill Switch)) on a drawn laptop · headline \"مفتاح إيقاف الانترنت\" / \"يحجب الإنترنت إذا انقطع اتصال VPN\" · AR · file securezone-mac-store-4-ar.png, 2880 × 1800, shown at 1440 × 900"
     },
-    "iPhone-NoTimeLeftA-TrialSE-EN.dc.html": {
-      "x": 0,
-      "y": 40410,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftA-NoTrialSE-EN.dc.html": {
-      "x": 455,
-      "y": 40410,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftA-TrialSE-AR.dc.html": {
-      "x": 910,
-      "y": 40410,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPhone small · AR"
-    },
-    "iPhone-NoTimeLeftA-NoTrialSE-AR.dc.html": {
-      "x": 1365,
-      "y": 40410,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPhone small · AR"
-    },
-    "iPhone-NoTimeLeftA-LongTextSE-EN.dc.html": {
-      "x": 1820,
-      "y": 40410,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · long text (+30 %), trial available · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftA-TrialMax-EN.dc.html": {
-      "x": 0,
-      "y": 41277,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftA-NoTrialMax-EN.dc.html": {
-      "x": 520,
-      "y": 41277,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftA-TrialMax-AR.dc.html": {
-      "x": 1040,
-      "y": 41277,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPhone large · AR"
-    },
-    "iPhone-NoTimeLeftA-NoTrialMax-AR.dc.html": {
-      "x": 1560,
-      "y": 41277,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPhone large · AR"
-    },
-    "iPhone-NoTimeLeftB-TrialSE-EN.dc.html": {
-      "x": 0,
-      "y": 42933,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftB-NoTrialSE-EN.dc.html": {
-      "x": 455,
-      "y": 42933,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftB-TrialSE-AR.dc.html": {
-      "x": 910,
-      "y": 42933,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPhone small · AR"
-    },
-    "iPhone-NoTimeLeftB-NoTrialSE-AR.dc.html": {
-      "x": 1365,
-      "y": 42933,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPhone small · AR"
-    },
-    "iPhone-NoTimeLeftB-LongTextSE-EN.dc.html": {
-      "x": 1820,
-      "y": 42933,
-      "w": 375,
-      "h": 667,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · long text (+30 %), trial available · iPhone small · EN"
-    },
-    "iPhone-NoTimeLeftB-TrialMax-EN.dc.html": {
-      "x": 0,
-      "y": 43800,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftB-NoTrialMax-EN.dc.html": {
-      "x": 520,
-      "y": 43800,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPhone large · EN"
-    },
-    "iPhone-NoTimeLeftB-TrialMax-AR.dc.html": {
-      "x": 1040,
-      "y": 43800,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPhone large · AR"
-    },
-    "iPhone-NoTimeLeftB-NoTrialMax-AR.dc.html": {
-      "x": 1560,
-      "y": 43800,
-      "w": 440,
-      "h": 956,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPhone large · AR"
-    },
     "iPhone-NoTimeLeftC-TrialSE-EN.dc.html": {
       "x": 0,
-      "y": 45456,
+      "y": 32936,
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone small · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-NoTrialSE-EN.dc.html": {
       "x": 455,
-      "y": 45456,
+      "y": 32936,
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone small · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-TrialSE-AR.dc.html": {
       "x": 910,
-      "y": 45456,
+      "y": 32936,
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone small · AR"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPhone small · AR"
     },
     "iPhone-NoTimeLeftC-NoTrialSE-AR.dc.html": {
       "x": 1365,
-      "y": 45456,
+      "y": 32936,
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone small · AR"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPhone small · AR"
     },
     "iPhone-NoTimeLeftC-LongTextSE-EN.dc.html": {
       "x": 1820,
-      "y": 45456,
+      "y": 32936,
       "w": 375,
       "h": 667,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · long text (+30 %), trial available · iPhone small · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · long text (+30 %), trial available · iPhone small · EN"
     },
     "iPhone-NoTimeLeftC-TrialMax-EN.dc.html": {
       "x": 0,
-      "y": 46323,
+      "y": 33803,
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone large · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPhone large · EN"
     },
     "iPhone-NoTimeLeftC-NoTrialMax-EN.dc.html": {
       "x": 520,
-      "y": 46323,
+      "y": 33803,
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone large · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPhone large · EN"
     },
     "iPhone-NoTimeLeftC-TrialMax-AR.dc.html": {
       "x": 1040,
-      "y": 46323,
+      "y": 33803,
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPhone large · AR"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPhone large · AR"
     },
     "iPhone-NoTimeLeftC-NoTrialMax-AR.dc.html": {
       "x": 1560,
-      "y": 46323,
+      "y": 33803,
       "w": 440,
       "h": 956,
       "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPhone large · AR"
-    },
-    "iPad-NoTimeLeftA-Trial-EN.dc.html": {
-      "x": 0,
-      "y": 61848,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPad · EN"
-    },
-    "iPad-NoTimeLeftA-NoTrial-EN.dc.html": {
-      "x": 900,
-      "y": 61848,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPad · EN"
-    },
-    "iPad-NoTimeLeftA-Trial-AR.dc.html": {
-      "x": 1800,
-      "y": 61848,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · A · No time left · trial available · iPad · AR"
-    },
-    "iPad-NoTimeLeftA-NoTrial-AR.dc.html": {
-      "x": 2700,
-      "y": 61848,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · A · No time left · no trial · iPad · AR"
-    },
-    "iPad-NoTimeLeftB-Trial-EN.dc.html": {
-      "x": 0,
-      "y": 63728,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPad · EN"
-    },
-    "iPad-NoTimeLeftB-NoTrial-EN.dc.html": {
-      "x": 900,
-      "y": 63728,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPad · EN"
-    },
-    "iPad-NoTimeLeftB-Trial-AR.dc.html": {
-      "x": 1800,
-      "y": 63728,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · B · No time left · trial available · iPad · AR"
-    },
-    "iPad-NoTimeLeftB-NoTrial-AR.dc.html": {
-      "x": 2700,
-      "y": 63728,
-      "w": 820,
-      "h": 1180,
-      "page": "ipad",
-      "title": "Proposal — VPN-2285 · B · No time left · no trial · iPad · AR"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPhone large · AR"
     },
     "iPad-NoTimeLeftC-Trial-EN.dc.html": {
       "x": 0,
-      "y": 65608,
+      "y": 50440,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPad · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPad · EN"
     },
     "iPad-NoTimeLeftC-NoTrial-EN.dc.html": {
       "x": 900,
-      "y": 65608,
+      "y": 50440,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPad · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPad · EN"
     },
     "iPad-NoTimeLeftC-Trial-AR.dc.html": {
       "x": 1800,
-      "y": 65608,
+      "y": 50440,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · trial available · iPad · AR"
+      "title": "Approved, not built — VPN-2285 · No time left · trial available · iPad · AR"
     },
     "iPad-NoTimeLeftC-NoTrial-AR.dc.html": {
       "x": 2700,
-      "y": 65608,
+      "y": 50440,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-2285 · C · T1 · No time left · no trial · iPad · AR"
-    },
-    "iPhone-NoTimeLeftC-Tones-EN.dc.html": {
-      "x": 0,
-      "y": 47359,
-      "w": 1435,
-      "h": 495,
-      "page": "iphone",
-      "title": "Proposal — VPN-2285 · C · Tones: colours before, T1, T2 · the sheet · iPhone · EN"
+      "title": "Approved, not built — VPN-2285 · No time left · no trial · iPad · AR"
     }
   },
   "order": [
@@ -3975,6 +3759,19 @@
     "iPhone-HomeNotices-Spinner-AR.dc.html",
     "iPhone-HomeNetworkProblem-Toast-EN.dc.html",
     "iPhone-HomeNetworkProblem-Toast-AR.dc.html",
+    "iPhone-NoTimeLeftC-TrialSE-EN.dc.html",
+    "iPhone-NoTimeLeftC-NoTrialSE-EN.dc.html",
+    "iPhone-NoTimeLeftC-TrialSE-AR.dc.html",
+    "iPhone-NoTimeLeftC-NoTrialSE-AR.dc.html",
+    "iPhone-NoTimeLeftC-LongTextSE-EN.dc.html",
+    "iPhone-NoTimeLeftC-TrialMax-EN.dc.html",
+    "iPhone-NoTimeLeftC-NoTrialMax-EN.dc.html",
+    "iPhone-NoTimeLeftC-TrialMax-AR.dc.html",
+    "iPhone-NoTimeLeftC-NoTrialMax-AR.dc.html",
+    "iPad-NoTimeLeftC-Trial-EN.dc.html",
+    "iPad-NoTimeLeftC-NoTrial-EN.dc.html",
+    "iPad-NoTimeLeftC-Trial-AR.dc.html",
+    "iPad-NoTimeLeftC-NoTrial-AR.dc.html",
     "iPhone-HomeServerProblem-ToastA-EN.dc.html",
     "iPhone-HomeServerProblem-ToastB-EN.dc.html",
     "iPhone-HomeServerProblem-ToastA-AR.dc.html",
@@ -4368,47 +4165,7 @@
     "Mac-StorePictures1360R2-P3Protocols-EN.dc.html",
     "Mac-StorePictures1360R2-P3Protocols-AR.dc.html",
     "Mac-StorePictures1360R2-P4KillSwitch-EN.dc.html",
-    "Mac-StorePictures1360R2-P4KillSwitch-AR.dc.html",
-    "iPhone-NoTimeLeftA-TrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftA-NoTrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftA-TrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftA-NoTrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftA-LongTextSE-EN.dc.html",
-    "iPhone-NoTimeLeftA-TrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftA-NoTrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftA-TrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftA-NoTrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftB-TrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftB-NoTrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftB-TrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftB-NoTrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftB-LongTextSE-EN.dc.html",
-    "iPhone-NoTimeLeftB-TrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftB-NoTrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftB-TrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftB-NoTrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftC-TrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftC-NoTrialSE-EN.dc.html",
-    "iPhone-NoTimeLeftC-TrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftC-NoTrialSE-AR.dc.html",
-    "iPhone-NoTimeLeftC-LongTextSE-EN.dc.html",
-    "iPhone-NoTimeLeftC-TrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftC-NoTrialMax-EN.dc.html",
-    "iPhone-NoTimeLeftC-TrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftC-NoTrialMax-AR.dc.html",
-    "iPhone-NoTimeLeftC-Tones-EN.dc.html",
-    "iPad-NoTimeLeftA-Trial-EN.dc.html",
-    "iPad-NoTimeLeftA-NoTrial-EN.dc.html",
-    "iPad-NoTimeLeftA-Trial-AR.dc.html",
-    "iPad-NoTimeLeftA-NoTrial-AR.dc.html",
-    "iPad-NoTimeLeftB-Trial-EN.dc.html",
-    "iPad-NoTimeLeftB-NoTrial-EN.dc.html",
-    "iPad-NoTimeLeftB-Trial-AR.dc.html",
-    "iPad-NoTimeLeftB-NoTrial-AR.dc.html",
-    "iPad-NoTimeLeftC-Trial-EN.dc.html",
-    "iPad-NoTimeLeftC-NoTrial-EN.dc.html",
-    "iPad-NoTimeLeftC-Trial-AR.dc.html",
-    "iPad-NoTimeLeftC-NoTrial-AR.dc.html"
+    "Mac-StorePictures1360R2-P4KillSwitch-AR.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -4958,7 +4715,7 @@
     },
     "iphone-blk-ProposalVPN817": {
       "x": 0,
-      "y": 32336,
+      "y": 35359,
       "text": "Proposal — VPN-817",
       "kind": "title1",
       "maxW": 2400,
@@ -4967,7 +4724,7 @@
     },
     "iphone-ProposalVPN817-Permission": {
       "x": 0,
-      "y": 33036,
+      "y": 36059,
       "text": "Proposal — VPN-817 · VPN permission: Connect opens the iOS prompt",
       "kind": "title1",
       "maxW": 2812,
@@ -4975,7 +4732,7 @@
     },
     "iphone-ProposalVPN817-flow": {
       "x": 2892,
-      "y": 33336,
+      "y": 36359,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4984,7 +4741,7 @@
     },
     "iphone-ProposalVPN817-texts": {
       "x": 3612,
-      "y": 33336,
+      "y": 36359,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4993,7 +4750,7 @@
     },
     "iphone-ProposalVPN817-popups": {
       "x": 4332,
-      "y": 33336,
+      "y": 36359,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -5011,7 +4768,7 @@
     },
     "ipad-blk-ProposalVPN817": {
       "x": 0,
-      "y": 49840,
+      "y": 52220,
       "text": "Proposal — VPN-817",
       "kind": "title1",
       "maxW": 2400,
@@ -5020,7 +4777,7 @@
     },
     "ipad-ProposalVPN817-Permission": {
       "x": 0,
-      "y": 50540,
+      "y": 52920,
       "text": "Proposal — VPN-817 · VPN permission: Connect opens the iOS prompt",
       "kind": "title1",
       "maxW": 6592,
@@ -5028,7 +4785,7 @@
     },
     "ipad-ProposalVPN817-flow": {
       "x": 6672,
-      "y": 50840,
+      "y": 53220,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5037,7 +4794,7 @@
     },
     "ipad-ProposalVPN817-texts": {
       "x": 7392,
-      "y": 50840,
+      "y": 53220,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5046,7 +4803,7 @@
     },
     "ipad-ProposalVPN817-popups": {
       "x": 8112,
-      "y": 50840,
+      "y": 53220,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5143,7 +4900,7 @@
     },
     "iphone-blk-ProposalVPN908": {
       "x": 0,
-      "y": 34736,
+      "y": 37759,
       "text": "Proposal — VPN-908",
       "kind": "title1",
       "maxW": 2400,
@@ -5152,7 +4909,7 @@
     },
     "iphone-ProposalVPN908-Button": {
       "x": 0,
-      "y": 35436,
+      "y": 38459,
       "text": "Proposal — VPN-908 · iOS disabled button: white title (4.5:1 or more)",
       "kind": "title1",
       "maxW": 884,
@@ -5160,7 +4917,7 @@
     },
     "iphone-ProposalVPN908-Button-note": {
       "x": 964,
-      "y": 35736,
+      "y": 38759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -5178,7 +4935,7 @@
     },
     "ipad-blk-ProposalVPN908": {
       "x": 0,
-      "y": 52816,
+      "y": 55196,
       "text": "Proposal — VPN-908",
       "kind": "title1",
       "maxW": 2400,
@@ -5187,7 +4944,7 @@
     },
     "ipad-ProposalVPN908-Button": {
       "x": 0,
-      "y": 53516,
+      "y": 55896,
       "text": "Proposal — VPN-908 · iOS disabled button: white title (4.5:1 or more)",
       "kind": "title1",
       "maxW": 2144,
@@ -5195,7 +4952,7 @@
     },
     "ipad-ProposalVPN908-Button-note": {
       "x": 2224,
-      "y": 53816,
+      "y": 56196,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5204,7 +4961,7 @@
     },
     "ipad-ProposalVPN908-Column": {
       "x": 0,
-      "y": 55592,
+      "y": 57972,
       "text": "Proposal — VPN-908 · iPad server column in 700–830 pt windows: no signal icon, the lock in the tick place, names on up to 2 lines",
       "kind": "title1",
       "maxW": 5022,
@@ -5212,7 +4969,7 @@
     },
     "ipad-ProposalVPN908-Column-note": {
       "x": 5102,
-      "y": 55892,
+      "y": 58272,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5239,7 +4996,7 @@
     },
     "iphone-blk-ProposalVPN1179": {
       "x": 0,
-      "y": 37336,
+      "y": 40359,
       "text": "Proposal — VPN-1179",
       "kind": "title1",
       "maxW": 2400,
@@ -5248,7 +5005,7 @@
     },
     "iphone-ProposalVPN1179-Row": {
       "x": 0,
-      "y": 38036,
+      "y": 41059,
       "text": "Proposal — VPN-1179 · the home bar shows the server that premium Auto got at Connect",
       "kind": "title1",
       "maxW": 5704,
@@ -5256,7 +5013,7 @@
     },
     "iphone-ProposalVPN1179-flow": {
       "x": 5784,
-      "y": 38336,
+      "y": 41359,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -5265,7 +5022,7 @@
     },
     "iphone-ProposalVPN1179-texts": {
       "x": 6504,
-      "y": 38336,
+      "y": 41359,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -5292,7 +5049,7 @@
     },
     "ipad-blk-ProposalVPN1179": {
       "x": 0,
-      "y": 58616,
+      "y": 60996,
       "text": "Proposal — VPN-1179",
       "kind": "title1",
       "maxW": 2400,
@@ -5301,7 +5058,7 @@
     },
     "ipad-ProposalVPN1179-Row": {
       "x": 0,
-      "y": 59316,
+      "y": 61696,
       "text": "Proposal — VPN-1179 · the server column shows the server that premium Auto got at Connect",
       "kind": "title1",
       "maxW": 14480,
@@ -5309,7 +5066,7 @@
     },
     "ipad-ProposalVPN1179-flow": {
       "x": 14560,
-      "y": 59616,
+      "y": 61996,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5318,7 +5075,7 @@
     },
     "ipad-ProposalVPN1179-texts": {
       "x": 15280,
-      "y": 59616,
+      "y": 61996,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5688,197 +5445,75 @@
       "size": "l",
       "text": "Round 2 (card f237b204, changes requested 2026-12-04: \"the app inside a Mac\"). Same 4 + 4 screens, order, headlines, fonts, colours and background as round 1 (block \"Proposal — VPN-1360\" above; its files are now in store/round1/).\nNew: each picture shows the app on the screen of a drawn, generic laptop, seen from the front: aluminium lid edge #C9CCD2 → #9EA2AA, black bezel #0B0C0F (side 30 px, top 30 px, chin 36 px), a small camera dot, and the top of an aluminium base #F0F1F4 → #AEB1B8 with an opening notch. The base runs off the bottom edge. No logo, no Apple image, no photo. Drawn in CSS.\nScreen 1952 × 1220 (16:10). On it a desktop: wallpaper from Securezone colours (Palette.darkBlue #1b1c4c → splashBottom #2c40a2 → #4d68cf, with a soft splashTop #7691e8 light), a thin menu bar (rgba(10,14,40,.42)) with only the app's own menu bar item (SF Symbol lock.shield.fill, MacMenuBarView.swift:379; cut from the render, not redrawn). Arabic: the menu bar item is on the left, as macOS does in right-to-left languages.\nApp windows, the menu bar panel (picture 1, with the item highlighted as when the panel is open) and the item are cut from the same renders of rc/mac-1 with demo data, at 74.5 % (round 1: 88 %). Window shadow 0 36 px 90 px rgba(0,0,0,.55).\nFiles: 2880 × 1800 PNG, RGB, no alpha, in design-canvas/project/store/ (same names as round 1)."
     },
-    "iphone-blk-ProposalVPN2285": {
+    "iphone-blk-ApprovedVPN2285": {
       "x": 0,
-      "y": 39810,
-      "text": "Proposal — VPN-2285",
+      "y": 32336,
+      "text": "Approved, not built — VPN-2285",
       "kind": "title1",
       "maxW": 2400,
       "page": "iphone",
-      "color": "blue"
+      "color": "orange"
     },
-    "iphone-ProposalVPN2285-A": {
+    "iphone-ApprovedVPN2285": {
       "x": 0,
-      "y": 40110,
-      "text": "Proposal — VPN-2285 · A · Shield and hourglass, stacked buttons",
+      "y": 32636,
+      "text": "Approved, not built — VPN-2285 · \"No free time left\" sheet: stopped clock, two choice rows",
       "kind": "title1",
       "maxW": 4000,
       "page": "iphone"
     },
-    "iphone-ProposalVPN2285-A-spec": {
+    "iphone-ApprovedVPN2285-spec": {
       "x": 2315,
-      "y": 40410,
+      "y": 32936,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
       "size": "l",
-      "text": "Idea: calm and clear. The shield (the VPN) holds an hourglass with the sand run out. The two ways are two full-width buttons, one over the other, so long languages fit on the small iPhone.\nColours (tokens): sheet bar #171d2e (as the reward panel), title text #ffffff (16.78:1), line cGray #b3b7c3 (8.37:1), button 1 buttonYellow #ffc700 with black #000000 text (13.42:1), button 2 buttonGray #2f3442 with #ffffff text (12.42:1).\nIllustration: NoTimeLeft-A-ShieldHourglass.svg, 88 pt (connectGradient #5db9eb→#6f8fee, darkBlue #1b1c4c, yellow #ffc700).\nType: title 21 semibold, line 14 regular, buttons 16 semibold. Radius 30 (sheet), 16 (buttons). Assets: close.png, video.png.\nNew: f-16-fw-600 type style; the illustration.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
+      "text": "Approved 2026-12-23: version C with diamond C4 (fine cut) in the T1 colours. Not in the app yet.\nIdea: a blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nColours (T1, the sheet follows the button): band #235697→#171d2e; trial / Premium row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nContrast, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nSizes: rows at least 60 pt high, 10 pt between them, 88 % of the sheet width; radius 30 (sheet), 16 (rows). Row icons: disc 36 pt, icon box 22 pt. Diamond C4: outline 1.6 pt, facet lines 1 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold.\nAssets: NoTimeLeft-C-ClockShield.svg (96 pt), NoTimeLeft-C-DiamondFine.svg (row 1), close.png, video.png (row 2), rightarrow.png (tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\nBehaviour as today: row 1 opens the Premium week screen, the ad row opens the reward panel, X and a tap outside close the sheet. Arabic: X on the left, rows and arrows mirrored; clock, diamond and play icon are not mirrored.\niPad: the same presentation as today, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
     },
-    "iphone-ProposalVPN2285-A-texts": {
+    "iphone-ApprovedVPN2285-texts": {
       "x": 2995,
-      "y": 40410,
+      "y": 32936,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
       "size": "l",
-      "text": "EN text draft: title \"Your free time is up\" (20) · line \"Watch an ad for more free time, or go unlimited.\" (48) · button 1 \"Start free trial\" (16) / no trial \"Get Premium\" (11) · button 2 \"Watch an ad\" (11).\nAR (draft for the frames): \"انتهى وقتك المجاني\" · \"شاهد إعلانًا لتحصل على وقت مجاني إضافي، أو استخدم بلا حدود.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد إعلانًا\"."
+      "text": "EN: title \"Free time is over\" · line \"You used all your free time. Choose how to go on.\" · row 1 \"Start free trial\" / no trial \"Get Premium\" · row 2 \"Watch Ad\".\nAR: \"انتهى الوقت المجاني\" · \"استخدمت كل وقتك المجاني. اختر طريقة المتابعة.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد الإعلان\".\nOnly the line is new: it replaces MESSAGE and MESSAGE_NO_TRIAL in DIALOGS.NO_TIME_LEFT_PANEL. The title and the row texts are today's app texts (TITLE, BUTTON_LEFT, BUTTON_LEFT_NO_TRIAL, BUTTON_RIGHT).\nThe long-text frame (iPhone small) is only a length test. Its texts are not for the app."
     },
-    "iphone-ProposalVPN2285-common": {
-      "x": 3675,
-      "y": 40410,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "All alternatives: behaviour as today. Button 1 opens today's Premium week screen; the ad button opens today's reward panel; X and a tap outside close the sheet. No price, no duration. \"Trial\" only in the trial-available state. Arabic: X on the left, button order mirrored; clock, hourglass and play icon are not mirrored (they do not point). No blur, no video, no raster image: the illustration is one small SVG (also as PDF for the build). Only Dynamic Type .large as today.\niPhone: sheet 7.33 pt from the sides as today; height follows the content (A about 380 pt, B about 320 pt, C about 390 pt). iPad: the sheet is 540 pt wide and centred above the tab bar (today it spans the window minus 48 pt; this is part of the proposal).\nSmall iPhone check: one long-text frame per alternative (English made about 30 % longer) fits without cut-off. Renders use a fallback font (no Apple fonts on the runner); sizes and weights are the values in the notes. Example data only."
-    },
-    "iphone-ProposalVPN2285-B": {
+    "ipad-blk-ApprovedVPN2285": {
       "x": 0,
-      "y": 42633,
-      "text": "Proposal — VPN-2285 · B · Empty timer, today's layout made readable",
-      "kind": "title1",
-      "maxW": 4000,
-      "page": "iphone"
-    },
-    "iphone-ProposalVPN2285-B-spec": {
-      "x": 2315,
-      "y": 42933,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "Idea: closest to today. Same sheet colour and side-by-side buttons. The illustration repeats the home timer ring (grey track, yellow start dot) with the shield inside: the ring is empty. Button 1 text is dark now (today white on blue is 2.56:1, a fail), and labels may wrap to two lines.\nColours (tokens): sheet noTimePanelSheet #3a3f4c, text #ffffff (10.52:1), button 1 blue #839ff2 with background #080b13 text (7.69:1), button 2 noTimePanelWatchButton #4e515e with #ffffff text (7.89:1).\nIllustration: NoTimeLeft-B-EmptyTimer.svg, 80 pt (track #515151 and cap #fec800 as the home GiftBar ring; shield connectGradient).\nType: title 21 semibold, line 13 regular, buttons 14 semibold, 2 lines max. Assets: close.png, tick_icon_yellow.png, video.png (20 pt).\nNew: the illustration; button min height 56.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
-    },
-    "iphone-ProposalVPN2285-B-texts": {
-      "x": 2995,
-      "y": 42933,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "EN text draft: title \"Out of free time\" (16) · line \"Watch an ad to earn more time, or go Premium.\" (45) · button 1 \"Try Premium free\" (16) / no trial \"Go Premium\" (10) · button 2 \"Watch ad\" (8).\nAR (draft for the frames): \"نفد وقتك المجاني\" · \"شاهد إعلانًا لتكسب وقتًا إضافيًا، أو انتقل إلى بريميوم.\" · \"جرّب بريميوم مجانًا\" / \"انتقل إلى بريميوم\" · \"شاهد إعلانًا\"."
-    },
-    "iphone-ProposalVPN2285-C": {
-      "x": 0,
-      "y": 45156,
-      "text": "Proposal — VPN-2285 · C · Stopped clock, two choice rows",
-      "kind": "title1",
-      "maxW": 4000,
-      "page": "iphone"
-    },
-    "iphone-ProposalVPN2285-C-spec": {
-      "x": 2315,
-      "y": 45456,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "Idea: bolder. A blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nTone versions (round 5, 2026-12-22): the diamond is chosen (C4, fine cut); only colours change. T1 is in all 13 C frames. T1, T2 and the colours before are side by side in iPhone-NoTimeLeftC-Tones-EN, below the C frames.\nT1, the sheet follows the button: band #235697→#171d2e; trial row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nT2, the button follows the sheet: band #2c40a2→#171d2e, as before; trial row #7fa0f5→#6a83ea; both discs #3f4f92; ad row #28325a; clock face #1c2766; shield as the trial row.\nBefore: band #2c40a2→#171d2e; trial row #5db9eb→#6f8fee; discs #4e515e; ad row #2f3442; clock face #1b1c4c.\nContrast T1, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nContrast T2, at the weakest point: title 8.89:1; line 8.37:1; trial label 5.66:1; ad label 12.40:1; icon on disc 7.65:1; X 4.44:1.\nRow icons: disc 36 pt, icon box 22 pt, one disc colour for both rows. Diamond: outline 1.6 pt, facet lines 1 pt, the play icon's visible height; not mirrored in Arabic (symmetric).\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold. Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondFine.svg (row 1), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; for T1 the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
-    },
-    "iphone-ProposalVPN2285-C-texts": {
-      "x": 2995,
-      "y": 45456,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "EN text draft: title \"Free time is over\" (17, today's key) · line \"You used all your free time. Choose how to go on.\" (49) · row 1 \"Start free trial\" (16) / no trial \"Get Premium\" (11) · row 2 \"Watch Ad\" (8). The three row texts are today's app texts: DIALOGS.NO_TIME_LEFT_PANEL.BUTTON_LEFT, BUTTON_LEFT_NO_TRIAL, BUTTON_RIGHT.\nAR (draft for the frames): \"انتهى الوقت المجاني\" · \"استخدمت كل وقتك المجاني. اختر طريقة المتابعة.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد الإعلان\". The row texts are today's app texts."
-    },
-    "ipad-blk-ProposalVPN2285": {
-      "x": 0,
-      "y": 61248,
-      "text": "Proposal — VPN-2285",
+      "y": 49840,
+      "text": "Approved, not built — VPN-2285",
       "kind": "title1",
       "maxW": 2400,
       "page": "ipad",
-      "color": "blue"
+      "color": "orange"
     },
-    "ipad-ProposalVPN2285-A": {
+    "ipad-ApprovedVPN2285": {
       "x": 0,
-      "y": 61548,
-      "text": "Proposal — VPN-2285 · A · Shield and hourglass, stacked buttons",
+      "y": 50140,
+      "text": "Approved, not built — VPN-2285 · \"No free time left\" sheet: stopped clock, two choice rows",
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad"
     },
-    "ipad-ProposalVPN2285-A-spec": {
+    "ipad-ApprovedVPN2285-spec": {
       "x": 3640,
-      "y": 61848,
+      "y": 50440,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
       "size": "l",
-      "text": "Idea: calm and clear. The shield (the VPN) holds an hourglass with the sand run out. The two ways are two full-width buttons, one over the other, so long languages fit on the small iPhone.\nColours (tokens): sheet bar #171d2e (as the reward panel), title text #ffffff (16.78:1), line cGray #b3b7c3 (8.37:1), button 1 buttonYellow #ffc700 with black #000000 text (13.42:1), button 2 buttonGray #2f3442 with #ffffff text (12.42:1).\nIllustration: NoTimeLeft-A-ShieldHourglass.svg, 88 pt (connectGradient #5db9eb→#6f8fee, darkBlue #1b1c4c, yellow #ffc700).\nType: title 21 semibold, line 14 regular, buttons 16 semibold. Radius 30 (sheet), 16 (buttons). Assets: close.png, video.png.\nNew: f-16-fw-600 type style; the illustration.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
+      "text": "Approved 2026-12-23: version C with diamond C4 (fine cut) in the T1 colours. Not in the app yet.\nIdea: a blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nColours (T1, the sheet follows the button): band #235697→#171d2e; trial / Premium row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nContrast, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nSizes: rows at least 60 pt high, 10 pt between them, 88 % of the sheet width; radius 30 (sheet), 16 (rows). Row icons: disc 36 pt, icon box 22 pt. Diamond C4: outline 1.6 pt, facet lines 1 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold.\nAssets: NoTimeLeft-C-ClockShield.svg (96 pt), NoTimeLeft-C-DiamondFine.svg (row 1), close.png, video.png (row 2), rightarrow.png (tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\nBehaviour as today: row 1 opens the Premium week screen, the ad row opens the reward panel, X and a tap outside close the sheet. Arabic: X on the left, rows and arrows mirrored; clock, diamond and play icon are not mirrored.\niPad: the same presentation as today, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
     },
-    "ipad-ProposalVPN2285-A-texts": {
+    "ipad-ApprovedVPN2285-texts": {
       "x": 4320,
-      "y": 61848,
+      "y": 50440,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
       "size": "l",
-      "text": "EN text draft: title \"Your free time is up\" (20) · line \"Watch an ad for more free time, or go unlimited.\" (48) · button 1 \"Start free trial\" (16) / no trial \"Get Premium\" (11) · button 2 \"Watch an ad\" (11).\nAR (draft for the frames): \"انتهى وقتك المجاني\" · \"شاهد إعلانًا لتحصل على وقت مجاني إضافي، أو استخدم بلا حدود.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد إعلانًا\"."
-    },
-    "ipad-ProposalVPN2285-common": {
-      "x": 5000,
-      "y": 61848,
-      "w": 640,
-      "page": "ipad",
-      "fill": "gray",
-      "size": "l",
-      "text": "All alternatives: behaviour as today. Button 1 opens today's Premium week screen; the ad button opens today's reward panel; X and a tap outside close the sheet. No price, no duration. \"Trial\" only in the trial-available state. Arabic: X on the left, button order mirrored; clock, hourglass and play icon are not mirrored (they do not point). No blur, no video, no raster image: the illustration is one small SVG (also as PDF for the build). Only Dynamic Type .large as today.\niPhone: sheet 7.33 pt from the sides as today; height follows the content (A about 380 pt, B about 320 pt, C about 390 pt). iPad: the sheet is 540 pt wide and centred above the tab bar (today it spans the window minus 48 pt; this is part of the proposal).\nSmall iPhone check: one long-text frame per alternative (English made about 30 % longer) fits without cut-off. Renders use a fallback font (no Apple fonts on the runner); sizes and weights are the values in the notes. Example data only."
-    },
-    "ipad-ProposalVPN2285-B": {
-      "x": 0,
-      "y": 63428,
-      "text": "Proposal — VPN-2285 · B · Empty timer, today's layout made readable",
-      "kind": "title1",
-      "maxW": 4000,
-      "page": "ipad"
-    },
-    "ipad-ProposalVPN2285-B-spec": {
-      "x": 3640,
-      "y": 63728,
-      "w": 640,
-      "page": "ipad",
-      "fill": "gray",
-      "size": "l",
-      "text": "Idea: closest to today. Same sheet colour and side-by-side buttons. The illustration repeats the home timer ring (grey track, yellow start dot) with the shield inside: the ring is empty. Button 1 text is dark now (today white on blue is 2.56:1, a fail), and labels may wrap to two lines.\nColours (tokens): sheet noTimePanelSheet #3a3f4c, text #ffffff (10.52:1), button 1 blue #839ff2 with background #080b13 text (7.69:1), button 2 noTimePanelWatchButton #4e515e with #ffffff text (7.89:1).\nIllustration: NoTimeLeft-B-EmptyTimer.svg, 80 pt (track #515151 and cap #fec800 as the home GiftBar ring; shield connectGradient).\nType: title 21 semibold, line 13 regular, buttons 14 semibold, 2 lines max. Assets: close.png, tick_icon_yellow.png, video.png (20 pt).\nNew: the illustration; button min height 56.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
-    },
-    "ipad-ProposalVPN2285-B-texts": {
-      "x": 4320,
-      "y": 63728,
-      "w": 640,
-      "page": "ipad",
-      "fill": "gray",
-      "size": "l",
-      "text": "EN text draft: title \"Out of free time\" (16) · line \"Watch an ad to earn more time, or go Premium.\" (45) · button 1 \"Try Premium free\" (16) / no trial \"Go Premium\" (10) · button 2 \"Watch ad\" (8).\nAR (draft for the frames): \"نفد وقتك المجاني\" · \"شاهد إعلانًا لتكسب وقتًا إضافيًا، أو انتقل إلى بريميوم.\" · \"جرّب بريميوم مجانًا\" / \"انتقل إلى بريميوم\" · \"شاهد إعلانًا\"."
-    },
-    "ipad-ProposalVPN2285-C": {
-      "x": 0,
-      "y": 65308,
-      "text": "Proposal — VPN-2285 · C · Stopped clock, two choice rows",
-      "kind": "title1",
-      "maxW": 4000,
-      "page": "ipad"
-    },
-    "ipad-ProposalVPN2285-C-spec": {
-      "x": 3640,
-      "y": 65608,
-      "w": 640,
-      "page": "ipad",
-      "fill": "gray",
-      "size": "l",
-      "text": "Idea: bolder. A blue band at the top (to bar #171d2e, linear, 170 pt) carries a stopped clock (hands at 12) with a shield badge. The two ways are two rows with an icon and an arrow, like the app's settings rows: they read as two choices.\nTone versions (round 5, 2026-12-22): the diamond is chosen (C4, fine cut); only colours change. T1 is in all 13 C frames. T1, T2 and the colours before are side by side in iPhone-NoTimeLeftC-Tones-EN, on the iPhone page.\nT1, the sheet follows the button: band #235697→#171d2e; trial row connectGradient #5db9eb→#6f8fee, the same as the Connect button on Home; both discs #375588; ad row #25365a; clock face #12305c; shield connectGradient.\nT2, the button follows the sheet: band #2c40a2→#171d2e, as before; trial row #7fa0f5→#6a83ea; both discs #3f4f92; ad row #28325a; clock face #1c2766; shield as the trial row.\nBefore: band #2c40a2→#171d2e; trial row #5db9eb→#6f8fee; discs #4e515e; ad row #2f3442; clock face #1b1c4c.\nContrast T1, at the weakest point: title #ffffff 7.37:1 (top of the band); line #b3b7c3 on #171d2e 8.37:1; trial label #080b13 6.41:1 (bottom of the row); ad label #ffffff 11.97:1; icon #ffffff on disc 7.45:1; X #b3b7c3 3.68:1.\nContrast T2, at the weakest point: title 8.89:1; line 8.37:1; trial label 5.66:1; ad label 12.40:1; icon on disc 7.65:1; X 4.44:1.\nRow icons: disc 36 pt, icon box 22 pt, one disc colour for both rows. Diamond: outline 1.6 pt, facet lines 1 pt, the play icon's visible height; not mirrored in Arabic (symmetric).\nIllustration: NoTimeLeft-C-ClockShield.svg, 96 pt.\nType: title 22 bold, line 14 regular, rows 16 semibold. Radius 30 / 16. Assets: close.png, NoTimeLeft-C-DiamondFine.svg (row 1), video.png (row 2), rightarrow.png (mirrored in Arabic as in the app; tinted dark on row 1). diamondicon.png stays as it is for the Home Premium banner and other screens.\nNew: f-22-fw-700 and f-16-fw-600 type styles; the illustration; the choice row; the fine-cut diamond; for T1 the colours #235697, #375588, #25365a and #12305c, on this sheet only. No shared colour token changes.\niPad: the sheet shows the same way as in today's iPad frame (iPad-NoTimeLeft-Trial / -NoTrial): the same presentation, a bottom card above the tab bar. Only the width changes: 540 pt, centred (today the window minus 48 pt on each side)."
-    },
-    "ipad-ProposalVPN2285-C-texts": {
-      "x": 4320,
-      "y": 65608,
-      "w": 640,
-      "page": "ipad",
-      "fill": "gray",
-      "size": "l",
-      "text": "EN text draft: title \"Free time is over\" (17, today's key) · line \"You used all your free time. Choose how to go on.\" (49) · row 1 \"Start free trial\" (16) / no trial \"Get Premium\" (11) · row 2 \"Watch Ad\" (8). The three row texts are today's app texts: DIALOGS.NO_TIME_LEFT_PANEL.BUTTON_LEFT, BUTTON_LEFT_NO_TRIAL, BUTTON_RIGHT.\nAR (draft for the frames): \"انتهى الوقت المجاني\" · \"استخدمت كل وقتك المجاني. اختر طريقة المتابعة.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد الإعلان\". The row texts are today's app texts."
+      "text": "EN: title \"Free time is over\" · line \"You used all your free time. Choose how to go on.\" · row 1 \"Start free trial\" / no trial \"Get Premium\" · row 2 \"Watch Ad\".\nAR: \"انتهى الوقت المجاني\" · \"استخدمت كل وقتك المجاني. اختر طريقة المتابعة.\" · \"ابدأ التجربة المجانية\" / \"احصل على بريميوم\" · \"شاهد الإعلان\".\nOnly the line is new: it replaces MESSAGE and MESSAGE_NO_TRIAL in DIALOGS.NO_TIME_LEFT_PANEL. The title and the row texts are today's app texts (TITLE, BUTTON_LEFT, BUTTON_LEFT_NO_TRIAL, BUTTON_RIGHT).\nThe long-text frame (iPhone small) is only a length test. Its texts are not for the app."
     },
     "iphone-NoTimeLeft-VPN2285": {
       "x": 1928,
@@ -5887,7 +5522,7 @@
       "page": "iphone",
       "fill": "gray",
       "size": "l",
-      "text": "Proposal — VPN-2285 (below): three alternatives A, B, C for this sheet, with a new illustration and new texts. These frames stay as built until the board approves one and it is on the default branch."
+      "text": "Approved, not built — VPN-2285: this sheet has an approved new design. Its frames are in the block \"Approved, not built — VPN-2285\" below the current rows of this page: iPhone-NoTimeLeftC-*. The frames in this row show the app as it is today. They stay until the new sheet is on the default branch."
     },
     "ipad-NoTimeLeft-VPN2285": {
       "x": 4448,
@@ -5896,7 +5531,7 @@
       "page": "ipad",
       "fill": "gray",
       "size": "l",
-      "text": "Proposal — VPN-2285 (in the Proposal block at the bottom of this page): three alternatives A, B, C for this sheet at 820×1180, with a new illustration and new texts. The sheet keeps today's presentation (bottom card above the tab bar); only its width changes. These frames stay as built until the board approves one and it is on the default branch."
+      "text": "Approved, not built — VPN-2285: this sheet has an approved new design. Its frames are in the block \"Approved, not built — VPN-2285\" below the current rows of this page: iPad-NoTimeLeftC-*. The frames in this row show the app as it is today. They stay until the new sheet is on the default branch."
     },
     "ipad-HomeWide-VPN2546": {
       "x": 16730,
