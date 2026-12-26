@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server list edge · Proposal — VPN-2902</title>
+<!-- Review fonts (Inter, Noto Sans Arabic, SIL OFL 1.1): the files of ../ipad_home_2546. The app uses the iOS system fonts. -->
+<link rel="stylesheet" href="../ipad_home_2546/fonts.css">
+<style>
+@font-face{font-family:'FA';src:url('../../../design-system/project/fonts/fa-solid-900.ttf');font-weight:900}
+*{box-sizing:border-box}
+html,body{margin:0;background:#080b13}
+img,svg{display:block;flex:none}
+.scr{position:relative;overflow:hidden;color:#fff;font-family:'SZ inter','SZ noto-sans-arabic',sans-serif;font-weight:400;flex:none}
+.fa{font:900 14px/1 'FA';flex:none}
+.sb{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;direction:ltr;font:600 17px 'SZ inter',sans-serif;z-index:5}
+.sb span{display:flex;gap:7px;align-items:center}
+/* the edge, over the list only; it takes no taps */
+.view{position:relative;flex:1;min-height:0;overflow:hidden}
+.edge{position:absolute;left:0;right:0;top:0;pointer-events:none;z-index:2}
+/* iPhone list: ServerMenuView.swift, ServerRowView.swift */
+.phone{width:402px;height:874px;background:#080b13;padding-top:62px;display:flex;flex-direction:column}
+.ttl{flex:none;height:45px;display:grid;grid-template-columns:1fr 5fr 1fr;align-items:center;justify-items:center;font-size:16px;font-weight:500;direction:ltr;position:relative}
+.sr{width:90%;height:50px;margin:0 auto;background:#171d2e;border-radius:18px;padding:0 10px;display:grid;grid-template-columns:50px 1fr 50px 50px;align-items:center;justify-items:center;direction:ltr}
+.sr.r{grid-template-columns:50px 50px 1fr 50px}
+.sr .nm{justify-self:stretch;padding-left:10px;font-size:14px;font-weight:600;white-space:nowrap}
+.sr.r .nm{text-align:right;direction:rtl;padding:0}
+.slot{height:60px;padding-top:5px}
+.cat{height:60px;line-height:60px;margin:10px 30px 0;font-size:16px;font-weight:300;white-space:nowrap}
+.tick{position:relative;width:20px;height:20px;border-radius:50%;overflow:hidden;background:#080b13}
+.tick img{position:absolute;inset:0}
+.pt{width:90%;margin:15px auto 0;height:90px;background:#839ff2;border-radius:20px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 3fr;direction:ltr}
+.pt .dia{display:flex;align-items:center;justify-content:center;min-height:0}
+.pt .dia img{width:90.45px;height:90px;object-fit:contain}
+.pt .sheen{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pt .tx{position:relative;align-self:center;height:45px;display:grid;grid-template-rows:22.5px 22.5px;line-height:22.5px;white-space:nowrap}
+.pt.r{grid-template-columns:3fr 1fr}
+.pt.r .tx{text-align:right;direction:rtl}
+.pt.r .sheen{left:75%;width:25%}
+/* iPad panel: ../ipad_home_2546/frame.html (approved, VPN-2546) */
+.ipad{width:440px;height:1032px;background:#131724;border-left:1px solid rgba(255,255,255,.07);padding-top:32px;display:flex;flex-direction:column}
+[dir=rtl] .ipad{border-left:0;border-right:1px solid rgba(255,255,255,.07)}
+.hd{flex:none;display:flex;align-items:flex-start;margin-top:12px;padding-inline-start:18px;min-height:54px}
+.hd h1{flex:1;min-width:0;margin:0;padding:11px 0 0;font-size:26px;line-height:32px;font-weight:700}
+.x{flex:none;width:54px;height:54px;margin-inline-end:6px;display:flex;align-items:center;justify-content:center}
+.srch{flex:none;margin:8px 18px 14px;height:44px;border-radius:14px;background:#171d2e;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:16px;color:#b3b7c3;white-space:nowrap}
+.pl{padding:0 18px;display:flex;flex-direction:column;gap:8px}
+.row{flex:none;height:56px;border-radius:18px;background:#171d2e;display:flex;align-items:center;gap:12px;padding:0 14px;font-size:15px;font-weight:600}
+.row .n{flex:1}
+.row.sel{box-shadow:inset 0 0 0 1.5px rgba(122,226,218,.85)}
+.row.lock{opacity:.78}
+.bolt{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#5db9eb,#6f8fee);display:flex;align-items:center;justify-content:center}
+.tk{width:22px;height:22px;border-radius:50%;background:#080b13;color:#080b13;display:flex;align-items:center;justify-content:center}
+.tk.on{background:#7ae2da}
+.grp{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#b3b7c3;padding:12px 6px 0}
+.card{display:flex;align-items:center;gap:12px;padding:14px;border-radius:18px;background:#1b1c4c;border:1px solid rgba(255,199,0,.55);margin-bottom:6px}
+.card .t{flex:1}.card .t1{font-size:16px;line-height:20px;font-weight:600}.card .t2{font-size:13px;line-height:18px;color:#b3b7c3;margin-top:2px}
+.dia2{flex:none;background:#ffc700;border-radius:1px;transform:rotate(45deg) scale(.74)}
+/* comparison sheet */
+.sheet{display:flex;gap:48px;padding:40px 48px 48px;background:#2a2f3c;width:max-content;direction:ltr;color:#fff;font-family:'SZ inter',sans-serif}
+.sheet h2{margin:0 0 20px;font-size:26px;line-height:32px;font-weight:600}
+.sheet .scr{border-radius:28px}
+.zoom{position:relative;overflow:hidden;border-radius:20px;margin-bottom:24px;outline:2px solid rgba(255,255,255,.55)}
+.zoom .in{position:absolute;transform-origin:0 0}
+.zoom .scr{border-radius:0}
+</style>
+</head>
+<body>
+<!-- One template for every frame.
+  frame.html?v=<today|A|B>&l=<en|ar>&d=<phone|ipad>&o=<scroll offset, pt>
+  frame.html?cmp=<v,v,..>&l=&d=&o=&z=<enlarged height, pt>&zx=<enlarged from x>&h=<cut the screens at this height>  : the same moment side by side, with the edge enlarged 2x -->
+<script src="../ipad_home_2546/texts.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), L = q.get('l') || 'en', D = q.get('d') || 'phone', o = +(q.get('o') || 0), ar = L === 'ar';
+  var A = '../../../design-system/project/assets/';
+  if (ar) { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; }
+
+  // The proposal. One set of values for iPhone and iPad.
+  var EDGE = { fade: 24, line: 1, lineColor: '#3a3f4c', full: 8 };
+  // Smoothstep stops: no visible start or end of the fade.
+  var STOPS = [[0, 1], [.25, .844], [.5, .5], [.75, .156], [1, 0]];
+  function edge(v, bg) {
+    var p = Math.max(0, Math.min(1, o / EDGE.full)), h = '';
+    if (v === 'A') h += '<div class="edge" style="height:' + EDGE.fade + 'px;opacity:' + p + ';background:linear-gradient(to bottom,' + STOPS.map(function (s) { return 'rgba(' + bg + ',' + s[1] + ') ' + s[0] * 100 + '%'; }).join(',') + ')"></div>';
+    return h;
+  }
+  // B: the last point of the header, so its colour is the same over every row.
+  function line(v) { var p = Math.max(0, Math.min(1, o / EDGE.full)); return v === 'B' ? '<div style="position:absolute;left:0;right:0;bottom:0;height:' + EDGE.line + 'px;background:' + EDGE.lineColor + ';opacity:' + p + '"></div>' : ''; }
+
+  // Texts: Localizable.xcstrings, SERVER_SELECTION.*, SERVERS.CATEGORIES.*, SERVERS.LIST.*. Nothing new.
+  var T = { en: { title: 'Server Location', auto: 'Auto Location', sub: 'Start Subscription', subSub: 'Any servers, no Ads', quick: 'Quick Access', all: 'All Locations', search: 'Search locations', GAMING: 'Gaming', STREAMING: 'Streaming', US: 'United States', DE: 'Germany', GB: 'United Kingdom', NL: 'Netherlands', IT: 'Italy', PL: 'Poland', FR: 'France', JP: 'Japan', CA: 'Canada', SE: 'Sweden' },
+            ar: { title: 'موقع الخادم', auto: 'موقع تلقائي', sub: 'بدء الاشتراك', subSub: 'أية خوادم، من دون إعلانات', quick: 'وصول سريع', all: 'كل المواقع', search: 'ابحث عن موقع', GAMING: 'الألعاب', STREAMING: 'البث', US: 'الولايات المتحدة الأمريكية', DE: 'ألمانيا', GB: 'المملكة المتحدة', NL: 'هولندا', IT: 'إيطاليا', PL: 'بولندا', FR: 'فرنسا', JP: 'اليابان', CA: 'كندا', SE: 'السويد' } }[L];
+  function img(p, w, h) { return '<img alt="" src="' + A + p + '" style="width:' + w + 'px;height:' + (h || w) + 'px;object-fit:contain">'; }
+  function fa(c, s) { return '<span class="fa" style="' + (s || '') + '">&#x' + c + ';</span>'; }
+  var bars = '<svg width="19" height="12" viewBox="0 0 19 12" fill="#fff"><rect y="8" width="3.4" height="4" rx="1"/><rect x="5.200" y="5.500" width="3.400" height="6.500" rx="1"/><rect x="10.400" y="3" width="3.400" height="9" rx="1"/><rect x="15.600" width="3.400" height="12" rx="1"/></svg>';
+  var stat = '<svg width="18" height="13" viewBox="0 0 24 17"><path d="M12 17l3.4-4.2a5.4 5.4 0 0 0-6.8 0zM4.9 8.3l2 2.4a8.2 8.2 0 0 1 10.2 0l2-2.4a11.3 11.3 0 0 0-14.2 0zM1.2 3.8l2 2.4a14 14 0 0 1 17.6 0l2-2.4a17.200 17.200 0 0 0-21.600 0z" fill="#fff"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#fff"/><rect x="23.500" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg>';
+
+  function phone(v) {
+    function tick(on) { return '<div class="tick">' + (on ? img('Icons/tickback.png', 20) + img('Icons/tick.png', 20) : '') + '</div>'; }
+    function row(flag, name, on, low) {
+      var f = img('Flags/' + flag + '.png', 30), n = '<div class="nm">' + name + '</div>', w = img('Icons/' + (low ? 'wifilow' : 'wifi') + '.png', 20);
+      return '<div class="sr' + (ar ? ' r' : '') + '">' + (ar ? tick(on) + w + n + f : f + n + w + tick(on)) + '</div>';
+    }
+    // PremiumTrialBar: Arabic columns 3*, * with the diamond last; the sheen then covers only the diamond's column.
+    function pt() {
+      var dia = '<div class="dia">' + img('Icons/diamondforserver.png', 90) + '</div>', sheen = '<img alt="" class="sheen" src="' + A + 'Icons/mask_group.png">';
+      var tx = '<div class="tx"><div style="font-size:18px;font-weight:600">' + T.sub + '</div><div style="font-size:16px;font-weight:300">' + T.subSub + '</div></div>';
+      return '<div class="pt' + (ar ? ' r' : '') + '">' + (ar ? tx + dia + sheen : dia + sheen + tx) + '</div>';
+    }
+    function slot(c) { return '<div class="slot">' + row(c, T[c] || IPAD_HOME.locales[L].texts.c[c]) + '</div>'; }
+    // Arabic: today the Auto row keeps its 50 pt and stays empty (ServerMenuView.swift). Not touched here.
+    var list = '<div style="height:17.5px"></div>' + (ar ? '<div style="height:50px"></div>' : row('US', T.auto, true, true))
+      + pt()
+      + '<div class="cat">' + T.quick + '</div>' + ['GAMING', 'STREAMING', 'US', 'DE', 'GB', 'NL'].map(slot).join('')
+      + '<div class="cat">' + T.all + '</div>' + ['IT', 'PL', 'FR', 'JP', 'CA', 'SE', 'SG', 'AU', 'TR', 'BR', 'ES', 'CH'].map(slot).join('');
+    var x = img('Icons/close.png', 19), t = '<div>' + T.title + '</div>';
+    return '<div class="scr phone"><div class="sb" style="height:62px;padding:6px 32px 0 52px"><span>9:41</span><span>' + bars + stat + '</span></div>'
+      + '<div class="ttl">' + (ar ? '<div></div>' + t + x : x + t + '<div></div>') + line(v) + '</div>'
+      + '<div class="view">' + edge(v, '8,11,19') + '<div style="margin-top:' + -o + 'px">' + list + '</div></div></div>';
+  }
+
+  function ipad(v) {
+    function chev() { return '<span style="' + (ar ? 'transform:scaleX(-1)' : '') + '">' + fa('f054', 'color:#b3b7c3;font-size:13px;display:block') + '</span>'; }
+    function dia(s) { return '<span class="dia2" style="width:' + s + 'px;height:' + s + 'px"></span>'; }
+    function row(c) { var lock = c !== 'US'; return '<div class="row' + (lock ? ' lock' : '') + '">' + img('Flags/' + c + '.png', 30) + '<span class="n">' + tx.c[c] + '</span>' + (lock ? fa('f023', 'font-size:13px;color:#ffc700') : '') + img('Icons/wifi.png', 20) + '<span class="tk"></span></div>'; }
+    var tx = IPAD_HOME.locales[L].texts, free = tx.free, prem = tx.premium; // the texts of the approved panel
+    var list = '<div class="card">' + dia(22) + '<div class="t"><div class="t1">' + T.sub + '</div><div class="t2">' + T.subSub + '</div></div>' + chev() + '</div>'
+      + '<div class="row sel"><span class="bolt">' + fa('f0e7') + '</span><span class="n">' + T.auto + '</span><span class="tk on">' + fa('f00c', 'font-size:11px') + '</span></div>'
+      + '<div class="grp">' + free + '</div>' + row('US') + '<div class="grp">' + dia(11) + prem + '</div>' + ['DE', 'GB', 'NL', 'JP', 'FR', 'SE', 'CA', 'SG', 'AU', 'TR', 'BR', 'ES', 'IT', 'CH'].map(row).join('') ;
+    return '<div class="scr ipad"><div style="position:relative;flex:none;display:flow-root"><div class="hd"><h1>' + T.title + '</h1><div class="x"><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="15" fill="#fff" opacity=".12"/><path d="M10.2 10.2l9.6 9.6M19.8 10.2l-9.6 9.6" stroke="#fff" stroke-opacity=".8" stroke-width="2.6" stroke-linecap="round"/></svg></div></div>'
+      + '<div class="srch">' + fa('f002') + '<span>' + T.search + '</span></div>' + line(v) + '</div>'
+      + '<div class="view">' + edge(v, '19,23,36') + '<div class="pl" style="margin-top:' + -o + 'px">' + list + '</div></div></div>';
+  }
+
+  var draw = D === 'ipad' ? ipad : phone, cmp = q.get('cmp'), html;
+  if (cmp) {
+    var W = D === 'ipad' ? 440 : 402, H = D === 'ipad' ? 1032 : 874, zh = +(q.get('z') || 0), zs = 2, zw = W / zs, cut = +(q.get('h') || H);
+    var top = (D === 'ipad' ? 164 : 107) - zh * .4, zx = +(q.get('zx') || 0);
+    var N = { today: 'Bugün', A: 'A · Yumuşak geçiş', B: 'B · İnce çizgi' };
+    var dir = ar ? 'rtl' : 'ltr';
+    html = '<div class="sheet" id="out">' + cmp.split(',').map(function (v) {
+      return '<div><h2>' + N[v] + '</h2>' + (zh ? '<div class="zoom" style="width:' + W + 'px;height:' + zh * zs + 'px"><div class="in" dir="' + dir + '" style="left:' + -zx * zs + 'px;top:' + -top * zs + 'px;transform:scale(' + zs + ')">' + draw(v) + '</div></div>' : '')
+        + '<div dir="' + dir + '" style="height:' + cut + 'px;overflow:hidden;border-radius:28px">' + draw(v) + '</div></div>';
+    }).join('') + '</div>';
+  } else html = draw(q.get('v') || 'today');
+  document.body.innerHTML = html;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+{
+ "v": 1,
+ "title": "Server list edge · Proposal — VPN-2902",
+ "pages": [
+  {
+   "id": "server_list_edge_2902",
+   "name": "Server list edge · Proposal — VPN-2902"
+  }
+ ],
+ "boards": {
+  "ServerListEdge2902-Top-EN": {
+   "x": 0,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · list at the top · A and B look like today · EN",
+   "file": "frame.html?v=A&o=0&l=en"
+  },
+  "ServerListEdge2902-Today-Row-EN": {
+   "x": 482,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · today · row half under the header · EN",
+   "file": "frame.html?v=today&o=41.4&l=en"
+  },
+  "ServerListEdge2902-A-Row-EN": {
+   "x": 964,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · A soft fade · row half under the header · EN",
+   "file": "frame.html?v=A&o=41.4&l=en"
+  },
+  "ServerListEdge2902-B-Row-EN": {
+   "x": 1446,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · B thin line · row half under the header · EN",
+   "file": "frame.html?v=B&o=41.4&l=en"
+  },
+  "ServerListEdge2902-A-Card-EN": {
+   "x": 1928,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · A soft fade · blue card under the header · EN",
+   "file": "frame.html?v=A&o=127.5&l=en"
+  },
+  "ServerListEdge2902-B-Card-EN": {
+   "x": 2410,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · B thin line · blue card under the header · EN",
+   "file": "frame.html?v=B&o=127.5&l=en"
+  },
+  "ServerListEdge2902-Top-AR": {
+   "x": 2892,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · list at the top · A and B look like today · AR",
+   "file": "frame.html?v=A&o=0&l=ar"
+  },
+  "ServerListEdge2902-Today-Row-AR": {
+   "x": 3374,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · today · country row half under the header · AR",
+   "file": "frame.html?v=today&o=452.5&l=ar"
+  },
+  "ServerListEdge2902-A-Row-AR": {
+   "x": 3856,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · A soft fade · country row half under the header · AR",
+   "file": "frame.html?v=A&o=452.5&l=ar"
+  },
+  "ServerListEdge2902-B-Row-AR": {
+   "x": 4338,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · B thin line · country row half under the header · AR",
+   "file": "frame.html?v=B&o=452.5&l=ar"
+  },
+  "ServerListEdge2902-A-Card-AR": {
+   "x": 4820,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · A soft fade · blue card under the header · AR",
+   "file": "frame.html?v=A&o=127.5&l=ar"
+  },
+  "ServerListEdge2902-B-Card-AR": {
+   "x": 5302,
+   "y": 300,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2902 · B thin line · blue card under the header · AR",
+   "file": "frame.html?v=B&o=127.5&l=ar"
+  },
+  "ServerListEdge2902-iPad-Top-EN": {
+   "x": 0,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel at the top · A and B look like the approved panel · EN",
+   "file": "frame.html?v=A&o=0&d=ipad&l=en"
+  },
+  "ServerListEdge2902-iPad-A-EN": {
+   "x": 520,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel · A soft fade · EN",
+   "file": "frame.html?v=A&o=112&d=ipad&l=en"
+  },
+  "ServerListEdge2902-iPad-B-EN": {
+   "x": 1040,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel · B thin line · EN",
+   "file": "frame.html?v=B&o=112&d=ipad&l=en"
+  },
+  "ServerListEdge2902-iPad-Top-AR": {
+   "x": 1560,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel at the top · A and B look like the approved panel · AR",
+   "file": "frame.html?v=A&o=0&d=ipad&l=ar"
+  },
+  "ServerListEdge2902-iPad-A-AR": {
+   "x": 2080,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel · A soft fade · AR",
+   "file": "frame.html?v=A&o=112&d=ipad&l=ar"
+  },
+  "ServerListEdge2902-iPad-B-AR": {
+   "x": 2600,
+   "y": 1632,
+   "w": 440,
+   "h": 1032,
+   "title": "Proposal — VPN-2902 · panel · B thin line · AR",
+   "file": "frame.html?v=B&o=112&d=ipad&l=ar"
+  }
+ },
+ "order": [
+  "ServerListEdge2902-Top-EN",
+  "ServerListEdge2902-Today-Row-EN",
+  "ServerListEdge2902-A-Row-EN",
+  "ServerListEdge2902-B-Row-EN",
+  "ServerListEdge2902-A-Card-EN",
+  "ServerListEdge2902-B-Card-EN",
+  "ServerListEdge2902-Top-AR",
+  "ServerListEdge2902-Today-Row-AR",
+  "ServerListEdge2902-A-Row-AR",
+  "ServerListEdge2902-B-Row-AR",
+  "ServerListEdge2902-A-Card-AR",
+  "ServerListEdge2902-B-Card-AR",
+  "ServerListEdge2902-iPad-Top-EN",
+  "ServerListEdge2902-iPad-A-EN",
+  "ServerListEdge2902-iPad-B-EN",
+  "ServerListEdge2902-iPad-Top-AR",
+  "ServerListEdge2902-iPad-A-AR",
+  "ServerListEdge2902-iPad-B-AR"
+ ],
+ "notes": {
+  "phone": {
+   "x": 0,
+   "y": 0,
+   "text": "Proposal — VPN-2902 · iPhone server list · edge under the header",
+   "kind": "title1",
+   "maxW": 9000
+  },
+  "ipad": {
+   "x": 0,
+   "y": 1332,
+   "text": "Proposal — VPN-2902 · iPad server panel (window of 700 pt or more) · edge under the search field",
+   "kind": "title1",
+   "maxW": 9000
+  }
+ }
+}
