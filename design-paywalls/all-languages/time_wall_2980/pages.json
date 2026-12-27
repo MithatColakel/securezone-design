@@ -1,0 +1,378 @@
+{
+ "v": 1,
+ "title": "P1 time wall sizes · Proposal — VPN-2980",
+ "pages": [
+  {
+   "id": "time_wall_2980",
+   "name": "P1 time wall sizes · Proposal — VPN-2980"
+  }
+ ],
+ "boards": {
+  "TimeWall2980-Today-440-Monthly-EN": {
+   "x": 0,
+   "y": 300,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · today · monthly + 1 week free · 440 · EN",
+   "file": "frame.html?o=T&d=440&s=m&l=en"
+  },
+  "TimeWall2980-A-440-Monthly-EN": {
+   "x": 520,
+   "y": 300,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 440 · EN",
+   "file": "frame.html?o=A&d=440&s=m&l=en"
+  },
+  "TimeWall2980-B-440-Monthly-EN": {
+   "x": 1040,
+   "y": 300,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 440 · EN",
+   "file": "frame.html?o=B&d=440&s=m&l=en"
+  },
+  "TimeWall2980-A-440-Weekly-EN": {
+   "x": 0,
+   "y": 1956,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · weekly + 3 days free · 440 · EN",
+   "file": "frame.html?o=A&d=440&s=w&l=en"
+  },
+  "TimeWall2980-B-440-Weekly-EN": {
+   "x": 520,
+   "y": 1956,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · weekly + 3 days free · 440 · EN",
+   "file": "frame.html?o=B&d=440&s=w&l=en"
+  },
+  "TimeWall2980-Today-440-Former-EN": {
+   "x": 1040,
+   "y": 1956,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · today · former subscriber · 440 · EN",
+   "file": "frame.html?o=T&d=440&s=c&l=en"
+  },
+  "TimeWall2980-A-440-Former-EN": {
+   "x": 1560,
+   "y": 1956,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · former subscriber · 440 · EN",
+   "file": "frame.html?o=A&d=440&s=c&l=en"
+  },
+  "TimeWall2980-B-440-Former-EN": {
+   "x": 2080,
+   "y": 1956,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · former subscriber · 440 · EN",
+   "file": "frame.html?o=B&d=440&s=c&l=en"
+  },
+  "TimeWall2980-A-430-Monthly-EN": {
+   "x": 0,
+   "y": 3612,
+   "w": 430,
+   "h": 932,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 430 · EN",
+   "file": "frame.html?o=A&d=430&s=m&l=en"
+  },
+  "TimeWall2980-B-430-Monthly-EN": {
+   "x": 510,
+   "y": 3612,
+   "w": 430,
+   "h": 932,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 430 · EN",
+   "file": "frame.html?o=B&d=430&s=m&l=en"
+  },
+  "TimeWall2980-A-414-Monthly-EN": {
+   "x": 1020,
+   "y": 3612,
+   "w": 414,
+   "h": 896,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 414 · EN",
+   "file": "frame.html?o=A&d=414&s=m&l=en"
+  },
+  "TimeWall2980-B-414-Monthly-EN": {
+   "x": 1514,
+   "y": 3612,
+   "w": 414,
+   "h": 896,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 414 · EN",
+   "file": "frame.html?o=B&d=414&s=m&l=en"
+  },
+  "TimeWall2980-A-402-Monthly-EN": {
+   "x": 2008,
+   "y": 3612,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 402 · EN",
+   "file": "frame.html?o=A&d=402&s=m&l=en"
+  },
+  "TimeWall2980-B-402-Monthly-EN": {
+   "x": 2490,
+   "y": 3612,
+   "w": 402,
+   "h": 874,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 402 · EN",
+   "file": "frame.html?o=B&d=402&s=m&l=en"
+  },
+  "TimeWall2980-A-393-Monthly-EN": {
+   "x": 0,
+   "y": 5244,
+   "w": 393,
+   "h": 852,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 393 · EN",
+   "file": "frame.html?o=A&d=393&s=m&l=en"
+  },
+  "TimeWall2980-B-393-Monthly-EN": {
+   "x": 473,
+   "y": 5244,
+   "w": 393,
+   "h": 852,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 393 · EN",
+   "file": "frame.html?o=B&d=393&s=m&l=en"
+  },
+  "TimeWall2980-A-375-Monthly-EN": {
+   "x": 946,
+   "y": 5244,
+   "w": 375,
+   "h": 667,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 375 · EN",
+   "file": "frame.html?o=A&d=375&s=m&l=en"
+  },
+  "TimeWall2980-B-375-Monthly-EN": {
+   "x": 1401,
+   "y": 5244,
+   "w": 375,
+   "h": 667,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 375 · EN",
+   "file": "frame.html?o=B&d=375&s=m&l=en"
+  },
+  "TimeWall2980-Today-440-Monthly-AR": {
+   "x": 0,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · today · monthly + 1 week free · 440 · AR",
+   "file": "frame.html?o=T&d=440&s=m&l=ar"
+  },
+  "TimeWall2980-A-440-Monthly-AR": {
+   "x": 520,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 440 · AR",
+   "file": "frame.html?o=A&d=440&s=m&l=ar"
+  },
+  "TimeWall2980-B-440-Monthly-AR": {
+   "x": 1040,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 440 · AR",
+   "file": "frame.html?o=B&d=440&s=m&l=ar"
+  },
+  "TimeWall2980-A-440-Weekly-AR": {
+   "x": 1560,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · weekly + 3 days free · 440 · AR",
+   "file": "frame.html?o=A&d=440&s=w&l=ar"
+  },
+  "TimeWall2980-B-440-Weekly-AR": {
+   "x": 2080,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · weekly + 3 days free · 440 · AR",
+   "file": "frame.html?o=B&d=440&s=w&l=ar"
+  },
+  "TimeWall2980-A-440-Former-AR": {
+   "x": 2600,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · former subscriber · 440 · AR",
+   "file": "frame.html?o=A&d=440&s=c&l=ar"
+  },
+  "TimeWall2980-B-440-Former-AR": {
+   "x": 3120,
+   "y": 6796,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · former subscriber · 440 · AR",
+   "file": "frame.html?o=B&d=440&s=c&l=ar"
+  },
+  "TimeWall2980-Today-440-Monthly-FR": {
+   "x": 0,
+   "y": 8452,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · today · monthly + 1 week free · 440 · FR",
+   "file": "frame.html?o=T&d=440&s=m&l=fr"
+  },
+  "TimeWall2980-A-440-Monthly-FR": {
+   "x": 520,
+   "y": 8452,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 440 · FR",
+   "file": "frame.html?o=A&d=440&s=m&l=fr"
+  },
+  "TimeWall2980-B-440-Monthly-FR": {
+   "x": 1040,
+   "y": 8452,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 440 · FR",
+   "file": "frame.html?o=B&d=440&s=m&l=fr"
+  },
+  "TimeWall2980-A-440-Monthly-TA": {
+   "x": 1560,
+   "y": 8452,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · 440 · TA",
+   "file": "frame.html?o=A&d=440&s=m&l=ta"
+  },
+  "TimeWall2980-B-440-Monthly-TA": {
+   "x": 2080,
+   "y": 8452,
+   "w": 440,
+   "h": 956,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · 440 · TA",
+   "file": "frame.html?o=B&d=440&s=m&l=ta"
+  },
+  "TimeWall2980-A-ipad-Monthly-EN": {
+   "x": 0,
+   "y": 10108,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · ipad · EN",
+   "file": "frame.html?o=A&d=ipad&s=m&l=en"
+  },
+  "TimeWall2980-B-ipad-Monthly-EN": {
+   "x": 1112,
+   "y": 10108,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · ipad · EN",
+   "file": "frame.html?o=B&d=ipad&s=m&l=en"
+  },
+  "TimeWall2980-A-ipad-Monthly-AR": {
+   "x": 2224,
+   "y": 10108,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2980 · A top part grows · monthly + 1 week free · ipad · AR",
+   "file": "frame.html?o=A&d=ipad&s=m&l=ar"
+  },
+  "TimeWall2980-B-ipad-Monthly-AR": {
+   "x": 3336,
+   "y": 10108,
+   "w": 1032,
+   "h": 1376,
+   "title": "Proposal — VPN-2980 · B everything grows · monthly + 1 week free · ipad · AR",
+   "file": "frame.html?o=B&d=ipad&s=m&l=ar"
+  }
+ },
+ "order": [
+  "TimeWall2980-Today-440-Monthly-EN",
+  "TimeWall2980-A-440-Monthly-EN",
+  "TimeWall2980-B-440-Monthly-EN",
+  "TimeWall2980-A-440-Weekly-EN",
+  "TimeWall2980-B-440-Weekly-EN",
+  "TimeWall2980-Today-440-Former-EN",
+  "TimeWall2980-A-440-Former-EN",
+  "TimeWall2980-B-440-Former-EN",
+  "TimeWall2980-A-430-Monthly-EN",
+  "TimeWall2980-B-430-Monthly-EN",
+  "TimeWall2980-A-414-Monthly-EN",
+  "TimeWall2980-B-414-Monthly-EN",
+  "TimeWall2980-A-402-Monthly-EN",
+  "TimeWall2980-B-402-Monthly-EN",
+  "TimeWall2980-A-393-Monthly-EN",
+  "TimeWall2980-B-393-Monthly-EN",
+  "TimeWall2980-A-375-Monthly-EN",
+  "TimeWall2980-B-375-Monthly-EN",
+  "TimeWall2980-Today-440-Monthly-AR",
+  "TimeWall2980-A-440-Monthly-AR",
+  "TimeWall2980-B-440-Monthly-AR",
+  "TimeWall2980-A-440-Weekly-AR",
+  "TimeWall2980-B-440-Weekly-AR",
+  "TimeWall2980-A-440-Former-AR",
+  "TimeWall2980-B-440-Former-AR",
+  "TimeWall2980-Today-440-Monthly-FR",
+  "TimeWall2980-A-440-Monthly-FR",
+  "TimeWall2980-B-440-Monthly-FR",
+  "TimeWall2980-A-440-Monthly-TA",
+  "TimeWall2980-B-440-Monthly-TA",
+  "TimeWall2980-A-ipad-Monthly-EN",
+  "TimeWall2980-B-ipad-Monthly-EN",
+  "TimeWall2980-A-ipad-Monthly-AR",
+  "TimeWall2980-B-ipad-Monthly-AR"
+ ],
+ "notes": {
+  "r0": {
+   "x": 0,
+   "y": 0,
+   "text": "Proposal — VPN-2980 · 440 x 956 · English · monthly + 1 week free",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r1": {
+   "x": 0,
+   "y": 1656,
+   "text": "Proposal — VPN-2980 · 440 x 956 · English · the other two states",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r2": {
+   "x": 0,
+   "y": 3312,
+   "text": "Proposal — VPN-2980 · 430, 414 and 402 pt · English",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r3": {
+   "x": 0,
+   "y": 4944,
+   "text": "Proposal — VPN-2980 · 393 x 852 and 375 x 667 · English · A and B keep the size of today (no free space)",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r4": {
+   "x": 0,
+   "y": 6496,
+   "text": "Proposal — VPN-2980 · 440 x 956 · Arabic",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r5": {
+   "x": 0,
+   "y": 8152,
+   "text": "Proposal — VPN-2980 · 440 x 956 · long texts · French goes to a smaller step, Tamil keeps the size of today",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  },
+  "r6": {
+   "x": 0,
+   "y": 9808,
+   "text": "Proposal — VPN-2980 · iPad 1032 x 1376 · what the same rule gives",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "time_wall_2980"
+  }
+ }
+}

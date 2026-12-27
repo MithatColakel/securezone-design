@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal — VPN-2980 · P1 time wall · sizes A and B</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+body{margin:0;background:#080b13}
+*{box-sizing:border-box}
+img{display:block}
+.dev{position:relative;overflow:hidden;background:#080b13;color:#ffffff;font-family:-apple-system,'SF Pro Text',var(--script,'SZ inter'),'SZ inter',sans-serif}
+.grad{position:absolute;inset:0;background:linear-gradient(180deg,#1b1c4c 0%,#080b13 50%)}
+.sb{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;font-weight:600;direction:ltr;z-index:5}
+.sb .ic{display:flex;gap:6px;align-items:center}
+.home{position:absolute;left:50%;bottom:8px;width:140px;height:5px;margin-left:-70px;border-radius:3px;background:#ffffff;z-index:5}
+.page{position:absolute;left:0;right:0;display:flex;flex-direction:column}
+.hdr{flex:none;height:44px;padding:0 8px;display:flex}
+.x{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.x img{width:19px;height:19px}
+.body{flex:1;min-height:0;overflow:hidden;padding:0 24px}
+.in{padding-bottom:16px}
+.hero{margin:4px auto 0}
+.h1{margin:0;padding-top:20px;text-align:center;font-weight:600}
+.msg{margin:10px 0 0;text-align:center;color:#b3b7c3}
+.prem{margin-top:24px;display:flex;align-items:center;gap:8px;font-weight:600}
+.panel{margin-top:10px;background:#171d2e;border-radius:18px;box-shadow:inset 0 0 0 2px #ffc700;padding:18px;display:flex;align-items:center;gap:12px}
+.pl{flex:0 0 auto;margin-inline-end:auto;max-width:62%}
+.nm{font-weight:600}
+.pr{margin-top:4px;color:#b3b7c3}
+.badge{flex:0 1 auto;min-width:0;background:#ffc700;color:#000000;font-weight:700;padding:5px 10px;border-radius:999px;text-align:center}
+.tl{margin-top:18px;padding:0 4px}
+.pt{display:flex;gap:14px;align-items:flex-start}
+.dc{flex:none;display:flex;flex-direction:column;align-items:center}
+.dot{border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ln{width:2px;background:#2f3442}
+.tx{font-weight:500}
+.vid{margin-top:20px;background:#131724;box-shadow:inset 0 0 0 1px #2f3442;border-radius:18px;padding:0 16px;display:flex;align-items:center;gap:12px;font-weight:600}
+.vid .vi{object-fit:contain;flex:none}
+.vid span{flex:1}
+.vid .ar{width:14px;height:14px;flex:none}
+[dir=rtl] .ar{transform:scaleX(-1)}
+.foot{flex:none;padding:10px 24px 8px;display:flex;flex-direction:column;gap:8px}
+.btn{height:56px;border-radius:16px;background:#839ff2;display:flex;align-items:center;justify-content:center;font-weight:600;white-space:nowrap}
+.fine{color:#b3b7c3;text-align:center}
+.links{color:#b3b7c3;font-weight:500;text-align:center}
+.links div{display:flex;gap:8px;justify-content:center;white-space:nowrap}
+.links u{text-underline-offset:2px}
+.f{unicode-bidi:isolate;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="texts.js"></script>
+<script>
+// frame.html?o=T|A|B & d=<device> & s=m|w|c & l=<locale>
+//   o: T = today, A = top part grows, B = everything grows.  s: m = monthly + 1 week free, w = weekly + 3 days free, c = former subscriber.
+function run(search,force){
+const q=new URLSearchParams(search),O=q.get('o')||'A',DN=q.get('d')||'440',S=q.get('s')||'m',L=q.get('l')||'en';
+// name: [width, height, safe top, safe bottom]
+const DEV={'440':[440,956,62,34],'430':[430,932,59,34],'428':[428,926,47,34],'420':[420,912,68,34],'414':[414,896,48,34],'402':[402,874,62,34],'393':[393,852,59,34],'390':[390,844,47,34],'375x812':[375,812,50,34],'375':[375,667,20,0],'ipad':[1032,1376,24,20]};
+const [W,H,ST,SB]=DEV[DN],page=H-ST-SB;
+// Sizes in pt. S = today. The height of the page (screen without the safe areas) picks the size; if the text does not fit, one size down.
+const TODAY={hero:104,title:26,sub:16,prem:15,gem:20,plan:18,price:14,badge:12,step:14,dot:26,sym:12,line:16,stepTop:4,video:15,vicon:28,vmin:60};
+const T={
+ A:{XL:{...TODAY,hero:192,title:34,sub:20},L:{...TODAY,hero:160,title:30,sub:18},M:{...TODAY,hero:124,title:28,sub:17},S:TODAY},
+ B:{XL:{hero:144,title:30,sub:18,prem:17,gem:24,plan:21,price:16,badge:14,step:16,dot:32,sym:15,line:20,stepTop:6,video:17,vicon:32,vmin:68},
+    L:{hero:128,title:28,sub:17,prem:16,gem:22,plan:20,price:15,badge:13,step:15,dot:30,sym:14,line:18,stepTop:6,video:16,vicon:30,vmin:64},
+    M:{hero:112,title:27,sub:17,prem:16,gem:22,plan:19,price:15,badge:13,step:15,dot:28,sym:13,line:16,stepTop:5,video:16,vicon:30,vmin:62},S:TODAY}};
+const ORDER=['XL','L','M','S'];
+let tier=O==='T'?'S':page>=835?'XL':page>=800?'L':page>=770?'M':'S';
+if(force)tier=force;const wanted=tier;
+const t=TEXTS[L],v=t._v,rtl=['ar','he','ur'].includes(L);
+const SC={ar:'noto-sans-arabic',he:'noto-sans-hebrew',ur:'noto-nastaliq-urdu',hi:'noto-sans-devanagari',mr:'noto-sans-devanagari',bn:'noto-sans-bengali',gu:'noto-sans-gujarati',kn:'noto-sans-kannada',ml:'noto-sans-malayalam',ta:'noto-sans-tamil',te:'noto-sans-telugu',pa:'noto-sans-gurmukhi',or:'noto-sans-oriya',th:'noto-sans-thai',ko:'noto-sans-kr','zh-Hans':'noto-sans-sc','zh-Hant':'noto-sans-tc',ja:'noto-sans-jp'};
+document.documentElement.lang=L;document.documentElement.dir=rtl?'rtl':'ltr';
+document.documentElement.style.setProperty('--script',`'SZ ${SC[L]||'inter'}'`);
+// Line height of the iOS system font: 1.193 em. Taller scripts are estimates.
+const LH=L==='ur'?1.9:/^(hi|mr|bn|gu|kn|ml|ta|te|pa|or|th)$/.test(L)?1.4:1.193;
+// Letter spacing (em) that gives the review font the widths of the real screenshot (page 440 pt, EN).
+const LS=s=>rtl||SC[L]?0:([[11,-.001],[14,-.006],[15,-.013],[16,-.026],[18,-.033],[26,-.036]]).reduce((a,[x,y],i,c)=>s<=c[0][0]?c[0][1]:s>=c[c.length-1][0]?c[c.length-1][1]:i&&s>c[i-1][0]&&s<=x?c[i-1][1]+(y-c[i-1][1])*(s-c[i-1][0])/(x-c[i-1][0]):a,0);
+const F=(s,extra=0)=>`font-size:${s}px;line-height:${(s*LH+extra).toFixed(2)}px;letter-spacing:${LS(s).toFixed(4)}em`;
+const m=x=>`<bdi class="f">${x}</bdi>`,fill=(k,...a)=>t[k].replace(/%(\d)\$@/g,(_,i)=>a[i-1]);
+const arm={m:{per:'MONTHLY',card:v.p[1],trial:v.week,day:v.d1,pay:v.p[0],btn:'BUTTON_FREE_WEEK',terms:()=>fill('TIME_WALL.TERMS_MONTHLY_TRIAL',v.week,m(v.p[0]))},
+ w:{per:'WEEKLY',card:v.p[2],trial:v.days,day:v.d2,pay:v.p[2],btn:'BUTTON_FREE_TRIAL',terms:()=>fill('TIME_WALL.TERMS_WEEKLY_TRIAL',v.days,m(v.p[2]))},
+ c:{per:'WEEKLY',card:v.p[2],btn:'BUTTON_DISCOUNT',terms:()=>fill('TIME_WALL.TERMS_DISCOUNT',m(v.p[3]),m(v.p[2]))}}[S];
+const IC='../../../design-system/project/assets/Icons/',IL='../../../design-system/project/assets/Illustrations/';
+const phone=DN!=='ipad',se=ST===20;
+const wifi='<svg width="17" height="12" viewBox="0 0 17 12"><path d="M8.5 11.6 6.3 9.3a3.2 3.2 0 0 1 4.4 0zM4.6 7.6a5.6 5.6 0 0 1 7.8 0l1.3-1.4a7.5 7.5 0 0 0-10.4 0zM1.9 4.8a9.4 9.4 0 0 1 13.2 0l1.3-1.4a11.3 11.3 0 0 0-15.8 0z" fill="#fff"/></svg>';
+const bat='<svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#fff"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg>';
+const cell='<svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/></svg>';
+function draw(z){
+ const step=(ic,c,x,last)=>`<div class="pt"><div class="dc"><div class="dot" style="width:${z.dot}px;height:${z.dot}px;background:${c}"><img alt="" src="icons/p1-${ic}.png" style="width:${(26*z.sym/12).toFixed(2)}px"></div>${last?'':`<div class="ln" style="height:${z.line}px"></div>`}</div><div class="tx" style="${F(z.step)};padding-top:${z.stepTop}px">${x}</div></div>`;
+ return `<div class="dev" style="width:${W}px;height:${H}px"><div class="grad"></div>
+<div class="sb" style="height:${phone?(se?20:54):24}px;padding:${phone?(se?'0 8px':'8px 36px 0 52px'):'4px 24px 0'};font-size:${phone&&!se?17:12}px"><span>9:41</span><span class="ic">${phone?cell:''}${wifi}${bat}</span></div>
+<div class="page" style="top:${ST}px;bottom:${SB}px"><div class="hdr"><div class="x" role="button" aria-label="Close"><img alt="" src="${IC}close.png"></div></div>
+<div class="body"><div class="in">
+<img class="hero" alt="" src="${IL}promotionaldeal${S==='c'?1:2}.png" style="width:${z.hero}px;height:${z.hero}px">
+<h1 class="h1" style="${F(z.title)}">${t['TIME_WALL.TITLE']}</h1>
+<p class="msg" style="${F(z.sub,3)}">${S==='c'?fill('TIME_WALL.SUB_DISCOUNT',v.pct):fill('TIME_WALL.SUB_TRIAL',arm.trial)}</p>
+<div class="prem" style="${F(z.prem)}"><img alt="" src="${IC}diamondicon.png" style="width:${z.gem}px;height:${z.gem}px"><span>${t['TIME_WALL.PREMIUM_STRIP']}</span></div>
+<div class="panel"><div class="pl"><div class="nm" style="${F(z.plan)}">${t['PLAN.'+arm.per]}</div><div class="pr" style="${F(z.price)}">${fill('PLAN.PER_WEEK',m(arm.card))}</div></div><div class="badge" style="${F(z.badge)}">${S==='c'?fill('TIME_WALL.BADGE_DISCOUNT',v.pct):fill('TIME_WALL.BADGE_TRIAL',arm.trial)}</div></div>
+${S==='c'?'':`<div class="tl">${step('lock','#7ae2da',t['TRIAL_SETUP.TODAY'])}${step('calendar','#ffc700',fill('TRIAL_SETUP.FIRST_CHARGE',arm.day,m(arm.pay)))}${step('gear','#7f9fef',t['TRIAL_SETUP.CANCEL'],1)}</div>`}
+<div class="vid" style="${F(z.video)};min-height:${z.vmin}px"><img class="vi" alt="" src="${IC}videoicon.png" style="width:${z.vicon}px;height:${z.vicon}px"><span>${/ONE|TWO/.test(v.vk)?fill('TIME_WALL.'+v.vk,v.min):fill('TIME_WALL.'+v.vk,3,v.min)}</span><img class="ar" alt="" src="${IC}rightarrow.png"></div>
+</div></div>
+<div class="foot"><div class="btn" style="${F(17)}"><span>${S==='c'?fill('TIME_WALL.'+arm.btn,v.pct):t['TIME_WALL.'+arm.btn]}</span></div><div class="fine" style="${F(11)}">${arm.terms()}</div><div class="links" style="${F(12)}"></div></div></div>
+${phone&&!se||!phone?'<div class="home"></div>':''}</div>`}
+function put(){
+ document.getElementById('root').innerHTML=draw(T[O==='T'?'A':O][tier]);
+ // Legal links as in 5.0.10: whole links; one line, else Restore on its own line, else one per line.
+ const e=document.querySelector('.links'),r=`<u>${t.RESTORE}</u>`,a=`<u>${t.TERMS}</u>`,b=`<u>${t.PRIVACY}</u>`,d='<span>·</span>';
+ for(const x of [[r+d+a+d+b],[r,a+d+b],[r,a,b]]){e.innerHTML=x.map(y=>`<div>${y}</div>`).join('');if([...e.children].every(c=>c.scrollWidth<=c.clientWidth+.5))break}
+ const s=document.querySelector('.btn span'),bw=document.querySelector('.btn').clientWidth;if(s.offsetWidth>bw)s.style.zoom=Math.max(.7,bw/s.offsetWidth);
+ const box=document.querySelector('.body').clientHeight,c=document.querySelector('.in').offsetHeight;return box-c}
+function go(){let free=put();while(!force&&free<0&&tier!=='S'){tier=ORDER[ORDER.indexOf(tier)+1];free=put()}
+ return {badge:Math.round((document.querySelector(".badge").offsetHeight-10)/parseFloat(getComputedStyle(document.querySelector(".badge")).lineHeight)),wanted,tier,free:+free.toFixed(1),title:document.querySelector('.h1').offsetHeight,wide:[...document.querySelectorAll('.nm,.pr,.tx,.vid span,.badge,.h1,.msg,.prem span,.fine,.btn span')].filter(e=>e.scrollWidth>e.clientWidth+1&&e.clientWidth).map(e=>e.className||e.parentNode.className)}}
+return go()}
+run(location.search);document.fonts.ready.then(()=>{window.RESULT=run(location.search)});
+</script>
+</body>
+</html>
