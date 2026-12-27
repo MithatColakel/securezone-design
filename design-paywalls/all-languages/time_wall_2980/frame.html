@@ -63,12 +63,13 @@ const q=new URLSearchParams(search),O=q.get('o')||'A',DN=q.get('d')||'440',S=q.g
 const DEV={'440':[440,956,62,34],'430':[430,932,59,34],'428':[428,926,47,34],'420':[420,912,68,34],'414':[414,896,48,34],'402':[402,874,62,34],'393':[393,852,59,34],'390':[390,844,47,34],'375x812':[375,812,50,34],'375':[375,667,20,0],'ipad':[1032,1376,24,20]};
 const [W,H,ST,SB]=DEV[DN],page=H-ST-SB;
 // Sizes in pt. S = today. The height of the page (screen without the safe areas) picks the size; if the text does not fit, one size down.
+// App Review rule 3.1.2(c): the subtitle (16), the price in the plan box (14) and the badge (12) keep the size of today at every step.
 const TODAY={hero:104,title:26,sub:16,prem:15,gem:20,plan:18,price:14,badge:12,step:14,dot:26,sym:12,line:16,stepTop:4,video:15,vicon:28,vmin:60};
 const T={
- A:{XL:{...TODAY,hero:192,title:34,sub:20},L:{...TODAY,hero:160,title:30,sub:18},M:{...TODAY,hero:124,title:28,sub:17},S:TODAY},
- B:{XL:{hero:144,title:30,sub:18,prem:17,gem:24,plan:21,price:16,badge:14,step:16,dot:32,sym:15,line:20,stepTop:6,video:17,vicon:32,vmin:68},
-    L:{hero:128,title:28,sub:17,prem:16,gem:22,plan:20,price:15,badge:13,step:15,dot:30,sym:14,line:18,stepTop:6,video:16,vicon:30,vmin:64},
-    M:{hero:112,title:27,sub:17,prem:16,gem:22,plan:19,price:15,badge:13,step:15,dot:28,sym:13,line:16,stepTop:5,video:16,vicon:30,vmin:62},S:TODAY}};
+ A:{XL:{...TODAY,hero:192,title:34},L:{...TODAY,hero:160,title:30},M:{...TODAY,hero:124,title:28},S:TODAY},
+ B:{XL:{hero:144,title:30,sub:16,prem:17,gem:24,plan:21,price:14,badge:12,step:16,dot:32,sym:15,line:20,stepTop:6,video:17,vicon:32,vmin:68},
+    L:{hero:128,title:28,sub:16,prem:16,gem:22,plan:20,price:14,badge:12,step:15,dot:30,sym:14,line:18,stepTop:6,video:16,vicon:30,vmin:64},
+    M:{hero:112,title:27,sub:16,prem:16,gem:22,plan:19,price:14,badge:12,step:15,dot:28,sym:13,line:16,stepTop:5,video:16,vicon:30,vmin:62},S:TODAY}};
 const ORDER=['XL','L','M','S'];
 let tier=O==='T'?'S':page>=835?'XL':page>=800?'L':page>=770?'M':'S';
 if(force)tier=force;const wanted=tier;
