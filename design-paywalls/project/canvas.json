@@ -2263,6 +2263,142 @@
       "h": 1376,
       "page": "ipad",
       "title": "Proposal — VPN-2261 · sz_winback_v1 · win-back (sz_app_open, audience sz_old_sub) · Offer (the App Store gives the offer sz_week_back20_2w) · iPad Pro 13\" 1032 × 1376 pt · AR"
+    },
+    "iPad-Proposal3189-GetPremium-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 45636,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3189-GetPremium-PortraitTrial-EN.dc.html": {
+      "x": 900,
+      "y": 45636,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3189-GetPremium-Landscape-EN.dc.html": {
+      "x": 1800,
+      "y": 45636,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3189-GetPremium-Portrait-AR.dc.html": {
+      "x": 3060,
+      "y": 45636,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-GetPremium-PortraitTrial-AR.dc.html": {
+      "x": 3960,
+      "y": 45636,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-GetPremium-Landscape-AR.dc.html": {
+      "x": 4860,
+      "y": 45636,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · AR"
+    },
+    "iPad-Proposal3189-GetPremiumWeek-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 47516,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3189-GetPremiumWeek-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 47516,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3189-GetPremiumWeek-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 47516,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-GetPremiumWeek-PortraitTrial-AR.dc.html": {
+      "x": 3060,
+      "y": 47516,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-ServersFull-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 49396,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3189-ServersFull-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 49396,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3189-ServersFull-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 49396,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-ServersFull-PortraitTrial-AR.dc.html": {
+      "x": 3060,
+      "y": 49396,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3189-PromotionalDeal-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 51276,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3189-PromotionalDeal-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 51276,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3189-PromotionalDeal-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 51276,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · AR"
     }
   },
   "order": [
@@ -2545,7 +2681,24 @@
     "iPad-sz_winback_v1-WinBack-Offer-ES.dc.html",
     "iPad-sz_winback_v1-WinBack-Offer-CA.dc.html",
     "iPad13-sz_winback_v1-WinBack-Offer-EN.dc.html",
-    "iPad13-sz_winback_v1-WinBack-Offer-AR.dc.html"
+    "iPad13-sz_winback_v1-WinBack-Offer-AR.dc.html",
+    "iPad-Proposal3189-GetPremium-Portrait-EN.dc.html",
+    "iPad-Proposal3189-GetPremium-PortraitTrial-EN.dc.html",
+    "iPad-Proposal3189-GetPremium-Landscape-EN.dc.html",
+    "iPad-Proposal3189-GetPremium-Portrait-AR.dc.html",
+    "iPad-Proposal3189-GetPremium-PortraitTrial-AR.dc.html",
+    "iPad-Proposal3189-GetPremium-Landscape-AR.dc.html",
+    "iPad-Proposal3189-GetPremiumWeek-Portrait-EN.dc.html",
+    "iPad-Proposal3189-GetPremiumWeek-Landscape-EN.dc.html",
+    "iPad-Proposal3189-GetPremiumWeek-Portrait-AR.dc.html",
+    "iPad-Proposal3189-GetPremiumWeek-PortraitTrial-AR.dc.html",
+    "iPad-Proposal3189-ServersFull-Portrait-EN.dc.html",
+    "iPad-Proposal3189-ServersFull-Landscape-EN.dc.html",
+    "iPad-Proposal3189-ServersFull-Portrait-AR.dc.html",
+    "iPad-Proposal3189-ServersFull-PortraitTrial-AR.dc.html",
+    "iPad-Proposal3189-PromotionalDeal-Portrait-EN.dc.html",
+    "iPad-Proposal3189-PromotionalDeal-Landscape-EN.dc.html",
+    "iPad-Proposal3189-PromotionalDeal-Portrait-AR.dc.html"
   ],
   "notes": {
     "iphone-Products": {
@@ -4059,6 +4212,56 @@
       "fill": "gray",
       "size": "m",
       "text": "Removed on 2026-12-30 (VPN-3189, plan approved): the 204 frames of the cancelled proposal VPN-1493, szf_new_year (New Year 2027), and their 204 pictures.\nWhy: the proposal is cancelled, and the canvas had no room for new frames.\nThe frames stay in Git at 21f76eec, folders design-paywalls/project and design-paywalls/assets/shots. The picture NewYear-hero.png is still in design-paywalls/assets/campaign. The texts are in the document \"texts\" on VPN-1493."
+    },
+    "ipad-blk-VPN3189": {
+      "x": 0,
+      "y": 44936,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3189 · iPad pages for buying Premium · one wide card, after the approved example layout (group 1 of 5)",
+      "color": "blue"
+    },
+    "ipad-VPN3189-GetPremium": {
+      "x": 0,
+      "y": 45336,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · EN, then AR"
+    },
+    "ipad-VPN3189-GetPremiumWeek": {
+      "x": 0,
+      "y": 47216,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · EN, then AR"
+    },
+    "ipad-VPN3189-ServersFull": {
+      "x": 0,
+      "y": 49096,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3189 · SERVER_FULL · Servers full · EN, then AR"
+    },
+    "ipad-VPN3189-PromotionalDeal": {
+      "x": 0,
+      "y": 50976,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · EN, then AR"
+    },
+    "ipad-VPN3189-n": {
+      "x": 6200,
+      "y": 45636,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3189 · iPad layout only. Texts, products, offers and audiences do not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and card side by side in the 936 × 756 pt page sheet; mirrored in Arabic.\n• Get Premium: features in two columns, three plans side by side (they do not change sides in Arabic, as in the app), price is the largest text of a plan. ✕, Restore, the plans and the button are on the first screen without scrolling. Replaces only the iPad layout of the approved Get Premium fix (VPN-926).\n• Get Premium Week: the price and renewal line moves from under the button into the plan box, once, with the price larger.\n• Servers full: \"No, thanks\" still comes after 3 seconds; the card keeps its place for it.\n• Promotional Deal 1: the empty box is gone; both prices have the same size.\n• Text colour of the renewal line and terms: cGray #b3b7c3 (8.9:1 on the card) in place of #6e6e6e (3.9:1 today).\n• Prices are the US sample prices of VPN-926 and $0.99 for the deal. The app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
