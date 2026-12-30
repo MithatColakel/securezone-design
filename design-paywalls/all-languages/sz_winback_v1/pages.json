@@ -807,6 +807,806 @@
    "h": 667,
    "title": "ko · Korean · No offer",
    "file": "frame.html?l=ko&s=none"
+  },
+  "sz_winback_v1-iPad-Offer-en": {
+   "x": 0,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en · English (US) · Offer",
+   "file": "frame.html?l=en&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-en-GB": {
+   "x": 900,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-GB · English (UK) · Offer",
+   "file": "frame.html?l=en-GB&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-en-CA": {
+   "x": 1800,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-CA · English (Canada) · Offer",
+   "file": "frame.html?l=en-CA&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-en-AU": {
+   "x": 2700,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-AU · English (Australia) · Offer",
+   "file": "frame.html?l=en-AU&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-de": {
+   "x": 3600,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · de · German · Offer",
+   "file": "frame.html?l=de&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-fr": {
+   "x": 4500,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fr · French (France) · Offer",
+   "file": "frame.html?l=fr&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-fr-CA": {
+   "x": 5400,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fr-CA · French (Canada) · Offer",
+   "file": "frame.html?l=fr-CA&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-es": {
+   "x": 6300,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · es · Spanish (Spain) · Offer",
+   "file": "frame.html?l=es&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-es-MX": {
+   "x": 7200,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · es-MX · Spanish (Mexico) · Offer",
+   "file": "frame.html?l=es-MX&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-pt": {
+   "x": 8100,
+   "y": 16672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pt · Portuguese (Brazil) · Offer",
+   "file": "frame.html?l=pt&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-en": {
+   "x": 0,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en · English (US) · No offer",
+   "file": "frame.html?l=en&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-en-GB": {
+   "x": 900,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-GB · English (UK) · No offer",
+   "file": "frame.html?l=en-GB&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-en-CA": {
+   "x": 1800,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-CA · English (Canada) · No offer",
+   "file": "frame.html?l=en-CA&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-en-AU": {
+   "x": 2700,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · en-AU · English (Australia) · No offer",
+   "file": "frame.html?l=en-AU&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-de": {
+   "x": 3600,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · de · German · No offer",
+   "file": "frame.html?l=de&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-fr": {
+   "x": 4500,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fr · French (France) · No offer",
+   "file": "frame.html?l=fr&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-fr-CA": {
+   "x": 5400,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fr-CA · French (Canada) · No offer",
+   "file": "frame.html?l=fr-CA&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-es": {
+   "x": 6300,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · es · Spanish (Spain) · No offer",
+   "file": "frame.html?l=es&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-es-MX": {
+   "x": 7200,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · es-MX · Spanish (Mexico) · No offer",
+   "file": "frame.html?l=es-MX&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-pt": {
+   "x": 8100,
+   "y": 17972,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pt · Portuguese (Brazil) · No offer",
+   "file": "frame.html?l=pt&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-pt-PT": {
+   "x": 0,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pt-PT · Portuguese (Portugal) · Offer",
+   "file": "frame.html?l=pt-PT&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-it": {
+   "x": 900,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · it · Italian · Offer",
+   "file": "frame.html?l=it&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ca": {
+   "x": 1800,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ca · Catalan · Offer",
+   "file": "frame.html?l=ca&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ro": {
+   "x": 2700,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ro · Romanian · Offer",
+   "file": "frame.html?l=ro&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-nl": {
+   "x": 3600,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · nl · Dutch · Offer",
+   "file": "frame.html?l=nl&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-da": {
+   "x": 4500,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · da · Danish · Offer",
+   "file": "frame.html?l=da&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-nb": {
+   "x": 5400,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · nb · Norwegian Bokmål · Offer",
+   "file": "frame.html?l=nb&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-sv": {
+   "x": 6300,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sv · Swedish · Offer",
+   "file": "frame.html?l=sv&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-fi": {
+   "x": 7200,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fi · Finnish · Offer",
+   "file": "frame.html?l=fi&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-hu": {
+   "x": 8100,
+   "y": 19272,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hu · Hungarian · Offer",
+   "file": "frame.html?l=hu&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-pt-PT": {
+   "x": 0,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pt-PT · Portuguese (Portugal) · No offer",
+   "file": "frame.html?l=pt-PT&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-it": {
+   "x": 900,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · it · Italian · No offer",
+   "file": "frame.html?l=it&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ca": {
+   "x": 1800,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ca · Catalan · No offer",
+   "file": "frame.html?l=ca&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ro": {
+   "x": 2700,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ro · Romanian · No offer",
+   "file": "frame.html?l=ro&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-nl": {
+   "x": 3600,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · nl · Dutch · No offer",
+   "file": "frame.html?l=nl&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-da": {
+   "x": 4500,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · da · Danish · No offer",
+   "file": "frame.html?l=da&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-nb": {
+   "x": 5400,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · nb · Norwegian Bokmål · No offer",
+   "file": "frame.html?l=nb&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-sv": {
+   "x": 6300,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sv · Swedish · No offer",
+   "file": "frame.html?l=sv&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-fi": {
+   "x": 7200,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · fi · Finnish · No offer",
+   "file": "frame.html?l=fi&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-hu": {
+   "x": 8100,
+   "y": 20572,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hu · Hungarian · No offer",
+   "file": "frame.html?l=hu&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-cs": {
+   "x": 0,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · cs · Czech · Offer",
+   "file": "frame.html?l=cs&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-sk": {
+   "x": 900,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sk · Slovak · Offer",
+   "file": "frame.html?l=sk&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-pl": {
+   "x": 1800,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pl · Polish · Offer",
+   "file": "frame.html?l=pl&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-hr": {
+   "x": 2700,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hr · Croatian · Offer",
+   "file": "frame.html?l=hr&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-sl": {
+   "x": 3600,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sl · Slovenian · Offer",
+   "file": "frame.html?l=sl&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-tr": {
+   "x": 4500,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · tr · Turkish · Offer",
+   "file": "frame.html?l=tr&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-id": {
+   "x": 5400,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · id · Indonesian · Offer",
+   "file": "frame.html?l=id&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ms": {
+   "x": 6300,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ms · Malay · Offer",
+   "file": "frame.html?l=ms&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-vi": {
+   "x": 7200,
+   "y": 21872,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · vi · Vietnamese · Offer",
+   "file": "frame.html?l=vi&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-cs": {
+   "x": 0,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · cs · Czech · No offer",
+   "file": "frame.html?l=cs&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-sk": {
+   "x": 900,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sk · Slovak · No offer",
+   "file": "frame.html?l=sk&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-pl": {
+   "x": 1800,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pl · Polish · No offer",
+   "file": "frame.html?l=pl&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-hr": {
+   "x": 2700,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hr · Croatian · No offer",
+   "file": "frame.html?l=hr&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-sl": {
+   "x": 3600,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · sl · Slovenian · No offer",
+   "file": "frame.html?l=sl&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-tr": {
+   "x": 4500,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · tr · Turkish · No offer",
+   "file": "frame.html?l=tr&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-id": {
+   "x": 5400,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · id · Indonesian · No offer",
+   "file": "frame.html?l=id&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ms": {
+   "x": 6300,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ms · Malay · No offer",
+   "file": "frame.html?l=ms&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-vi": {
+   "x": 7200,
+   "y": 23172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · vi · Vietnamese · No offer",
+   "file": "frame.html?l=vi&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-el": {
+   "x": 0,
+   "y": 25172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · el · Greek · Offer",
+   "file": "frame.html?l=el&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ru": {
+   "x": 900,
+   "y": 25172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ru · Russian · Offer",
+   "file": "frame.html?l=ru&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-uk": {
+   "x": 1800,
+   "y": 25172,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · uk · Ukrainian · Offer",
+   "file": "frame.html?l=uk&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-el": {
+   "x": 0,
+   "y": 26472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · el · Greek · No offer",
+   "file": "frame.html?l=el&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ru": {
+   "x": 900,
+   "y": 26472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ru · Russian · No offer",
+   "file": "frame.html?l=ru&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-uk": {
+   "x": 1800,
+   "y": 26472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · uk · Ukrainian · No offer",
+   "file": "frame.html?l=uk&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ar": {
+   "x": 0,
+   "y": 28472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ar · Arabic · Offer",
+   "file": "frame.html?l=ar&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-he": {
+   "x": 900,
+   "y": 28472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · he · Hebrew · Offer",
+   "file": "frame.html?l=he&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ur": {
+   "x": 1800,
+   "y": 28472,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ur · Urdu · Offer",
+   "file": "frame.html?l=ur&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ar": {
+   "x": 0,
+   "y": 29772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ar · Arabic · No offer",
+   "file": "frame.html?l=ar&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-he": {
+   "x": 900,
+   "y": 29772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · he · Hebrew · No offer",
+   "file": "frame.html?l=he&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ur": {
+   "x": 1800,
+   "y": 29772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ur · Urdu · No offer",
+   "file": "frame.html?l=ur&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-hi": {
+   "x": 0,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hi · Hindi · Offer",
+   "file": "frame.html?l=hi&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-mr": {
+   "x": 900,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · mr · Marathi · Offer",
+   "file": "frame.html?l=mr&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-bn": {
+   "x": 1800,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · bn · Bengali · Offer",
+   "file": "frame.html?l=bn&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-pa": {
+   "x": 2700,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pa · Punjabi · Offer",
+   "file": "frame.html?l=pa&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-gu": {
+   "x": 3600,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · gu · Gujarati · Offer",
+   "file": "frame.html?l=gu&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-or": {
+   "x": 4500,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · or · Odia · Offer",
+   "file": "frame.html?l=or&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ta": {
+   "x": 5400,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ta · Tamil · Offer",
+   "file": "frame.html?l=ta&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-te": {
+   "x": 6300,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · te · Telugu · Offer",
+   "file": "frame.html?l=te&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-kn": {
+   "x": 7200,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · kn · Kannada · Offer",
+   "file": "frame.html?l=kn&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ml": {
+   "x": 8100,
+   "y": 31772,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ml · Malayalam · Offer",
+   "file": "frame.html?l=ml&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-hi": {
+   "x": 0,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · hi · Hindi · No offer",
+   "file": "frame.html?l=hi&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-mr": {
+   "x": 900,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · mr · Marathi · No offer",
+   "file": "frame.html?l=mr&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-bn": {
+   "x": 1800,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · bn · Bengali · No offer",
+   "file": "frame.html?l=bn&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-pa": {
+   "x": 2700,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · pa · Punjabi · No offer",
+   "file": "frame.html?l=pa&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-gu": {
+   "x": 3600,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · gu · Gujarati · No offer",
+   "file": "frame.html?l=gu&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-or": {
+   "x": 4500,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · or · Odia · No offer",
+   "file": "frame.html?l=or&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ta": {
+   "x": 5400,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ta · Tamil · No offer",
+   "file": "frame.html?l=ta&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-te": {
+   "x": 6300,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · te · Telugu · No offer",
+   "file": "frame.html?l=te&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-kn": {
+   "x": 7200,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · kn · Kannada · No offer",
+   "file": "frame.html?l=kn&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ml": {
+   "x": 8100,
+   "y": 33072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ml · Malayalam · No offer",
+   "file": "frame.html?l=ml&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-th": {
+   "x": 0,
+   "y": 35072,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · th · Thai · Offer",
+   "file": "frame.html?l=th&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-th": {
+   "x": 0,
+   "y": 36372,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · th · Thai · No offer",
+   "file": "frame.html?l=th&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-zh-Hans": {
+   "x": 0,
+   "y": 38372,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · zh-Hans · Chinese (Simplified) · Offer",
+   "file": "frame.html?l=zh-Hans&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-zh-Hant": {
+   "x": 900,
+   "y": 38372,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · zh-Hant · Chinese (Traditional) · Offer",
+   "file": "frame.html?l=zh-Hant&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ja": {
+   "x": 1800,
+   "y": 38372,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ja · Japanese · Offer",
+   "file": "frame.html?l=ja&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-Offer-ko": {
+   "x": 2700,
+   "y": 38372,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ko · Korean · Offer",
+   "file": "frame.html?l=ko&s=offer&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-zh-Hans": {
+   "x": 0,
+   "y": 39672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · zh-Hans · Chinese (Simplified) · No offer",
+   "file": "frame.html?l=zh-Hans&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-zh-Hant": {
+   "x": 900,
+   "y": 39672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · zh-Hant · Chinese (Traditional) · No offer",
+   "file": "frame.html?l=zh-Hant&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ja": {
+   "x": 1800,
+   "y": 39672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ja · Japanese · No offer",
+   "file": "frame.html?l=ja&s=none&d=ipad"
+  },
+  "sz_winback_v1-iPad-NoOffer-ko": {
+   "x": 2700,
+   "y": 39672,
+   "w": 820,
+   "h": 1180,
+   "title": "iPad · ko · Korean · No offer",
+   "file": "frame.html?l=ko&s=none&d=ipad"
   }
  },
  "order": [
@@ -909,7 +1709,107 @@
   "sz_winback_v1-NoOffer-zh-Hans",
   "sz_winback_v1-NoOffer-zh-Hant",
   "sz_winback_v1-NoOffer-ja",
-  "sz_winback_v1-NoOffer-ko"
+  "sz_winback_v1-NoOffer-ko",
+  "sz_winback_v1-iPad-Offer-en",
+  "sz_winback_v1-iPad-Offer-en-GB",
+  "sz_winback_v1-iPad-Offer-en-CA",
+  "sz_winback_v1-iPad-Offer-en-AU",
+  "sz_winback_v1-iPad-Offer-de",
+  "sz_winback_v1-iPad-Offer-fr",
+  "sz_winback_v1-iPad-Offer-fr-CA",
+  "sz_winback_v1-iPad-Offer-es",
+  "sz_winback_v1-iPad-Offer-es-MX",
+  "sz_winback_v1-iPad-Offer-pt",
+  "sz_winback_v1-iPad-NoOffer-en",
+  "sz_winback_v1-iPad-NoOffer-en-GB",
+  "sz_winback_v1-iPad-NoOffer-en-CA",
+  "sz_winback_v1-iPad-NoOffer-en-AU",
+  "sz_winback_v1-iPad-NoOffer-de",
+  "sz_winback_v1-iPad-NoOffer-fr",
+  "sz_winback_v1-iPad-NoOffer-fr-CA",
+  "sz_winback_v1-iPad-NoOffer-es",
+  "sz_winback_v1-iPad-NoOffer-es-MX",
+  "sz_winback_v1-iPad-NoOffer-pt",
+  "sz_winback_v1-iPad-Offer-pt-PT",
+  "sz_winback_v1-iPad-Offer-it",
+  "sz_winback_v1-iPad-Offer-ca",
+  "sz_winback_v1-iPad-Offer-ro",
+  "sz_winback_v1-iPad-Offer-nl",
+  "sz_winback_v1-iPad-Offer-da",
+  "sz_winback_v1-iPad-Offer-nb",
+  "sz_winback_v1-iPad-Offer-sv",
+  "sz_winback_v1-iPad-Offer-fi",
+  "sz_winback_v1-iPad-Offer-hu",
+  "sz_winback_v1-iPad-NoOffer-pt-PT",
+  "sz_winback_v1-iPad-NoOffer-it",
+  "sz_winback_v1-iPad-NoOffer-ca",
+  "sz_winback_v1-iPad-NoOffer-ro",
+  "sz_winback_v1-iPad-NoOffer-nl",
+  "sz_winback_v1-iPad-NoOffer-da",
+  "sz_winback_v1-iPad-NoOffer-nb",
+  "sz_winback_v1-iPad-NoOffer-sv",
+  "sz_winback_v1-iPad-NoOffer-fi",
+  "sz_winback_v1-iPad-NoOffer-hu",
+  "sz_winback_v1-iPad-Offer-cs",
+  "sz_winback_v1-iPad-Offer-sk",
+  "sz_winback_v1-iPad-Offer-pl",
+  "sz_winback_v1-iPad-Offer-hr",
+  "sz_winback_v1-iPad-Offer-sl",
+  "sz_winback_v1-iPad-Offer-tr",
+  "sz_winback_v1-iPad-Offer-id",
+  "sz_winback_v1-iPad-Offer-ms",
+  "sz_winback_v1-iPad-Offer-vi",
+  "sz_winback_v1-iPad-NoOffer-cs",
+  "sz_winback_v1-iPad-NoOffer-sk",
+  "sz_winback_v1-iPad-NoOffer-pl",
+  "sz_winback_v1-iPad-NoOffer-hr",
+  "sz_winback_v1-iPad-NoOffer-sl",
+  "sz_winback_v1-iPad-NoOffer-tr",
+  "sz_winback_v1-iPad-NoOffer-id",
+  "sz_winback_v1-iPad-NoOffer-ms",
+  "sz_winback_v1-iPad-NoOffer-vi",
+  "sz_winback_v1-iPad-Offer-el",
+  "sz_winback_v1-iPad-Offer-ru",
+  "sz_winback_v1-iPad-Offer-uk",
+  "sz_winback_v1-iPad-NoOffer-el",
+  "sz_winback_v1-iPad-NoOffer-ru",
+  "sz_winback_v1-iPad-NoOffer-uk",
+  "sz_winback_v1-iPad-Offer-ar",
+  "sz_winback_v1-iPad-Offer-he",
+  "sz_winback_v1-iPad-Offer-ur",
+  "sz_winback_v1-iPad-NoOffer-ar",
+  "sz_winback_v1-iPad-NoOffer-he",
+  "sz_winback_v1-iPad-NoOffer-ur",
+  "sz_winback_v1-iPad-Offer-hi",
+  "sz_winback_v1-iPad-Offer-mr",
+  "sz_winback_v1-iPad-Offer-bn",
+  "sz_winback_v1-iPad-Offer-pa",
+  "sz_winback_v1-iPad-Offer-gu",
+  "sz_winback_v1-iPad-Offer-or",
+  "sz_winback_v1-iPad-Offer-ta",
+  "sz_winback_v1-iPad-Offer-te",
+  "sz_winback_v1-iPad-Offer-kn",
+  "sz_winback_v1-iPad-Offer-ml",
+  "sz_winback_v1-iPad-NoOffer-hi",
+  "sz_winback_v1-iPad-NoOffer-mr",
+  "sz_winback_v1-iPad-NoOffer-bn",
+  "sz_winback_v1-iPad-NoOffer-pa",
+  "sz_winback_v1-iPad-NoOffer-gu",
+  "sz_winback_v1-iPad-NoOffer-or",
+  "sz_winback_v1-iPad-NoOffer-ta",
+  "sz_winback_v1-iPad-NoOffer-te",
+  "sz_winback_v1-iPad-NoOffer-kn",
+  "sz_winback_v1-iPad-NoOffer-ml",
+  "sz_winback_v1-iPad-Offer-th",
+  "sz_winback_v1-iPad-NoOffer-th",
+  "sz_winback_v1-iPad-Offer-zh-Hans",
+  "sz_winback_v1-iPad-Offer-zh-Hant",
+  "sz_winback_v1-iPad-Offer-ja",
+  "sz_winback_v1-iPad-Offer-ko",
+  "sz_winback_v1-iPad-NoOffer-zh-Hans",
+  "sz_winback_v1-iPad-NoOffer-zh-Hant",
+  "sz_winback_v1-iPad-NoOffer-ja",
+  "sz_winback_v1-iPad-NoOffer-ko"
  ],
  "notes": {
   "s0": {
@@ -953,6 +1853,48 @@
    "kind": "title1",
    "maxW": 6000,
    "text": "Chinese, Japanese, Korean · Noto Sans SC, TC, JP, KR"
+  },
+  "p0": {
+   "x": 0,
+   "y": 16372,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Latin script · Inter (iOS: SF Pro)"
+  },
+  "p1": {
+   "x": 0,
+   "y": 24872,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Greek and Cyrillic · Inter (iOS: SF Pro)"
+  },
+  "p2": {
+   "x": 0,
+   "y": 28172,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Right to left · Arabic (Noto Sans Arabic), Hebrew (Noto Sans Hebrew), Urdu (Noto Nastaliq Urdu)"
+  },
+  "p3": {
+   "x": 0,
+   "y": 31472,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Indic scripts · Noto Sans Devanagari (hi, mr), Bengali (bn), Gurmukhi (pa), Gujarati (gu), Oriya (or), Tamil (ta), Telugu (te), Kannada (kn), Malayalam (ml)"
+  },
+  "p4": {
+   "x": 0,
+   "y": 34772,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Thai · Noto Sans Thai"
+  },
+  "p5": {
+   "x": 0,
+   "y": 38072,
+   "kind": "title1",
+   "maxW": 9000,
+   "text": "iPad 820 × 1180 · Chinese, Japanese, Korean · Noto Sans SC, TC, JP, KR"
   }
  }
 }
