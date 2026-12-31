@@ -1298,7 +1298,7 @@
     },
     "iPad-Proposal1032-PushWait-Loading-EN.dc.html": {
       "x": 0,
-      "y": 33380,
+      "y": 39780,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1306,7 +1306,7 @@
     },
     "iPad-Proposal1032-PushWait-Loading-AR.dc.html": {
       "x": 1112,
-      "y": 33380,
+      "y": 39780,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1746,7 +1746,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-ArmA-EN.dc.html": {
       "x": 0,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1754,7 +1754,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-FormerSubscriber-EN.dc.html": {
       "x": 1112,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1762,7 +1762,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-ArmB-EN.dc.html": {
       "x": 2224,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1770,7 +1770,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-ArmA-AR.dc.html": {
       "x": 3336,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1778,7 +1778,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-FormerSubscriber-AR.dc.html": {
       "x": 4448,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -1786,7 +1786,7 @@
     },
     "iPad-Proposal1145-P1TimeWall-ArmB-AR.dc.html": {
       "x": 5560,
-      "y": 36180,
+      "y": 42580,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2050,7 +2050,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-EN.dc.html": {
       "x": 0,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2058,7 +2058,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-AR.dc.html": {
       "x": 900,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2066,7 +2066,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-HE.dc.html": {
       "x": 1800,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2074,7 +2074,7 @@
     },
     "iPad-sz_winback_v1-WinBack-NoOffer-EN.dc.html": {
       "x": 0,
-      "y": 40980,
+      "y": 47380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2082,7 +2082,7 @@
     },
     "iPad-sz_winback_v1-WinBack-NoOffer-AR.dc.html": {
       "x": 900,
-      "y": 40980,
+      "y": 47380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2090,7 +2090,7 @@
     },
     "iPad-sz_winback_v1-WinBack-NoOffer-HE.dc.html": {
       "x": 1800,
-      "y": 40980,
+      "y": 47380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2194,7 +2194,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-DE.dc.html": {
       "x": 2700,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2202,7 +2202,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-UR.dc.html": {
       "x": 3600,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2210,7 +2210,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-FR.dc.html": {
       "x": 4500,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2218,7 +2218,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-EL.dc.html": {
       "x": 5400,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2226,7 +2226,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-UK.dc.html": {
       "x": 6300,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2234,7 +2234,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-ES.dc.html": {
       "x": 7200,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2242,7 +2242,7 @@
     },
     "iPad-sz_winback_v1-WinBack-Offer-CA.dc.html": {
       "x": 8100,
-      "y": 39100,
+      "y": 45500,
       "w": 820,
       "h": 1180,
       "page": "ipad",
@@ -2250,7 +2250,7 @@
     },
     "iPad13-sz_winback_v1-WinBack-Offer-EN.dc.html": {
       "x": 0,
-      "y": 42860,
+      "y": 49260,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2258,7 +2258,7 @@
     },
     "iPad13-sz_winback_v1-WinBack-Offer-AR.dc.html": {
       "x": 1112,
-      "y": 42860,
+      "y": 49260,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2266,139 +2266,227 @@
     },
     "iPad-Proposal3189-GetPremium-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 45636,
+      "y": 33380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-GetPremium-PortraitTrial-EN.dc.html": {
       "x": 900,
-      "y": 45636,
+      "y": 33380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-GetPremium-Landscape-EN.dc.html": {
       "x": 1800,
-      "y": 45636,
+      "y": 33380,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-GetPremium-Portrait-AR.dc.html": {
       "x": 3060,
-      "y": 45636,
+      "y": 33380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-GetPremium-PortraitTrial-AR.dc.html": {
       "x": 3960,
-      "y": 45636,
+      "y": 33380,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-GetPremium-Landscape-AR.dc.html": {
       "x": 4860,
-      "y": 45636,
+      "y": 33380,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · one wide card · iPad 1180 × 820 pt landscape · AR"
     },
     "iPad-Proposal3189-GetPremiumWeek-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 47516,
+      "y": 35260,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-GetPremiumWeek-Landscape-EN.dc.html": {
       "x": 900,
-      "y": 47516,
+      "y": 35260,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-GetPremiumWeek-Portrait-AR.dc.html": {
       "x": 2160,
-      "y": 47516,
+      "y": 35260,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM_WEEK · Get Premium Week · one wide card · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-GetPremiumWeek-PortraitTrial-AR.dc.html": {
       "x": 3060,
-      "y": 47516,
+      "y": 35260,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM_WEEK · Get Premium Week · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-ServersFull-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 49396,
+      "y": 37140,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-ServersFull-Landscape-EN.dc.html": {
       "x": 900,
-      "y": 49396,
+      "y": 37140,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · SERVER_FULL · Servers full · one wide card · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-ServersFull-Portrait-AR.dc.html": {
       "x": 2160,
-      "y": 49396,
+      "y": 37140,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · SERVER_FULL · Servers full · one wide card · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-ServersFull-PortraitTrial-AR.dc.html": {
       "x": 3060,
-      "y": 49396,
+      "y": 37140,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · SERVER_FULL · Servers full · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3189 (build: VPN-3272) · SERVER_FULL · Servers full · one wide card, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-PromotionalDeal-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 51276,
+      "y": 52036,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · EN"
+      "title": "Proposal — VPN-3189 · on hold, VPN-3212 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-PromotionalDeal-Landscape-EN.dc.html": {
       "x": 900,
-      "y": 51276,
+      "y": 52036,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 1180 × 820 pt landscape · EN"
+      "title": "Proposal — VPN-3189 · on hold, VPN-3212 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-PromotionalDeal-Portrait-AR.dc.html": {
       "x": 2160,
-      "y": 51276,
+      "y": 52036,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · AR"
+      "title": "Proposal — VPN-3189 · on hold, VPN-3212 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · one wide card · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPhone-Proposal3270-ServersFull-NoTrial-EN.dc.html": {
+      "x": 0,
+      "y": 40936,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone-Proposal3270-ServersFull-Trial-EN.dc.html": {
+      "x": 482,
+      "y": 40936,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPhone 402 × 874 pt · EN"
+    },
+    "iPhoneSE-Proposal3270-ServersFull-Trial-EN.dc.html": {
+      "x": 964,
+      "y": 40936,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhone-Proposal3270-ServersFull-NoTrial-AR.dc.html": {
+      "x": 1419,
+      "y": 40936,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone-Proposal3270-ServersFull-Trial-AR.dc.html": {
+      "x": 1901,
+      "y": 40936,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPhone 402 × 874 pt · AR"
+    },
+    "iPhoneSE-Proposal3270-ServersFull-Trial-AR.dc.html": {
+      "x": 2383,
+      "y": 40936,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPad-Proposal3270-ServersFull-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 54736,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3270-ServersFull-PortraitTrial-EN.dc.html": {
+      "x": 900,
+      "y": 54736,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3270-ServersFull-Landscape-EN.dc.html": {
+      "x": 1800,
+      "y": 54736,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3270-ServersFull-Portrait-AR.dc.html": {
+      "x": 3060,
+      "y": 54736,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3270-ServersFull-PortraitTrial-AR.dc.html": {
+      "x": 3960,
+      "y": 54736,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPad 820 × 1180 pt portrait · AR"
     }
   },
   "order": [
@@ -2698,7 +2786,18 @@
     "iPad-Proposal3189-ServersFull-PortraitTrial-AR.dc.html",
     "iPad-Proposal3189-PromotionalDeal-Portrait-EN.dc.html",
     "iPad-Proposal3189-PromotionalDeal-Landscape-EN.dc.html",
-    "iPad-Proposal3189-PromotionalDeal-Portrait-AR.dc.html"
+    "iPad-Proposal3189-PromotionalDeal-Portrait-AR.dc.html",
+    "iPhone-Proposal3270-ServersFull-NoTrial-EN.dc.html",
+    "iPhone-Proposal3270-ServersFull-Trial-EN.dc.html",
+    "iPhoneSE-Proposal3270-ServersFull-Trial-EN.dc.html",
+    "iPhone-Proposal3270-ServersFull-NoTrial-AR.dc.html",
+    "iPhone-Proposal3270-ServersFull-Trial-AR.dc.html",
+    "iPhoneSE-Proposal3270-ServersFull-Trial-AR.dc.html",
+    "iPad-Proposal3270-ServersFull-Portrait-EN.dc.html",
+    "iPad-Proposal3270-ServersFull-PortraitTrial-EN.dc.html",
+    "iPad-Proposal3270-ServersFull-Landscape-EN.dc.html",
+    "iPad-Proposal3270-ServersFull-Portrait-AR.dc.html",
+    "iPad-Proposal3270-ServersFull-PortraitTrial-AR.dc.html"
   ],
   "notes": {
     "iphone-Products": {
@@ -3690,7 +3789,7 @@
     },
     "ipad-blk-VPN1032": {
       "x": 0,
-      "y": 32680,
+      "y": 39080,
       "text": "Proposal — VPN-1032",
       "kind": "title1",
       "maxW": 2400,
@@ -3699,7 +3798,7 @@
     },
     "ipad-VPN1032-row": {
       "x": 0,
-      "y": 33080,
+      "y": 39480,
       "text": "Proposal — VPN-1032 · push tap: loading box until the paywall, flow or offer shows",
       "kind": "title1",
       "maxW": 2144,
@@ -3707,7 +3806,7 @@
     },
     "ipad-VPN1032-n": {
       "x": 2264,
-      "y": 33380,
+      "y": 39780,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
@@ -3967,7 +4066,7 @@
     },
     "ipad-blk-VPN1145": {
       "x": 0,
-      "y": 35480,
+      "y": 41880,
       "text": "Proposal — VPN-1145",
       "kind": "title1",
       "maxW": 3856,
@@ -3976,7 +4075,7 @@
     },
     "ipad-VPN1145-row": {
       "x": 0,
-      "y": 35880,
+      "y": 42280,
       "text": "Proposal — VPN-1145 · sz_z1_time_wall · P1 time wall (app) · billed price is the main price: arm A, former subscriber, arm B · EN then AR",
       "kind": "title1",
       "maxW": 3856,
@@ -3984,7 +4083,7 @@
     },
     "ipad-VPN1145-n": {
       "x": 6672,
-      "y": 36180,
+      "y": 42580,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
@@ -3993,7 +4092,7 @@
     },
     "ipad-VPN1145-texts": {
       "x": 7672,
-      "y": 36180,
+      "y": 42580,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
@@ -4115,7 +4214,7 @@
     },
     "ipad-blk-VPN2261": {
       "x": 0,
-      "y": 38400,
+      "y": 44800,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
@@ -4124,7 +4223,7 @@
     },
     "ipad-VPN2261-n": {
       "x": 9100,
-      "y": 39100,
+      "y": 45500,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
@@ -4165,7 +4264,7 @@
     },
     "ipad-VPN2261-iPad-Offer": {
       "x": 0,
-      "y": 38800,
+      "y": 45200,
       "kind": "title1",
       "maxW": 6000,
       "page": "ipad",
@@ -4173,7 +4272,7 @@
     },
     "ipad-VPN2261-iPad-NoOffer": {
       "x": 0,
-      "y": 40680,
+      "y": 47080,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
@@ -4189,7 +4288,7 @@
     },
     "ipad-VPN2261-iPad13-Offer": {
       "x": 0,
-      "y": 42560,
+      "y": 48960,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
@@ -4215,53 +4314,114 @@
     },
     "ipad-blk-VPN3189": {
       "x": 0,
-      "y": 44936,
+      "y": 51336,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · iPad pages for buying Premium · one wide card, after the approved example layout (group 1 of 5)",
+      "text": "Proposal — VPN-3189 · on hold, VPN-3212 · Promotional Deal 1 on iPad",
       "color": "blue"
     },
     "ipad-VPN3189-GetPremium": {
       "x": 0,
-      "y": 45336,
+      "y": 33080,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · GET_PREMIUM · Get Premium · EN, then AR"
+      "text": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM · Get Premium · EN, then AR"
     },
     "ipad-VPN3189-GetPremiumWeek": {
       "x": 0,
-      "y": 47216,
+      "y": 34960,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · GET_PREMIUM_WEEK · Get Premium Week · EN, then AR"
+      "text": "Approved, not built — VPN-3189 (build: VPN-3272) · GET_PREMIUM_WEEK · Get Premium Week · EN, then AR"
     },
     "ipad-VPN3189-ServersFull": {
       "x": 0,
-      "y": 49096,
+      "y": 36840,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · SERVER_FULL · Servers full · EN, then AR"
+      "text": "Approved, not built — VPN-3189 (build: VPN-3272) · SERVER_FULL · Servers full · EN, then AR"
     },
     "ipad-VPN3189-PromotionalDeal": {
       "x": 0,
-      "y": 50976,
+      "y": 51736,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · EN, then AR"
+      "text": "Proposal — VPN-3189 · PROMOTIONAL_DEAL_1 · Promotional Deal 1 · EN, then AR · on hold, VPN-3212"
     },
     "ipad-VPN3189-n": {
       "x": 6200,
-      "y": 45636,
+      "y": 33380,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3189 · iPad layout only. Texts, products, offers and audiences do not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and card side by side in the 936 × 756 pt page sheet; mirrored in Arabic.\n• Get Premium: features in two columns, three plans side by side (they do not change sides in Arabic, as in the app), price is the largest text of a plan. ✕, Restore, the plans and the button are on the first screen without scrolling. Replaces only the iPad layout of the approved Get Premium fix (VPN-926).\n• Get Premium Week: the price and renewal line moves from under the button into the plan box, once, with the price larger.\n• Servers full: \"No, thanks\" still comes after 3 seconds; the card keeps its place for it.\n• Promotional Deal 1: the empty box is gone; both prices have the same size.\n• Text colour of the renewal line and terms: cGray #b3b7c3 (8.9:1 on the card) in place of #6e6e6e (3.9:1 today).\n• Prices are the US sample prices of VPN-926 and $0.99 for the deal. The app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Approved, not built — VPN-3189 (build: VPN-3272) · approved 2026-12-31: Get Premium, Get Premium Week, Servers full. iPad layout only. Texts, products, offers and audiences do not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and card side by side in the 936 × 756 pt page sheet; mirrored in Arabic.\n• Get Premium: features in two columns, three plans side by side (they do not change sides in Arabic, as in the app), price is the largest text of a plan. ✕, Restore, the plans and the button are on the first screen without scrolling. Replaces only the iPad layout of the approved Get Premium fix (VPN-926).\n• Get Premium Week: the price and renewal line moves from under the button into the plan box, once, with the price larger.\n• Servers full: \"No, thanks\" still comes after 3 seconds; the card keeps its place for it.\n• Text colour of the renewal line and terms: cGray #b3b7c3 (8.9:1 on the card) in place of #6e6e6e (3.9:1 today).\n• Prices are the US sample prices of VPN-926. The app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "ipad-blk-VPN3189-approved": {
+      "x": 0,
+      "y": 32680,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Approved, not built — VPN-3189 (build: VPN-3272) · iPad pages for buying Premium · one wide card · approved 2026-12-31",
+      "color": "orange"
+    },
+    "iphone-blk-VPN3270": {
+      "x": 0,
+      "y": 40236,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links",
+      "color": "blue"
+    },
+    "iphone-VPN3270-row": {
+      "x": 0,
+      "y": 40636,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3270 · SERVER_FULL · Servers full · EN, then AR"
+    },
+    "iphone-VPN3270-n": {
+      "x": 2918,
+      "y": 40936,
+      "w": 960,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial FREE_TRIAL_SUB) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY). No new text.\n• The price is 26 pt semibold, the largest text of its line. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, message, picture, button texts, button colour, \"No, thanks\" after 3 seconds (its place stays free).\n• The first product of the placement is being confirmed in VPN-3273. Drawn with the weekly product. $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "ipad-blk-VPN3270": {
+      "x": 0,
+      "y": 54036,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links",
+      "color": "blue"
+    },
+    "ipad-VPN3270-row": {
+      "x": 0,
+      "y": 54436,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3270 · SERVER_FULL · Servers full · EN, then AR"
+    },
+    "ipad-VPN3270-n": {
+      "x": 4940,
+      "y": 54736,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial FREE_TRIAL_SUB) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY). No new text.\n• The price is 26 pt semibold, the largest text of its line. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, message, picture, button texts, button colour, \"No, thanks\" after 3 seconds (its place stays free).\n• The first product of the placement is being confirmed in VPN-3273. Drawn with the weekly product. $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
