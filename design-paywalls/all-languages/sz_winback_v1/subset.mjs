@@ -3,7 +3,7 @@ import fs from 'fs'; import path from 'path'; import subset from 'subset-font';
 const D=process.argv[2]; const data=JSON.parse(fs.readFileSync(D+'/texts.json','utf8'));
 const S={ar:'noto-sans-arabic',he:'noto-sans-hebrew',ur:'noto-nastaliq-urdu',hi:'noto-sans-devanagari',mr:'noto-sans-devanagari',bn:'noto-sans-bengali',gu:'noto-sans-gujarati',kn:'noto-sans-kannada',ml:'noto-sans-malayalam',ta:'noto-sans-tamil',te:'noto-sans-telugu',pa:'noto-sans-gurmukhi',or:'noto-sans-oriya',th:'noto-sans-thai',ko:'noto-sans-kr','zh-Hans':'noto-sans-sc','zh-Hant':'noto-sans-tc',ja:'noto-sans-jp'};
 // Vowel signs that the shaper splits into parts (Odia AU, Kannada OO/EE, Telugu AI …) need the parts too.
-const parts=s=>s+s.normalize('NFD')+(/[\u0c80-\u0cff]/.test(s)?'\u0cd5\u0cd6':'')+(/[\u0b00-\u0b7f]/.test(s)?'\u0b56\u0b57':'')+(/[\u0c00-\u0c7f]/.test(s)?'\u0c55\u0c56':'')+(/[\u0900-\u0dff]/.test(s)?'\u25cc\u200c\u200d':'');
+const parts=s=>s+s.normalize('NFD')+(/[\u0c80-\u0cff]/.test(s)?'\u0cd5\u0cd6':'')+(/[\u0b00-\u0b7f]/.test(s)?'\u0b56\u0b57':'')+(/[\u0c00-\u0c7f]/.test(s)?'\u0c55\u0c56':'')+(/[\u0900-\u0dff]/.test(s)?'\u25cc\u200c\u200d':'')+(/\u0e33/.test(s)?'\u0e4d':'');
 const uses={inter:new Set([...' 0123456789:.,/·{}abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'])};
 for(const [L,v] of Object.entries(data.locales)){const cs=[...parts(Object.values(v.texts).join(''))];for(const c of cs)if(!/[\u0300-\u036f\u25cc\u200c\u200d\u0900-\u0dff]/.test(c))uses.inter.add(c);const b=v.base||L;if(S[b]){(uses[S[b]]??=new Set());for(const c of cs)uses[S[b]].add(c);}}
 const inR=(cp,r)=>r.some(([a,b])=>cp>=a&&cp<=b);

@@ -43,10 +43,11 @@ img{display:block}
 .links{margin-top:2px;display:flex;justify-content:center;align-items:center;gap:8px;min-height:28px;font-size:12px;font-weight:500;color:#b3b7c3}
 .links u{text-decoration:underline}
 /* iPad: the deciders' own layout (VPN-2261 round 4). One wide card holds everything; the globe picture stands above it. */
-.tab .hdr{height:56px;padding:0 28px 0 18px}
-[dir=rtl] .tab .hdr{padding:0 18px 0 28px}
-.tab .x img{width:24px;height:24px}
-.tab .rs{font-size:18px}
+.tab .hdr{height:64px;padding:0 28px 0 20px}
+[dir=rtl] .tab .hdr{padding:0 20px 0 28px}
+.tab .x{width:48px;height:48px}
+.tab .x img{width:32px;height:32px}
+.tab .rs{min-height:48px;font-size:24px}
 .tab .hero{flex:1 1 0;min-height:0;padding:8px 0;background:none;display:flex;align-items:center;justify-content:center}
 .pic{height:100%;aspect-ratio:1;border-radius:50%;background:rgba(27,28,76,.45);display:flex;align-items:center;justify-content:center}
 .pic img{width:83.5%;height:83.5%}
@@ -137,7 +138,7 @@ img{display:block}
   document.body.innerHTML = '<div class="dev' + (P ? ' tab' : '') + '" style="width:' + d.w + 'px;height:' + d.h + 'px"><div class="grad"></div>'
     + '<div class="sb" style="' + d.sb + '"><span>9:41</span><span class="ic"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2.5" width="3" height="9.5" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/></svg><svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="19" height="8" rx="2" fill="#fff"/><rect x="23.5" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg></span></div>'
     + '<div class="page" style="top:' + d.top + 'px;bottom:' + d.bottom + 'px">'
-    + '<div class="hdr"><div class="x" role="button" aria-label="' + esc(t.close) + '"><img alt="" src="' + A + 'close.png"></div><div class="rs">' + esc(t.restore) + '</div></div>'
+    + '<div class="hdr"><div class="x" role="button" aria-label="' + esc(t.close) + '"><img alt="" src="' + (P ? 'img/close-128.png' : A + 'close.png') + '"></div><div class="rs">' + esc(t.restore) + '</div></div>'
     + (P ? tablet() : phone())
     + '</div>' + (big || P ? '<div class="home"></div>' : '') + '</div>';
 })();
