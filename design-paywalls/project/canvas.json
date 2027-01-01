@@ -2494,7 +2494,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts now · round 2 · iPad 820 × 1180 pt portrait · EN"
+      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts now · round 3 · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-P5S2-LandscapeRenewal-EN.dc.html": {
       "x": 900,
@@ -2502,7 +2502,7 @@
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts at the renewal · round 2 · iPad 1180 × 820 pt landscape · EN"
+      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts at the renewal · round 3 · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-P5S2-PortraitNow-AR.dc.html": {
       "x": 2160,
@@ -2510,7 +2510,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts now · round 2 · iPad 820 × 1180 pt portrait · AR"
+      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts now · round 3 · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-P5S2-PortraitRenewal-AR.dc.html": {
       "x": 3060,
@@ -2518,7 +2518,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts at the renewal · round 2 · iPad 820 × 1180 pt portrait · AR"
+      "title": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · one wide card, new plan starts at the renewal · round 3 · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-P5S3-PortraitNow-EN.dc.html": {
       "x": 0,
@@ -2526,7 +2526,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts now · round 2 · iPad 820 × 1180 pt portrait · EN"
+      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts now · round 3 · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3189-P5S3-LandscapeRenewal-EN.dc.html": {
       "x": 900,
@@ -2534,7 +2534,7 @@
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts at the renewal · round 2 · iPad 1180 × 820 pt landscape · EN"
+      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts at the renewal · round 3 · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3189-P5S3-PortraitNow-AR.dc.html": {
       "x": 2160,
@@ -2542,7 +2542,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts now · round 2 · iPad 820 × 1180 pt portrait · AR"
+      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts now · round 3 · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-P5S3-PortraitRenewal-AR.dc.html": {
       "x": 3060,
@@ -2550,7 +2550,7 @@
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts at the renewal · round 2 · iPad 820 × 1180 pt portrait · AR"
+      "title": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · one wide card, new plan starts at the renewal · round 3 · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3189-P7TrialTimeline-Portrait-EN.dc.html": {
       "x": 0,
@@ -4582,7 +4582,7 @@
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · iPad offers and short messages · one wide card, the approved layout of group 1 (group 2 of 5) · round 2",
+      "text": "Proposal — VPN-3189 · iPad offers and short messages · one wide card, the approved layout of group 1 (group 2 of 5) · round 3",
       "color": "blue"
     },
     "ipad-VPN3189-S2": {
@@ -4591,7 +4591,7 @@
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · round 2 · EN, then AR"
+      "text": "Proposal — VPN-3189 · sz_s2_trial_cancel · P5 save offer, free trial cancelled · round 3 · EN, then AR"
     },
     "ipad-VPN3189-S3": {
       "x": 0,
@@ -4599,7 +4599,7 @@
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · round 2 · EN, then AR"
+      "text": "Proposal — VPN-3189 · sz_s3_weekly_cancel · P5 save offer, weekly plan cancelled · round 3 · EN, then AR"
     },
     "ipad-VPN3189-P7": {
       "x": 0,
@@ -4632,7 +4632,7 @@
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3189 · group 2 · iPad layout only. Texts, products, prices, offers and audiences do not change. The iPhone does not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and a 600 pt card side by side; mirrored in Arabic. Full screen, as today.\n• P5: offer, prices, trust line, button, \"No thanks\" and links are in one card. Round 2 (2027-01-01): both prices have the size of their paragraph, 18 pt, semibold and white. Terms and Privacy have 44 pt touch targets.\n• P7: three steps side by side in portrait, one below the other in landscape. Round 2: the price has the size of its paragraph, 18 pt, semibold and white. \"iPhone Settings.\" stays together.\n• G1: the green mark stands beside the title. G4: the two buttons stay one below the other, as on Servers full.\n• ✕ 32 pt in a 48 pt target, bar 64 pt (rule of 2026-12-31). It stays top left when the iPad turns; top right in Arabic, Hebrew and Urdu. These pages have no Restore today, so none is drawn.\n• A long price never breaks and is never cut (tested with 1,499.99 EGP).\n• Sample prices and dates are those of the app's own test pictures: dollars in English, dirhams in Arabic.\n• The step icons and the green mark are cut from the app's pictures (SF Symbols in the app).\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Proposal — VPN-3189 · group 2 · iPad layout only. Texts, products, prices, offers and audiences do not change. The iPhone does not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and a 600 pt card side by side; mirrored in Arabic. Full screen, as today.\n• P5: offer, prices, trust line, button, \"No thanks\" and links are in one card. Round 2 (2027-01-01): both prices have the size of their paragraph, 18 pt, semibold and white. Round 3 (2027-01-01): the discount line is 18 pt, normal weight, white (before: 20 pt semibold), so the prices are the only bold text in the box. Terms and Privacy have 44 pt touch targets.\n• P7: three steps side by side in portrait, one below the other in landscape. Round 2: the price has the size of its paragraph, 18 pt, semibold and white. \"iPhone Settings.\" stays together.\n• G1: the green mark stands beside the title. G4: the two buttons stay one below the other, as on Servers full.\n• ✕ 32 pt in a 48 pt target, bar 64 pt (rule of 2026-12-31). It stays top left when the iPad turns; top right in Arabic, Hebrew and Urdu. These pages have no Restore today, so none is drawn.\n• A long price never breaks and is never cut (tested with 1,499.99 EGP).\n• Sample prices and dates are those of the app's own test pictures: dollars in English, dirhams in Arabic.\n• The step icons and the green mark are cut from the app's pictures (SF Symbols in the app).\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
