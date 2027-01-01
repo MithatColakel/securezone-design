@@ -2623,6 +2623,70 @@
       "h": 1180,
       "page": "ipad",
       "title": "Proposal — VPN-3189 · no placement · G4 low rating · one wide card · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPhone-Proposal3411-P5S2-StartsNow-EN.dc.html": {
+      "x": 0,
+      "y": 43210,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled, starts now · iPhone 402 × 874 pt · EN"
+    },
+    "iPhoneSE-Proposal3411-P5S2-AtRenewal-EN.dc.html": {
+      "x": 482,
+      "y": 43210,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled, at renewal · iPhone SE 375 × 667 pt · EN"
+    },
+    "iPhone-Proposal3411-P5S2-StartsNow-AR.dc.html": {
+      "x": 937,
+      "y": 43210,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled, starts now · iPhone 402 × 874 pt · AR"
+    },
+    "iPhone-Proposal3411-P5S2-AtRenewal-AR.dc.html": {
+      "x": 1419,
+      "y": 43210,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled, at renewal · iPhone 402 × 874 pt · AR"
+    },
+    "iPhoneSE-Proposal3411-P5S2-AtRenewal-AR.dc.html": {
+      "x": 1901,
+      "y": 43210,
+      "w": 375,
+      "h": 667,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled, at renewal · iPhone SE 375 × 667 pt · AR"
+    },
+    "iPhone-Proposal3411-P5S3-StartsNow-EN.dc.html": {
+      "x": 0,
+      "y": 44484,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s3_weekly_cancel · P5 save offer · S3, weekly plan cancelled, starts now · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone-Proposal3411-P5S3-AtRenewal-EN.dc.html": {
+      "x": 482,
+      "y": 44484,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s3_weekly_cancel · P5 save offer · S3, weekly plan cancelled, at renewal · iPhone 402 × 874 pt · EN"
+    },
+    "iPhone-Proposal3411-P5S3-StartsNow-AR.dc.html": {
+      "x": 964,
+      "y": 44484,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3411 · sz_s3_weekly_cancel · P5 save offer · S3, weekly plan cancelled, starts now · iPhone 402 × 874 pt · AR"
     }
   },
   "order": [
@@ -2950,7 +3014,15 @@
     "iPad-Proposal3189-G1PremiumActive-Portrait-AR.dc.html",
     "iPad-Proposal3189-G4LowRating-Portrait-EN.dc.html",
     "iPad-Proposal3189-G4LowRating-Landscape-EN.dc.html",
-    "iPad-Proposal3189-G4LowRating-Portrait-AR.dc.html"
+    "iPad-Proposal3189-G4LowRating-Portrait-AR.dc.html",
+    "iPhone-Proposal3411-P5S2-StartsNow-EN.dc.html",
+    "iPhoneSE-Proposal3411-P5S2-AtRenewal-EN.dc.html",
+    "iPhone-Proposal3411-P5S2-StartsNow-AR.dc.html",
+    "iPhone-Proposal3411-P5S2-AtRenewal-AR.dc.html",
+    "iPhoneSE-Proposal3411-P5S2-AtRenewal-AR.dc.html",
+    "iPhone-Proposal3411-P5S3-StartsNow-EN.dc.html",
+    "iPhone-Proposal3411-P5S3-AtRenewal-EN.dc.html",
+    "iPhone-Proposal3411-P5S3-StartsNow-AR.dc.html"
   ],
   "notes": {
     "iphone-Products": {
@@ -4633,6 +4705,40 @@
       "fill": "gray",
       "size": "m",
       "text": "Proposal — VPN-3189 · group 2 · iPad layout only. Texts, products, prices, offers and audiences do not change. The iPhone does not change.\n• Portrait: picture on top, one card 728 of 820 pt. Landscape: picture and a 600 pt card side by side; mirrored in Arabic. Full screen, as today.\n• P5: offer, prices, trust line, button, \"No thanks\" and links are in one card. Round 2 (2027-01-01): both prices have the size of their paragraph, 18 pt, semibold and white. Round 3 (2027-01-01): the discount line is 18 pt, normal weight, white (before: 20 pt semibold), so the prices are the only bold text in the box. Terms and Privacy have 44 pt touch targets.\n• P7: three steps side by side in portrait, one below the other in landscape. Round 2: the price has the size of its paragraph, 18 pt, semibold and white. \"iPhone Settings.\" stays together.\n• G1: the green mark stands beside the title. G4: the two buttons stay one below the other, as on Servers full.\n• ✕ 32 pt in a 48 pt target, bar 64 pt (rule of 2026-12-31). It stays top left when the iPad turns; top right in Arabic, Hebrew and Urdu. These pages have no Restore today, so none is drawn.\n• A long price never breaks and is never cut (tested with 1,499.99 EGP).\n• Sample prices and dates are those of the app's own test pictures: dollars in English, dirhams in Arabic.\n• The step icons and the green mark are cut from the app's pictures (SF Symbols in the app).\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "iphone-blk-ProposalVPN3411": {
+      "x": 0,
+      "y": 42510,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3411 · P5 save offer on the iPhone: the prices stand out more than the discount",
+      "color": "blue"
+    },
+    "iphone-VPN-3411-S2": {
+      "x": 0,
+      "y": 42910,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3411 · sz_s2_trial_cancel · P5 save offer · S2, free trial cancelled · EN, then AR"
+    },
+    "iphone-VPN-3411-S3": {
+      "x": 0,
+      "y": 44184,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3411 · sz_s3_weekly_cancel · P5 save offer · S3, weekly plan cancelled · EN, then AR"
+    },
+    "iphone-VPN-3411-n": {
+      "x": 2556,
+      "y": 43210,
+      "w": 960,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3411 · P5 save offer on the iPhone · waits for its own yes; nobody builds it before that.\n• Who sees it: S2, a user in the free trial who turned renewal off (sz_s2_trial_cancel). S3, a weekly subscriber who turned renewal off (sz_s3_weekly_cancel).\n• Discount line: 15 pt, normal weight, white. Today 18 pt, semibold.\n• Charge text: 15 pt, normal, cGray #b3b7c3. Today 14 pt.\n• Both prices in the charge text: 15 pt, semibold, white. Today as the text around them. They are the only bold text in the box.\n• Not changed: texts, prices, offers, title, picture, box, thin line (buttonGray #2f3442), green line, buttons, close button, links.\n• A price stays on one line. If a long price does not fit, the whole paragraph gets smaller together, never the price alone.\n• The page may scroll where the text is long, as today. The button and the links stay in place.\n• Contrast on bar #171d2e: white 16.8 : 1, cGray 8.4 : 1.\n• Prices, percent and dates are the samples of the app's own test pictures.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
