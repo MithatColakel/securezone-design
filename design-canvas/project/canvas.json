@@ -3463,6 +3463,110 @@
       "h": 874,
       "page": "iphone",
       "title": "Proposal — VPN-3399 · Reward panel · 0 of 3 · AR"
+    },
+    "iPad-Proposal3412-NetworkBlocked-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 54100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Network blocked · Retry ready · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3412-NetworkBlocked-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 54100,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Network blocked · Retry ready · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3412-NetworkBlocked-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 54100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Network blocked · Retry ready · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3412-NetworkBlocked-PortraitCountdown-AR.dc.html": {
+      "x": 3060,
+      "y": 54100,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Network blocked · Retry counting down · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3412-VPNPermissionHelp-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 55680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · VPN permission help · declined · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3412-VPNPermissionHelp-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 55680,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · VPN permission help · declined · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3412-VPNPermissionHelp-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 55680,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · VPN permission help · declined · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3412-BootNotice-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 57260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Boot notice · server not reachable · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3412-BootNotice-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 57260,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Boot notice · server not reachable · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3412-BootNotice-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 57260,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Boot notice · server not reachable · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3412-UpdateRequired-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 58840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Update required · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3412-UpdateRequired-Landscape-EN.dc.html": {
+      "x": 900,
+      "y": 58840,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Update required · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3412-UpdateRequired-Portrait-AR.dc.html": {
+      "x": 2160,
+      "y": 58840,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3412 · Update required · iPad 820 × 1180 pt portrait · AR"
     }
   },
   "order": [
@@ -3895,7 +3999,20 @@
     "iPad-Proposal3390-Billing-PortraitGrace-AR.dc.html",
     "iPad-Proposal3390-Billing-PortraitPaused-AR.dc.html",
     "iPhone-Proposal3399-RewardPanel-ZeroOfThree-EN.dc.html",
-    "iPhone-Proposal3399-RewardPanel-ZeroOfThree-AR.dc.html"
+    "iPhone-Proposal3399-RewardPanel-ZeroOfThree-AR.dc.html",
+    "iPad-Proposal3412-NetworkBlocked-Portrait-EN.dc.html",
+    "iPad-Proposal3412-NetworkBlocked-Landscape-EN.dc.html",
+    "iPad-Proposal3412-NetworkBlocked-Portrait-AR.dc.html",
+    "iPad-Proposal3412-NetworkBlocked-PortraitCountdown-AR.dc.html",
+    "iPad-Proposal3412-VPNPermissionHelp-Portrait-EN.dc.html",
+    "iPad-Proposal3412-VPNPermissionHelp-Landscape-EN.dc.html",
+    "iPad-Proposal3412-VPNPermissionHelp-Portrait-AR.dc.html",
+    "iPad-Proposal3412-BootNotice-Portrait-EN.dc.html",
+    "iPad-Proposal3412-BootNotice-Landscape-EN.dc.html",
+    "iPad-Proposal3412-BootNotice-Portrait-AR.dc.html",
+    "iPad-Proposal3412-UpdateRequired-Portrait-EN.dc.html",
+    "iPad-Proposal3412-UpdateRequired-Landscape-EN.dc.html",
+    "iPad-Proposal3412-UpdateRequired-Portrait-AR.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -5276,6 +5393,56 @@
       "fill": "gray",
       "size": "l",
       "text": "Text only. Key DIALOGS.VIDEO_GIFT_PANEL.SUBTITLE. Who: a free user who opens the free gift to watch ads for more time.\nEN today: Start watching ads and instantly earn hours of premium servers\nEN new: Watch ads to get more free time\nAR today: ابدأ في مشاهدة الإعلانات واكسب على الفور ساعات من خوادم بريميوم\nAR new: شاهد الإعلانات واحصل على المزيد من الوقت المجاني\nWhy: the user gets 20 or 60 minutes of free time, not hours and not Premium servers.\nSize (13 pt), width (70 %), row, colours and layout do not change. No new token or component.\nAll 45 languages are written and measured at 375 pt and on the iPad panel: no text needs more lines than today.\nThe animation is a still of the app's own Lottie files. Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "ipad-blk-ProposalVPN3412": {
+      "x": 0,
+      "y": 53400,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3412 · iPad notice pages · the approved layout of groups 1 to 3 (group 4 of 5 of VPN-3189)",
+      "color": "blue"
+    },
+    "ipad-VPN3412-Net": {
+      "x": 0,
+      "y": 53800,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3412 · Network blocked · EN, then AR"
+    },
+    "ipad-VPN3412-Help": {
+      "x": 0,
+      "y": 55380,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3412 · VPN permission help · EN, then AR"
+    },
+    "ipad-VPN3412-Boot": {
+      "x": 0,
+      "y": 56960,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3412 · Boot notice · EN, then AR"
+    },
+    "ipad-VPN3412-Upd": {
+      "x": 0,
+      "y": 58540,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3412 · Update required · EN, then AR"
+    },
+    "ipad-VPN3412-n": {
+      "x": 4040,
+      "y": 54100,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3412 · group 4 · iPad layout only. Texts, what a tap does and when a page opens do not change. The iPhone does not change.\n• Network blocked: one card in the middle with icon, headline, message, tip, Retry and Close. Close is a full button; today it is grey text.\n• Retry countdown: white title on #3c4970, 8.8 : 1. Today it is black, 2.4 : 1. The same white as in VPN-908.\n• VPN permission help: the picture of the iOS question at the leading side, the steps and both buttons at the other. The picture is cut from the app's own screenshot. Not Now is a full button; today it is grey text.\n• Boot notice: text at the leading side, button at the other. No close button, as today.\n• Rule for the boot notice: the progress bar is at least 32 pt above the card. If a long text makes the card higher, the bar moves up.\n• Update required: the same card in the middle, larger type, button 66 pt high. Drawn from the code; there is no picture of this page in the app.\n• Arabic is fully mirrored.\n• Icons are cut from the app's screenshots; the logo is the last frame of the app's own start animation.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
