@@ -2546,7 +2546,7 @@
     },
     "iPad-VPNPermission817-Prompt-EN.dc.html": {
       "x": 0,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2554,7 +2554,7 @@
     },
     "iPad-VPNPermission817-Help-EN.dc.html": {
       "x": 1112,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2562,7 +2562,7 @@
     },
     "iPad-VPNPermission817-NoPrompt-EN.dc.html": {
       "x": 2224,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2570,7 +2570,7 @@
     },
     "iPad-VPNPermission817-Prompt-AR.dc.html": {
       "x": 3336,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2578,7 +2578,7 @@
     },
     "iPad-VPNPermission817-Help-AR.dc.html": {
       "x": 4448,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2586,7 +2586,7 @@
     },
     "iPad-VPNPermission817-NoPrompt-AR.dc.html": {
       "x": 5560,
-      "y": 35460,
+      "y": 42680,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2722,7 +2722,7 @@
     },
     "iPad-NetworkBlocked908-RetryCountdown-EN.dc.html": {
       "x": 0,
-      "y": 38436,
+      "y": 45656,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2730,7 +2730,7 @@
     },
     "iPad-NetworkBlocked908-RetryCountdown-AR.dc.html": {
       "x": 1112,
-      "y": 38436,
+      "y": 45656,
       "w": 1032,
       "h": 1376,
       "page": "ipad",
@@ -2738,7 +2738,7 @@
     },
     "iPad-MainWindow908-Column700-EN.dc.html": {
       "x": 0,
-      "y": 40512,
+      "y": 47732,
       "w": 700,
       "h": 1307,
       "page": "ipad",
@@ -2746,7 +2746,7 @@
     },
     "iPad-MainWindow908-Column781-EN.dc.html": {
       "x": 780,
-      "y": 40512,
+      "y": 47732,
       "w": 781,
       "h": 1307,
       "page": "ipad",
@@ -2754,7 +2754,7 @@
     },
     "iPad-MainWindow908-Column830-EN.dc.html": {
       "x": 1641,
-      "y": 40512,
+      "y": 47732,
       "w": 830,
       "h": 1307,
       "page": "ipad",
@@ -2762,7 +2762,7 @@
     },
     "iPad-MainWindow908-Column700-AR.dc.html": {
       "x": 2551,
-      "y": 40512,
+      "y": 47732,
       "w": 700,
       "h": 1307,
       "page": "ipad",
@@ -2770,7 +2770,7 @@
     },
     "iPad-MainWindow908-Column781-AR.dc.html": {
       "x": 3331,
-      "y": 40512,
+      "y": 47732,
       "w": 781,
       "h": 1307,
       "page": "ipad",
@@ -2778,7 +2778,7 @@
     },
     "iPad-MainWindow908-Column830-AR.dc.html": {
       "x": 4192,
-      "y": 40512,
+      "y": 47732,
       "w": 830,
       "h": 1307,
       "page": "ipad",
@@ -2882,7 +2882,7 @@
     },
     "iPad-HomeAuto1179-BeforeConnect-EN.dc.html": {
       "x": 0,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2890,7 +2890,7 @@
     },
     "iPad-HomeAuto1179-Connecting-EN.dc.html": {
       "x": 1456,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2898,7 +2898,7 @@
     },
     "iPad-HomeAuto1179-ConnectedSameCountry-EN.dc.html": {
       "x": 2912,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2906,7 +2906,7 @@
     },
     "iPad-HomeAuto1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 4368,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2914,7 +2914,7 @@
     },
     "iPad-HomeAuto1179-AfterDisconnect-EN.dc.html": {
       "x": 5824,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2922,7 +2922,7 @@
     },
     "iPad-HomeAuto1179-BeforeConnect-AR.dc.html": {
       "x": 7280,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2930,7 +2930,7 @@
     },
     "iPad-HomeAuto1179-Connecting-AR.dc.html": {
       "x": 8736,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2938,7 +2938,7 @@
     },
     "iPad-HomeAuto1179-ConnectedSameCountry-AR.dc.html": {
       "x": 10192,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2946,7 +2946,7 @@
     },
     "iPad-HomeAuto1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 11648,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -2954,7 +2954,7 @@
     },
     "iPad-HomeAuto1179-AfterDisconnect-AR.dc.html": {
       "x": 13104,
-      "y": 44236,
+      "y": 51456,
       "w": 1376,
       "h": 1032,
       "page": "ipad",
@@ -3322,131 +3322,131 @@
     },
     "iPad-Proposal3390-RateUs-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 47000,
+      "y": 35160,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Rate us · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Rate us · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3390-RateUs-Landscape-EN.dc.html": {
       "x": 900,
-      "y": 47000,
+      "y": 35160,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Rate us · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Rate us · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3390-RateUs-Portrait-AR.dc.html": {
       "x": 2160,
-      "y": 47000,
+      "y": 35160,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Rate us · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Rate us · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-RewardPanel-PortraitZero-EN.dc.html": {
       "x": 0,
-      "y": 48580,
+      "y": 36740,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · 0 of 3 videos · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · 0 of 3 videos · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3390-RewardPanel-LandscapeClaim-EN.dc.html": {
       "x": 900,
-      "y": 48580,
+      "y": 36740,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · 3 of 3 videos, reward can be claimed · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · 3 of 3 videos, reward can be claimed · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3390-RewardPanel-PortraitNoAd-EN.dc.html": {
       "x": 2160,
-      "y": 48580,
+      "y": 36740,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · ad is not ready · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · ad is not ready · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3390-RewardPanel-PortraitZero-AR.dc.html": {
       "x": 3060,
-      "y": 48580,
+      "y": 36740,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · 0 of 3 videos · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · 0 of 3 videos · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-RewardPanel-PortraitClaim-AR.dc.html": {
       "x": 3960,
-      "y": 48580,
+      "y": 36740,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · 3 of 3 videos, reward can be claimed · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · 3 of 3 videos, reward can be claimed · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-RewardPanel-PortraitNoAd-AR.dc.html": {
       "x": 4860,
-      "y": 48580,
+      "y": 36740,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Reward panel · ad is not ready · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · ad is not ready · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-Gift-Portrait-EN.dc.html": {
       "x": 0,
-      "y": 50160,
+      "y": 38320,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Gift, 24 hours · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Gift, 24 hours · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3390-Gift-Landscape-EN.dc.html": {
       "x": 900,
-      "y": 50160,
+      "y": 38320,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Gift, 24 hours · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Gift, 24 hours · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3390-Gift-Portrait-AR.dc.html": {
       "x": 2160,
-      "y": 50160,
+      "y": 38320,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Gift, 24 hours · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Gift, 24 hours · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-Billing-PortraitGrace-EN.dc.html": {
       "x": 0,
-      "y": 51740,
+      "y": 39900,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Payment problem and Premium is paused · payment problem · iPad 820 × 1180 pt portrait · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Payment problem and Premium is paused · payment problem · iPad 820 × 1180 pt portrait · EN"
     },
     "iPad-Proposal3390-Billing-LandscapePaused-EN.dc.html": {
       "x": 900,
-      "y": 51740,
+      "y": 39900,
       "w": 1180,
       "h": 820,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Payment problem and Premium is paused · Premium is paused · iPad 1180 × 820 pt landscape · EN"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Payment problem and Premium is paused · Premium is paused · iPad 1180 × 820 pt landscape · EN"
     },
     "iPad-Proposal3390-Billing-PortraitGrace-AR.dc.html": {
       "x": 2160,
-      "y": 51740,
+      "y": 39900,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Payment problem and Premium is paused · payment problem · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Payment problem and Premium is paused · payment problem · iPad 820 × 1180 pt portrait · AR"
     },
     "iPad-Proposal3390-Billing-PortraitPaused-AR.dc.html": {
       "x": 3060,
-      "y": 51740,
+      "y": 39900,
       "w": 820,
       "h": 1180,
       "page": "ipad",
-      "title": "Proposal — VPN-3189 (VPN-3390) · Payment problem and Premium is paused · Premium is paused · iPad 820 × 1180 pt portrait · AR"
+      "title": "Approved, not built — VPN-3390 (build: VPN-3409) · Payment problem and Premium is paused · Premium is paused · iPad 820 × 1180 pt portrait · AR"
     },
     "iPhone-Proposal3399-RewardPanel-ZeroOfThree-EN.dc.html": {
       "x": 0,
@@ -4418,7 +4418,7 @@
     },
     "ipad-blk-ProposalVPN817": {
       "x": 0,
-      "y": 34460,
+      "y": 41680,
       "text": "Proposal — VPN-817",
       "kind": "title1",
       "maxW": 2400,
@@ -4427,7 +4427,7 @@
     },
     "ipad-ProposalVPN817-Permission": {
       "x": 0,
-      "y": 35160,
+      "y": 42380,
       "text": "Proposal — VPN-817 · VPN permission: Connect opens the iOS prompt",
       "kind": "title1",
       "maxW": 6592,
@@ -4435,7 +4435,7 @@
     },
     "ipad-ProposalVPN817-flow": {
       "x": 6672,
-      "y": 35460,
+      "y": 42680,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4444,7 +4444,7 @@
     },
     "ipad-ProposalVPN817-texts": {
       "x": 7392,
-      "y": 35460,
+      "y": 42680,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4453,7 +4453,7 @@
     },
     "ipad-ProposalVPN817-popups": {
       "x": 8112,
-      "y": 35460,
+      "y": 42680,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4585,7 +4585,7 @@
     },
     "ipad-blk-ProposalVPN908": {
       "x": 0,
-      "y": 37436,
+      "y": 44656,
       "text": "Proposal — VPN-908",
       "kind": "title1",
       "maxW": 2400,
@@ -4594,7 +4594,7 @@
     },
     "ipad-ProposalVPN908-Button": {
       "x": 0,
-      "y": 38136,
+      "y": 45356,
       "text": "Proposal — VPN-908 · iOS disabled button: white title (4.5:1 or more)",
       "kind": "title1",
       "maxW": 2144,
@@ -4602,7 +4602,7 @@
     },
     "ipad-ProposalVPN908-Button-note": {
       "x": 2224,
-      "y": 38436,
+      "y": 45656,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4611,7 +4611,7 @@
     },
     "ipad-ProposalVPN908-Column": {
       "x": 0,
-      "y": 40212,
+      "y": 47432,
       "text": "Proposal — VPN-908 · iPad server column in 700–830 pt windows: no signal icon, the lock in the tick place, names on up to 2 lines",
       "kind": "title1",
       "maxW": 5022,
@@ -4619,7 +4619,7 @@
     },
     "ipad-ProposalVPN908-Column-note": {
       "x": 5102,
-      "y": 40512,
+      "y": 47732,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4699,7 +4699,7 @@
     },
     "ipad-blk-ProposalVPN1179": {
       "x": 0,
-      "y": 43236,
+      "y": 50456,
       "text": "Proposal — VPN-1179",
       "kind": "title1",
       "maxW": 2400,
@@ -4708,7 +4708,7 @@
     },
     "ipad-ProposalVPN1179-Row": {
       "x": 0,
-      "y": 43936,
+      "y": 51156,
       "text": "Proposal — VPN-1179 · the server column shows the server that premium Auto got at Connect",
       "kind": "title1",
       "maxW": 14480,
@@ -4716,7 +4716,7 @@
     },
     "ipad-ProposalVPN1179-flow": {
       "x": 14560,
-      "y": 44236,
+      "y": 51456,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -4725,7 +4725,7 @@
     },
     "ipad-ProposalVPN1179-texts": {
       "x": 15280,
-      "y": 44236,
+      "y": 51456,
       "w": 640,
       "page": "ipad",
       "fill": "gray",
@@ -5203,53 +5203,53 @@
     },
     "ipad-blk-VPN3189-g3": {
       "x": 0,
-      "y": 46300,
+      "y": 34460,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 (VPN-3390) · iPad sheets over the home · the approved layout of groups 1 and 2 (group 3 of 5)",
-      "color": "blue"
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · iPad sheets over the home · group 3 of VPN-3189",
+      "color": "orange"
     },
     "ipad-VPN3390-Rate": {
       "x": 0,
-      "y": 46700,
+      "y": 34860,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 (VPN-3390) · Rate us · EN, then AR"
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · Rate us · EN, then AR"
     },
     "ipad-VPN3390-Reward": {
       "x": 0,
-      "y": 48280,
+      "y": 36440,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 (VPN-3390) · Reward panel · EN, then AR"
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · Reward panel · EN, then AR"
     },
     "ipad-VPN3390-Gift": {
       "x": 0,
-      "y": 49860,
+      "y": 38020,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 (VPN-3390) · Gift, 24 hours · EN, then AR"
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · Gift, 24 hours · EN, then AR"
     },
     "ipad-VPN3390-Pay": {
       "x": 0,
-      "y": 51440,
+      "y": 39600,
       "kind": "title1",
       "maxW": 4000,
       "page": "ipad",
-      "text": "Proposal — VPN-3189 (VPN-3390) · Payment problem and Premium is paused · EN, then AR"
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · Payment problem and Premium is paused · EN, then AR"
     },
     "ipad-VPN3390-n": {
       "x": 5840,
-      "y": 47000,
+      "y": 35160,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3189 (VPN-3390) · group 3 · iPad layout only. Texts, rewards, times and what a tap does do not change. The iPhone does not change.\n• Rate us: round corners, picture at the leading side, question and both buttons at the other. In the middle of the dimmed home, as today. No close button, as today.\n• Reward panel: animation and progress at the leading side, the rest at the other. Animation stills are exported from the app's own Lottie files. The \"Ad is not ready\" message is the iOS alert; its look comes from iOS.\n• Gift: picture on top, one card 728 of 820 pt; side by side in landscape. No close button, as today. The sentence is the approved one of VPN-2661.\n• Payment problem and Premium is paused: the colours of the \"No time left\" sheet (VPN-2277); text at the leading side, both buttons at the other.\n• Close 32 pt in a 48 pt target, at the trailing side of the small panels.\n• Arabic is fully mirrored: also NO and YES, both reward columns, the progress arc and the close button. Today these stand as in English.\n• The home behind is the new iPad home (VPN-2546). Times and minutes are those of the app's test pictures.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · group 3 · iPad layout only. Texts, rewards, times and what a tap does do not change. The iPhone does not change.\n• Rate us: round corners, picture at the leading side, question and both buttons at the other. In the middle of the dimmed home, as today. No close button, as today.\n• Reward panel: animation and progress at the leading side, the rest at the other. Animation stills are exported from the app's own Lottie files. The \"Ad is not ready\" message is the iOS alert; its look comes from iOS.\n• Gift: picture on top, one card 728 of 820 pt; side by side in landscape. No close button, as today. The sentence is the approved one of VPN-2661.\n• Payment problem and Premium is paused: the colours of the \"No time left\" sheet (VPN-2277); text at the leading side, both buttons at the other.\n• Close 32 pt in a 48 pt target, at the trailing side of the small panels.\n• Arabic is fully mirrored: also NO and YES, both reward columns, the progress arc and the close button. Today these stand as in English.\n• The home behind is the new iPad home (VPN-2546). Times and minutes are those of the app's test pictures.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     },
     "iphone-blk-ProposalVPN3399": {
       "x": 0,
