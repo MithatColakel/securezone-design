@@ -3,7 +3,7 @@
 The win-back screen (iPhone and iPad) in all 50 app locales, both states, from one template.
 
 - `texts.json`: the source of every text (50 locales, 19 texts each, with the source APP / NEW / SAME AS). Use this file for the build.
-- `f4` is "Virtual locations worldwide" since VPN-2261 round 7 (NEW). It has no number in any locale.
+- `f4` is "Worldwide servers" since VPN-2261 round 8 (NEW). No number, no "virtual" and no "location" in any locale.
 - `texts.js`: the same texts for the template (made from `texts.json`).
 - `frame.html?l=<locale>&s=offer|none&d=se|440|ipad|mini|ipad13`: the screen. `ipad` 820 × 1180, `mini` 744 × 1133 and `ipad13` 1032 × 1376 use the one-card layout (VPN-2261 round 4).
 - `img/onboarding4-globe.png`: the app's `onboarding4.png` without its grey outer ring (circle crop, 660 px). For the iPad layout.
