@@ -3567,6 +3567,54 @@
       "h": 1180,
       "page": "ipad",
       "title": "Proposal — VPN-3412 · Update required · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPhone-Proposal3446-Others-AdPrivacy-EN.dc.html": {
+      "x": 0,
+      "y": 46033,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · Ad Privacy row · EN"
+    },
+    "iPhone-Proposal3446-Others-AdPrivacy-DE.dc.html": {
+      "x": 482,
+      "y": 46033,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · Ad Privacy row · DE"
+    },
+    "iPhone-Proposal3446-Others-AdPrivacy-AR.dc.html": {
+      "x": 964,
+      "y": 46033,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · Ad Privacy row · AR"
+    },
+    "iPad-Proposal3446-Others-AdPrivacy-EN.dc.html": {
+      "x": 0,
+      "y": 61420,
+      "w": 1376,
+      "h": 1032,
+      "page": "ipad",
+      "title": "Proposal — VPN-3446 · Settings sheet · Others · Ad Privacy row · EN"
+    },
+    "iPad-Proposal3446-Others-AdPrivacy-DE.dc.html": {
+      "x": 1456,
+      "y": 61420,
+      "w": 1376,
+      "h": 1032,
+      "page": "ipad",
+      "title": "Proposal — VPN-3446 · Settings sheet · Others · Ad Privacy row · DE"
+    },
+    "iPad-Proposal3446-Others-AdPrivacy-AR.dc.html": {
+      "x": 2912,
+      "y": 61420,
+      "w": 1376,
+      "h": 1032,
+      "page": "ipad",
+      "title": "Proposal — VPN-3446 · Settings sheet · Others · Ad Privacy row · AR"
     }
   },
   "order": [
@@ -4012,7 +4060,13 @@
     "iPad-Proposal3412-BootNotice-Portrait-AR.dc.html",
     "iPad-Proposal3412-UpdateRequired-Portrait-EN.dc.html",
     "iPad-Proposal3412-UpdateRequired-Landscape-EN.dc.html",
-    "iPad-Proposal3412-UpdateRequired-Portrait-AR.dc.html"
+    "iPad-Proposal3412-UpdateRequired-Portrait-AR.dc.html",
+    "iPhone-Proposal3446-Others-AdPrivacy-EN.dc.html",
+    "iPhone-Proposal3446-Others-AdPrivacy-DE.dc.html",
+    "iPhone-Proposal3446-Others-AdPrivacy-AR.dc.html",
+    "iPad-Proposal3446-Others-AdPrivacy-EN.dc.html",
+    "iPad-Proposal3446-Others-AdPrivacy-DE.dc.html",
+    "iPad-Proposal3446-Others-AdPrivacy-AR.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -5443,6 +5497,58 @@
       "fill": "gray",
       "size": "l",
       "text": "Approved on 2027-01-02, not in the app yet. Text only. Key DIALOGS.VIDEO_GIFT_PANEL.SUBTITLE. Who: a free user who opens the free gift to watch ads for more time.\nEN today: Start watching ads and instantly earn hours of premium servers\nEN new: Watch ads to get more free time\nAR today: ابدأ في مشاهدة الإعلانات واكسب على الفور ساعات من خوادم بريميوم\nAR new: شاهد الإعلانات واحصل على المزيد من الوقت المجاني\nWhy: the user gets 20 or 60 minutes of free time, not hours and not Premium servers.\nSize (13 pt), width (70 %), row, colours and layout do not change. No new token or component.\nAll 45 languages are written and measured at 375 pt and on the iPad panel: no text needs more lines than today.\nThe animation is a still of the app's own Lottie files. Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "n3446-0": {
+      "x": 0,
+      "y": 45333,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3446",
+      "color": "blue"
+    },
+    "n3446-1": {
+      "x": 0,
+      "y": 45733,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3446 · Others: Ad Privacy row · EN, DE, AR"
+    },
+    "n3446-2": {
+      "x": 1446,
+      "y": 46033,
+      "w": 640,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: only users for whom Google asks for the ad consent form. For all others the row is absent and the rows close up: the current frames stay true.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All languages are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "n3446-3": {
+      "x": 0,
+      "y": 60720,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3446",
+      "color": "blue"
+    },
+    "n3446-4": {
+      "x": 0,
+      "y": 61120,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3446 · Others: Ad Privacy row · EN, DE, AR"
+    },
+    "n3446-5": {
+      "x": 4368,
+      "y": 61420,
+      "w": 640,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: only users for whom Google asks for the ad consent form. For all others the row is absent and the rows close up: the current frames stay true.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All languages are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
