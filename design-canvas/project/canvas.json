@@ -3615,6 +3615,38 @@
       "h": 1032,
       "page": "ipad",
       "title": "Proposal — VPN-3446 · Settings sheet · Others · Ad Privacy row · AR"
+    },
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-EN.dc.html": {
+      "x": 0,
+      "y": 47607,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · VPN is on: turn it off first · EN"
+    },
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-DE.dc.html": {
+      "x": 482,
+      "y": 47607,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · VPN is on: turn it off first · DE"
+    },
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-AR.dc.html": {
+      "x": 964,
+      "y": 47607,
+      "w": 402,
+      "h": 874,
+      "page": "iphone",
+      "title": "Proposal — VPN-3446 · Others · VPN is on: turn it off first · AR"
+    },
+    "iPad-Proposal3446-AdPrivacy-VPNOn-EN.dc.html": {
+      "x": 0,
+      "y": 63152,
+      "w": 1376,
+      "h": 1032,
+      "page": "ipad",
+      "title": "Proposal — VPN-3446 · Settings sheet · Others · VPN is on: turn it off first · EN"
     }
   },
   "order": [
@@ -4066,7 +4098,11 @@
     "iPhone-Proposal3446-Others-AdPrivacy-AR.dc.html",
     "iPad-Proposal3446-Others-AdPrivacy-EN.dc.html",
     "iPad-Proposal3446-Others-AdPrivacy-DE.dc.html",
-    "iPad-Proposal3446-Others-AdPrivacy-AR.dc.html"
+    "iPad-Proposal3446-Others-AdPrivacy-AR.dc.html",
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-EN.dc.html",
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-DE.dc.html",
+    "iPhone-Proposal3446-AdPrivacy-VPNOn-AR.dc.html",
+    "iPad-Proposal3446-AdPrivacy-VPNOn-EN.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -5522,7 +5558,7 @@
       "page": "iphone",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: only users for whom Google asks for the ad consent form. For all others the row is absent and the rows close up: the current frames stay true.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All languages are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: users for whom Google asks for the ad consent form AND who answered the form on this phone; the same rule for Premium users. For all others the row is absent and the rows close up: the current frames stay true. Turning the VPN on or off does not hide the row.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All 50 languages and regions are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     },
     "n3446-3": {
       "x": 0,
@@ -5548,7 +5584,41 @@
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: only users for whom Google asks for the ad consent form. For all others the row is absent and the rows close up: the current frames stay true.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All languages are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Proposal — VPN-3446. One new row in Others, under Privacy Policy. Same row as the others (PageRow, no arrow). No new token or component.\nWho: users for whom Google asks for the ad consent form AND who answered the form on this phone; the same rule for Premium users. For all others the row is absent and the rows close up: the current frames stay true. Turning the VPN on or off does not hide the row.\nTap: Google's own form opens. We do not draw it.\nText: new key PROFILE.OTHERS.AD_PRIVACY. EN Ad Privacy · DE Datenschutz bei Werbung · AR خصوصية الإعلانات. All 50 languages and regions are on the task.\nReview fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "n3446-v-iphone-t": {
+      "x": 0,
+      "y": 47307,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "iphone",
+      "text": "Proposal — VPN-3446 · Ad Privacy while the VPN is on: turn it off first · EN, DE, AR"
+    },
+    "n3446-v-iphone-n": {
+      "x": 1446,
+      "y": 47607,
+      "w": 640,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3446. The iOS alert, one button. Nothing new is drawn.\nWhen: the user taps Ad Privacy while the VPN is on and Google's form is not loaded. If the form is loaded, it opens also with the VPN on.\nTitle ALERTS.TURN_OFF_VPN_TITLE and button ALERTS.TURN_OFF_VPN_OK are in the app. New key for the sentence: ALERTS.AD_PRIVACY_TURN_OFF_VPN_MESSAGE.\nColours: as the app's dialog presenter (UIKitDialogPresenter) shows every alert of the settings pages: white title and message, button #56A3F2.\nNo connection: DIALOGS.NO_CONNECTION.MESSAGE. Any other failure: ALERTS.AD_NOT_READY_MESSAGE. Title of both: the name of the row."
+    },
+    "n3446-v-ipad-t": {
+      "x": 0,
+      "y": 62852,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3446 · Ad Privacy while the VPN is on: turn it off first · EN"
+    },
+    "n3446-v-ipad-n": {
+      "x": 1456,
+      "y": 63152,
+      "w": 640,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3446. The iOS alert, one button. Nothing new is drawn.\nWhen: the user taps Ad Privacy while the VPN is on and Google's form is not loaded. If the form is loaded, it opens also with the VPN on.\nTitle ALERTS.TURN_OFF_VPN_TITLE and button ALERTS.TURN_OFF_VPN_OK are in the app. New key for the sentence: ALERTS.AD_PRIVACY_TURN_OFF_VPN_MESSAGE.\nColours: as the app's dialog presenter (UIKitDialogPresenter) shows every alert of the settings pages: white title and message, button #56A3F2.\nNo connection: DIALOGS.NO_CONNECTION.MESSAGE. Any other failure: ALERTS.AD_NOT_READY_MESSAGE. Title of both: the name of the row."
     }
   }
 }
