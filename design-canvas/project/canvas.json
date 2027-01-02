@@ -2498,7 +2498,7 @@
     },
     "iPhone-VPNPermission817-Prompt-EN.dc.html": {
       "x": 0,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2506,7 +2506,7 @@
     },
     "iPhone-VPNPermission817-Help-EN.dc.html": {
       "x": 482,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2514,7 +2514,7 @@
     },
     "iPhone-VPNPermission817-NoPrompt-EN.dc.html": {
       "x": 964,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2522,7 +2522,7 @@
     },
     "iPhone-VPNPermission817-Prompt-AR.dc.html": {
       "x": 1446,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2530,7 +2530,7 @@
     },
     "iPhone-VPNPermission817-Help-AR.dc.html": {
       "x": 1928,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2538,7 +2538,7 @@
     },
     "iPhone-VPNPermission817-NoPrompt-AR.dc.html": {
       "x": 2410,
-      "y": 36359,
+      "y": 38759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2706,7 +2706,7 @@
     },
     "iPhone-NetworkBlocked908-RetryCountdown-EN.dc.html": {
       "x": 0,
-      "y": 38759,
+      "y": 41159,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2714,7 +2714,7 @@
     },
     "iPhone-NetworkBlocked908-RetryCountdown-AR.dc.html": {
       "x": 482,
-      "y": 38759,
+      "y": 41159,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2786,7 +2786,7 @@
     },
     "iPhone-HomeAuto1179-BeforeConnect-EN.dc.html": {
       "x": 0,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2794,7 +2794,7 @@
     },
     "iPhone-HomeAuto1179-Connecting-EN.dc.html": {
       "x": 482,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2802,7 +2802,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedSameCountry-EN.dc.html": {
       "x": 964,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2810,7 +2810,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 1446,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2818,7 +2818,7 @@
     },
     "iPhone-HomeAuto1179-AfterDisconnect-EN.dc.html": {
       "x": 1928,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2826,7 +2826,7 @@
     },
     "iPhone-ServerList1179-ConnectedOtherCountry-EN.dc.html": {
       "x": 2410,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2834,7 +2834,7 @@
     },
     "iPhone-HomeAuto1179-BeforeConnect-AR.dc.html": {
       "x": 2892,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2842,7 +2842,7 @@
     },
     "iPhone-HomeAuto1179-Connecting-AR.dc.html": {
       "x": 3374,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2850,7 +2850,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedSameCountry-AR.dc.html": {
       "x": 3856,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2858,7 +2858,7 @@
     },
     "iPhone-HomeAuto1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 4338,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2866,7 +2866,7 @@
     },
     "iPhone-HomeAuto1179-AfterDisconnect-AR.dc.html": {
       "x": 4820,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -2874,7 +2874,7 @@
     },
     "iPhone-ServerList1179-ConnectedOtherCountry-AR.dc.html": {
       "x": 5302,
-      "y": 41359,
+      "y": 43759,
       "w": 402,
       "h": 874,
       "page": "iphone",
@@ -3450,19 +3450,19 @@
     },
     "iPhone-Proposal3399-RewardPanel-ZeroOfThree-EN.dc.html": {
       "x": 0,
-      "y": 43959,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
-      "title": "Proposal — VPN-3399 · Reward panel · 0 of 3 · EN"
+      "title": "Approved, not built — VPN-3434 (design: VPN-3399) · Reward panel · 0 of 3 · EN"
     },
     "iPhone-Proposal3399-RewardPanel-ZeroOfThree-AR.dc.html": {
       "x": 482,
-      "y": 43959,
+      "y": 36359,
       "w": 402,
       "h": 874,
       "page": "iphone",
-      "title": "Proposal — VPN-3399 · Reward panel · 0 of 3 · AR"
+      "title": "Approved, not built — VPN-3434 (design: VPN-3399) · Reward panel · 0 of 3 · AR"
     },
     "iPad-Proposal3412-NetworkBlocked-Portrait-EN.dc.html": {
       "x": 0,
@@ -4482,7 +4482,7 @@
     },
     "iphone-blk-ProposalVPN817": {
       "x": 0,
-      "y": 35359,
+      "y": 37759,
       "text": "Proposal — VPN-817",
       "kind": "title1",
       "maxW": 2400,
@@ -4491,7 +4491,7 @@
     },
     "iphone-ProposalVPN817-Permission": {
       "x": 0,
-      "y": 36059,
+      "y": 38459,
       "text": "Proposal — VPN-817 · VPN permission: Connect opens the iOS prompt",
       "kind": "title1",
       "maxW": 2812,
@@ -4499,7 +4499,7 @@
     },
     "iphone-ProposalVPN817-flow": {
       "x": 2892,
-      "y": 36359,
+      "y": 38759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4508,7 +4508,7 @@
     },
     "iphone-ProposalVPN817-texts": {
       "x": 3612,
-      "y": 36359,
+      "y": 38759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4517,7 +4517,7 @@
     },
     "iphone-ProposalVPN817-popups": {
       "x": 4332,
-      "y": 36359,
+      "y": 38759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4667,7 +4667,7 @@
     },
     "iphone-blk-ProposalVPN908": {
       "x": 0,
-      "y": 37759,
+      "y": 40159,
       "text": "Proposal — VPN-908",
       "kind": "title1",
       "maxW": 2400,
@@ -4676,7 +4676,7 @@
     },
     "iphone-ProposalVPN908-Button": {
       "x": 0,
-      "y": 38459,
+      "y": 40859,
       "text": "Proposal — VPN-908 · iOS disabled button: white title (4.5:1 or more)",
       "kind": "title1",
       "maxW": 884,
@@ -4684,7 +4684,7 @@
     },
     "iphone-ProposalVPN908-Button-note": {
       "x": 964,
-      "y": 38759,
+      "y": 41159,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4763,7 +4763,7 @@
     },
     "iphone-blk-ProposalVPN1179": {
       "x": 0,
-      "y": 40359,
+      "y": 42759,
       "text": "Proposal — VPN-1179",
       "kind": "title1",
       "maxW": 2400,
@@ -4772,7 +4772,7 @@
     },
     "iphone-ProposalVPN1179-Row": {
       "x": 0,
-      "y": 41059,
+      "y": 43459,
       "text": "Proposal — VPN-1179 · the home bar shows the server that premium Auto got at Connect",
       "kind": "title1",
       "maxW": 5704,
@@ -4780,7 +4780,7 @@
     },
     "iphone-ProposalVPN1179-flow": {
       "x": 5784,
-      "y": 41359,
+      "y": 43759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -4789,7 +4789,7 @@
     },
     "iphone-ProposalVPN1179-texts": {
       "x": 6504,
-      "y": 41359,
+      "y": 43759,
       "w": 640,
       "page": "iphone",
       "fill": "gray",
@@ -5366,33 +5366,7 @@
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · group 3 · iPad layout only. Texts, rewards, times and what a tap does do not change. The iPhone does not change.\n• Rate us: round corners, picture at the leading side, question and both buttons at the other. In the middle of the dimmed home, as today. No close button, as today.\n• Reward panel: animation and progress at the leading side, the rest at the other. Animation stills are exported from the app's own Lottie files. The \"Ad is not ready\" message is the iOS alert; its look comes from iOS.\n• Gift: picture on top, one card 728 of 820 pt; side by side in landscape. No close button, as today. The sentence is the approved one of VPN-2661.\n• Payment problem and Premium is paused: the colours of the \"No time left\" sheet (VPN-2277); text at the leading side, both buttons at the other.\n• Close 32 pt in a 48 pt target, at the trailing side of the small panels.\n• Arabic is fully mirrored: also NO and YES, both reward columns, the progress arc and the close button. Today these stand as in English.\n• The home behind is the new iPad home (VPN-2546). Times and minutes are those of the app's test pictures.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
-    },
-    "iphone-blk-ProposalVPN3399": {
-      "x": 0,
-      "y": 42959,
-      "text": "Proposal — VPN-3399",
-      "kind": "title1",
-      "maxW": 2400,
-      "page": "iphone",
-      "color": "blue"
-    },
-    "iphone-ProposalVPN3399-Row": {
-      "x": 0,
-      "y": 43659,
-      "text": "Proposal — VPN-3399 · reward panel: one new sentence",
-      "kind": "title1",
-      "maxW": 1700,
-      "page": "iphone"
-    },
-    "iphone-ProposalVPN3399-note": {
-      "x": 964,
-      "y": 43959,
-      "w": 640,
-      "page": "iphone",
-      "fill": "gray",
-      "size": "l",
-      "text": "Text only. Key DIALOGS.VIDEO_GIFT_PANEL.SUBTITLE. Who: a free user who opens the free gift to watch ads for more time.\nEN today: Start watching ads and instantly earn hours of premium servers\nEN new: Watch ads to get more free time\nAR today: ابدأ في مشاهدة الإعلانات واكسب على الفور ساعات من خوادم بريميوم\nAR new: شاهد الإعلانات واحصل على المزيد من الوقت المجاني\nWhy: the user gets 20 or 60 minutes of free time, not hours and not Premium servers.\nSize (13 pt), width (70 %), row, colours and layout do not change. No new token or component.\nAll 45 languages are written and measured at 375 pt and on the iPad panel: no text needs more lines than today.\nThe animation is a still of the app's own Lottie files. Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Approved, not built — VPN-3390 (build: VPN-3409) · group 3 · iPad layout only. Rewards, times and what a tap does do not change. One text changes: the sentence of the reward panel (approved in VPN-3399, build: VPN-3434). The iPhone does not change.\n• Rate us: round corners, picture at the leading side, question and both buttons at the other. In the middle of the dimmed home, as today. No close button, as today.\n• Reward panel: animation and progress at the leading side, the rest at the other. With the new one-line sentence the panel is 433 pt high (459 before), in portrait and landscape. Animation stills are exported from the app's own Lottie files. The \"Ad is not ready\" message is the iOS alert; its look comes from iOS.\n• Gift: picture on top, one card 728 of 820 pt; side by side in landscape. No close button, as today. The sentence is the approved one of VPN-2661.\n• Payment problem and Premium is paused: the colours of the \"No time left\" sheet (VPN-2277); text at the leading side, both buttons at the other.\n• Close 32 pt in a 48 pt target, at the trailing side of the small panels.\n• Arabic is fully mirrored: also NO and YES, both reward columns, the progress arc and the close button. Today these stand as in English.\n• The home behind is the new iPad home (VPN-2546). Times and minutes are those of the app's test pictures.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     },
     "ipad-blk-ProposalVPN3412": {
       "x": 0,
@@ -5443,6 +5417,32 @@
       "fill": "gray",
       "size": "m",
       "text": "Proposal — VPN-3412 · group 4 · iPad layout only. Texts, what a tap does and when a page opens do not change. The iPhone does not change.\n• Network blocked: one card in the middle with icon, headline, message, tip, Retry and Close. Close is a full button; today it is grey text.\n• Retry countdown: white title on #3c4970, 8.8 : 1. Today it is black, 2.4 : 1. The same white as in VPN-908.\n• VPN permission help: the picture of the iOS question at the leading side, the steps and both buttons at the other. The picture is cut from the app's own screenshot. Not Now is a full button; today it is grey text.\n• Boot notice: text at the leading side, button at the other. No close button, as today.\n• Rule for the boot notice: the progress bar is at least 32 pt above the card. If a long text makes the card higher, the bar moves up.\n• Update required: the same card in the middle, larger type, button 66 pt high. Drawn from the code; there is no picture of this page in the app.\n• Arabic is fully mirrored.\n• Icons are cut from the app's screenshots; the logo is the last frame of the app's own start animation.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+    },
+    "iphone-blk-ApprovedVPN3399": {
+      "x": 0,
+      "y": 35359,
+      "text": "Approved, not built — VPN-3434 (design: VPN-3399)",
+      "kind": "title1",
+      "maxW": 2400,
+      "page": "iphone",
+      "color": "orange"
+    },
+    "iphone-ApprovedVPN3399-Row": {
+      "x": 0,
+      "y": 36059,
+      "text": "Approved, not built — VPN-3434 (design: VPN-3399) · reward panel: one new sentence",
+      "kind": "title1",
+      "maxW": 1700,
+      "page": "iphone"
+    },
+    "iphone-ApprovedVPN3399-note": {
+      "x": 964,
+      "y": 36359,
+      "w": 640,
+      "page": "iphone",
+      "fill": "gray",
+      "size": "l",
+      "text": "Approved on 2027-01-02, not in the app yet. Text only. Key DIALOGS.VIDEO_GIFT_PANEL.SUBTITLE. Who: a free user who opens the free gift to watch ads for more time.\nEN today: Start watching ads and instantly earn hours of premium servers\nEN new: Watch ads to get more free time\nAR today: ابدأ في مشاهدة الإعلانات واكسب على الفور ساعات من خوادم بريميوم\nAR new: شاهد الإعلانات واحصل على المزيد من الوقت المجاني\nWhy: the user gets 20 or 60 minutes of free time, not hours and not Premium servers.\nSize (13 pt), width (70 %), row, colours and layout do not change. No new token or component.\nAll 45 languages are written and measured at 375 pt and on the iPad panel: no text needs more lines than today.\nThe animation is a still of the app's own Lottie files. Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     }
   }
 }
