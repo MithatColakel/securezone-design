@@ -2687,6 +2687,14 @@
       "h": 874,
       "page": "iphone",
       "title": "Proposal — VPN-3411 · sz_s3_weekly_cancel · P5 save offer · S3, weekly plan cancelled, starts now · iPhone 402 × 874 pt · AR"
+    },
+    "iPad-Proposal3270-ServersFull-LandscapeTrial-AR.dc.html": {
+      "x": 4860,
+      "y": 54736,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3270 · SERVER_FULL · Servers full · price, renewal line, links, 3-day free trial · iPad 1180 × 820 pt landscape · AR"
     }
   },
   "order": [
@@ -2998,6 +3006,7 @@
     "iPad-Proposal3270-ServersFull-Landscape-EN.dc.html",
     "iPad-Proposal3270-ServersFull-Portrait-AR.dc.html",
     "iPad-Proposal3270-ServersFull-PortraitTrial-AR.dc.html",
+    "iPad-Proposal3270-ServersFull-LandscapeTrial-AR.dc.html",
     "iPad-Proposal3189-P5S2-PortraitNow-EN.dc.html",
     "iPad-Proposal3189-P5S2-LandscapeRenewal-EN.dc.html",
     "iPad-Proposal3189-P5S2-PortraitNow-AR.dc.html",
@@ -4620,7 +4629,7 @@
       "page": "iphone",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial OFFERS.TIME_WALL.TERMS_WEEKLY_TRIAL) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY). No new text.\n• The price has the size of its paragraph: 15 pt on iPhone, 18 pt on iPad, 17 pt on iPad landscape. It stays semibold and white. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, message, picture, button texts, button colour.\n• \"No, thanks\" shows at once, with no wait of 3 seconds (approved 2027-01-01).\n• The page sells the weekly product to every user, with 3 days free or no trial (VPN-3273). $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial OFFERS.TIME_WALL.TERMS_WEEKLY_TRIAL) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY).\n• New message, the same with and without a trial: \"Get access to our premium servers!\" (46 languages, VPN-3270 document metinler).\n• The price has the size of its paragraph: 15 pt on iPhone, 18 pt on iPad, 17 pt on iPad landscape. It is not bold: the price looks the same as the other words of its paragraph. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, picture, button texts, button colour.\n• \"No, thanks\" shows at once, with no wait of 3 seconds (approved 2027-01-01).\n• The page sells the weekly product to every user, with 3 days free or no trial (VPN-3273). $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     },
     "ipad-blk-VPN3270": {
       "x": 0,
@@ -4640,13 +4649,13 @@
       "text": "Proposal — VPN-3270 · SERVER_FULL · Servers full · EN, then AR"
     },
     "ipad-VPN3270-n": {
-      "x": 4940,
+      "x": 6200,
       "y": 54736,
       "w": 960,
       "page": "ipad",
       "fill": "gray",
       "size": "m",
-      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial OFFERS.TIME_WALL.TERMS_WEEKLY_TRIAL) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY). No new text.\n• The price has the size of its paragraph: 15 pt on iPhone, 18 pt on iPad, 17 pt on iPad landscape. It stays semibold and white. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, message, picture, button texts, button colour.\n• \"No, thanks\" shows at once, with no wait of 3 seconds (approved 2027-01-01).\n• The page sells the weekly product to every user, with 3 days free or no trial (VPN-3273). $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
+      "text": "Proposal — VPN-3270 · Servers full with the price, the renewal line and the legal links · waits for its own yes; nobody builds it before that.\n• Who sees it: a free user, on every 50th tap on Connect (placement SERVER_FULL).\n• New: the price and renewal line above the button (keys DIALOGS.GET_PREMIUM_WEEKLY.PRICE_SUB, with a trial OFFERS.TIME_WALL.TERMS_WEEKLY_TRIAL) and the links Terms of Use and Privacy Policy at the bottom (TERMS, AND, PRIVACY).\n• New message, the same with and without a trial: \"Get access to our premium servers!\" (46 languages, VPN-3270 document metinler).\n• The price has the size of its paragraph: 15 pt on iPhone, 18 pt on iPad, 17 pt on iPad landscape. It is not bold: the price looks the same as the other words of its paragraph. \"Free\" always has the trial length and the price after it, directly below.\n• Not changed: title, picture, button texts, button colour.\n• \"No, thanks\" shows at once, with no wait of 3 seconds (approved 2027-01-01).\n• The page sells the weekly product to every user, with 3 days free or no trial (VPN-3273). $8.99 is a sample; the app shows the App Store price.\n• Review fonts: Inter and Noto Sans Arabic. The app uses the iOS system font."
     },
     "ipad-blk-VPN3189-g2": {
       "x": 0,
