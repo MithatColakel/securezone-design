@@ -3647,6 +3647,86 @@
       "h": 1032,
       "page": "ipad",
       "title": "Proposal — VPN-3446 · Settings sheet · Others · VPN is on: turn it off first · EN"
+    },
+    "iPad-Proposal3451-SplashA-FirstPicture-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 65584,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option A, one group · first picture, nothing moves yet · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3451-SplashA-Progress40-Portrait-EN.dc.html": {
+      "x": 900,
+      "y": 65584,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option A, one group · progress at 40 % · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3451-SplashA-Progress40-Landscape-EN.dc.html": {
+      "x": 1800,
+      "y": 65584,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option A, one group · progress at 40 % · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3451-SplashA-NoticeUnreachable-Landscape-EN.dc.html": {
+      "x": 3060,
+      "y": 65584,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option A, one group · with the notice · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3451-SplashA-NoticeUnreachable-Portrait-AR.dc.html": {
+      "x": 4320,
+      "y": 65584,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option A, one group · with the notice · iPad 820 × 1180 pt portrait · AR"
+    },
+    "iPad-Proposal3451-SplashB-FirstPicture-Portrait-EN.dc.html": {
+      "x": 0,
+      "y": 67164,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option B, large shield · first picture, nothing moves yet · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3451-SplashB-Progress40-Portrait-EN.dc.html": {
+      "x": 900,
+      "y": 67164,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option B, large shield · progress at 40 % · iPad 820 × 1180 pt portrait · EN"
+    },
+    "iPad-Proposal3451-SplashB-Progress40-Landscape-EN.dc.html": {
+      "x": 1800,
+      "y": 67164,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option B, large shield · progress at 40 % · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3451-SplashB-NoticeUnreachable-Landscape-EN.dc.html": {
+      "x": 3060,
+      "y": 67164,
+      "w": 1180,
+      "h": 820,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option B, large shield · with the notice · iPad 1180 × 820 pt landscape · EN"
+    },
+    "iPad-Proposal3451-SplashB-NoticeUnreachable-Portrait-AR.dc.html": {
+      "x": 4320,
+      "y": 67164,
+      "w": 820,
+      "h": 1180,
+      "page": "ipad",
+      "title": "Proposal — VPN-3451 · Splash option B, large shield · with the notice · iPad 820 × 1180 pt portrait · AR"
     }
   },
   "order": [
@@ -4102,7 +4182,17 @@
     "iPhone-Proposal3446-AdPrivacy-VPNOn-EN.dc.html",
     "iPhone-Proposal3446-AdPrivacy-VPNOn-DE.dc.html",
     "iPhone-Proposal3446-AdPrivacy-VPNOn-AR.dc.html",
-    "iPad-Proposal3446-AdPrivacy-VPNOn-EN.dc.html"
+    "iPad-Proposal3446-AdPrivacy-VPNOn-EN.dc.html",
+    "iPad-Proposal3451-SplashA-FirstPicture-Portrait-EN.dc.html",
+    "iPad-Proposal3451-SplashA-Progress40-Portrait-EN.dc.html",
+    "iPad-Proposal3451-SplashA-Progress40-Landscape-EN.dc.html",
+    "iPad-Proposal3451-SplashA-NoticeUnreachable-Landscape-EN.dc.html",
+    "iPad-Proposal3451-SplashA-NoticeUnreachable-Portrait-AR.dc.html",
+    "iPad-Proposal3451-SplashB-FirstPicture-Portrait-EN.dc.html",
+    "iPad-Proposal3451-SplashB-Progress40-Portrait-EN.dc.html",
+    "iPad-Proposal3451-SplashB-Progress40-Landscape-EN.dc.html",
+    "iPad-Proposal3451-SplashB-NoticeUnreachable-Landscape-EN.dc.html",
+    "iPad-Proposal3451-SplashB-NoticeUnreachable-Portrait-AR.dc.html"
   ],
   "notes": {
     "iphone-Splash": {
@@ -5619,6 +5709,49 @@
       "fill": "gray",
       "size": "m",
       "text": "Proposal — VPN-3446. The iOS alert, one button. Nothing new is drawn.\nWhen: the user taps Ad Privacy while the VPN is on and Google's form is not loaded. If the form is loaded, it opens also with the VPN on.\nTitle ALERTS.TURN_OFF_VPN_TITLE and button ALERTS.TURN_OFF_VPN_OK are in the app. New key for the sentence: ALERTS.AD_PRIVACY_TURN_OFF_VPN_MESSAGE.\nColours: as the app's dialog presenter (UIKitDialogPresenter) shows every alert of the settings pages: white title and message, button #56A3F2.\nNo connection: DIALOGS.NO_CONNECTION.MESSAGE. Any other failure: ALERTS.AD_NOT_READY_MESSAGE. Title of both: the name of the row."
+    },
+    "ipad-blk-ProposalVPN3451": {
+      "x": 0,
+      "y": 64884,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3451 · iPad splash screen · two options, one will be chosen",
+      "color": "blue"
+    },
+    "ipad-VPN3451-A": {
+      "x": 0,
+      "y": 65284,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3451 · Splash option A, one group · first picture, 40 %, with the notice"
+    },
+    "ipad-VPN3451-A-n": {
+      "x": 5220,
+      "y": 65584,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3451 · option A, one group. Seen at every start on an iPad, until the app is ready.\n• Logo, name and progress bar are one group in the middle. They stand there from the first picture. Only the bar moves.\n• Shield: 28 % of the width, at most 21 % of the height. Bar: as wide as the name, 8 pt high.\n• Today's logo animation is not used on the iPad in this option.\n• Arabic, Hebrew and Urdu: the progress runs from the right. New; today it runs from the left in every language.\n• White on #2c40a2, 8.9 : 1. Status bar black in both directions.\n• The notice card is the one of VPN-3412. The iPhone and a narrow window do not change. No new text, no new colour."
+    },
+    "ipad-VPN3451-B": {
+      "x": 0,
+      "y": 66864,
+      "kind": "title1",
+      "maxW": 4000,
+      "page": "ipad",
+      "text": "Proposal — VPN-3451 · Splash option B, large shield · first picture, 40 %, with the notice"
+    },
+    "ipad-VPN3451-B-n": {
+      "x": 5220,
+      "y": 67164,
+      "w": 960,
+      "page": "ipad",
+      "fill": "gray",
+      "size": "m",
+      "text": "Proposal — VPN-3451 · option B, large shield. Seen at every start on an iPad, until the app is ready.\n• The shape of our shield fills the surface. The progress runs along its lower edge.\n• First picture: the shapes and the empty line. Then today's logo animation plays inside, the same file. The frames show it finished.\n• Large shield: 72 % of the width, at most 53 % of the height. Line: at least 8 pt.\n• Arabic, Hebrew and Urdu: the progress runs from the right. New; today it runs from the left in every language.\n• White on #2c40a2, 8.9 : 1. Status bar black in both directions.\n• The notice card is the one of VPN-3412. The iPhone and a narrow window do not change. No new text, no new colour."
     }
   }
 }
